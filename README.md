@@ -1,0 +1,89 @@
+# meme
+
+Pick a meme template by looking at it, find it by what you mean, and write the captions where they go. Right in your terminal.
+
+<a href="https://claudiopostinghel.com/resources/meme/demo/"><img src=".github/demo.gif" width="760" alt="meme in a terminal: searching for despair, then for tempt, writing three captions on Distracted Boyfriend and generating the PNG"></a>
+
+**[Try it in your browser →](https://claudiopostinghel.com/resources/meme/demo/)** The demo is this program, compiled to WebAssembly and running in xterm.js.
+
+## Install
+
+You need Go 1.25 or newer and a terminal with true color, at least 76×22.
+
+Captions are drawn in Impact, taken from the fonts installed on your computer: macOS and Windows have it, and on Linux it comes with the Microsoft core fonts package. Where Impact is missing, meme uses [Anton](https://github.com/googlefonts/AntonFont), a free font that looks like it, and says so when it starts. Impact itself can't ship with meme: its license doesn't allow it.
+
+```sh
+go install github.com/claudiopostinghel/meme@latest
+meme
+```
+
+The PNG lands in `~/Downloads` (or the temp folder) as `meme-<template>-<time>.png`. From the last screen you can copy the image itself to the clipboard (macOS, or Linux with `xclip`), open it, or reveal it in its folder.
+
+## Keys
+
+The frame at the top only shows the keys that matter where you are.
+
+| Where | Keys |
+|---|---|
+| List | type to search · `↑` `↓` move · `enter` pick · `esc` clear the search, then quit |
+| Captions | `tab` `shift+tab` or `↑` `↓` move between lines · `enter` next line, then generate · `esc` back to the list |
+| Done | `↑` `↓` choose an action · `enter` run it · `esc` back to the captions, as you left them · `n` new meme · `q` quit |
+
+## How it works
+
+**Search by meaning, not by name.** You remember the name of a meme only if you already know it, so every one of the 209 templates carries four kinds of tags besides its name: what is in the picture, when people post it, its mood with a strength from 0 to 1, and its other names. That is 5,404 tags in all. Each word you type is scored against every field and the cheapest match wins:
+
+| Where the word matches | Cost |
+|---|---|
+| name | 0 and up |
+| mood | 100 to 320, lower for a stronger mood |
+| synonym | 200 |
+| keyword | 260 |
+| situation | 320 |
+| object in the picture | 420 |
+| example caption | 520 |
+| loose letters in the name, 4+ letters | 600 and up |
+
+A word that starts a tag costs a little more than one that fills it, one that falls inside a word costs more again. Fuzzy matching only applies to names: on tags, letters in order would pull "carnival" and "scared" for "car". With more than one word, every word counts and they may land in different fields.
+
+**Pictures made of half blocks.** The preview draws two pixels per character with `▀`: the foreground color paints the top pixel, the background the bottom one. Each pixel is the average of the source pixels it covers, which holds up much better than sampling at strong reductions. Decoded images, reduced pixels and rendered rows each have their own cache.
+
+**Captions where they go.** The text boxes come from the `config.yml` of each [memegen](https://github.com/jacebrowning/memegen) template: anchor, size, rotation, color, alignment and style, as fractions of the image. While you write, the boxes are tinted on the preview before the pixels become characters, and the active one breathes on a cosine (14 frames at 90 ms). The PNG uses Impact (or Anton, see above) with an outline whose radius follows the font size, and the size steps down from 85 pt until the wrapped text fits its box. Two details that bit: memegen counts angles counterclockwise and [gg](https://github.com/fogleman/gg) clockwise, and the vertical fit has to use the font height, not the height of the drawn glyphs.
+
+**One binary.** The catalog, the 100 most used images (4.6 MB, resized to 700 px) and the fallback font are embedded with `go:embed`. The other templates download on first use into the user cache folder, together with the list of recent memes.
+
+**The same code in the browser.** Disk, clipboard and the system's "open" are behind build tags: `cache.go`, `uscita.go` and `azioni.go` for the terminal, `web_js.go` for the browser, where the PNG goes to the page and the images come over `fetch`. Bubble Tea v1 has no terminal code for `GOOS=js`, so `web/build.sh` compiles against a temporary copy with the few missing functions added, from `web/overlay/`. The project's own `go.mod` stays as it is.
+
+```sh
+web/build.sh                      # web/meme.wasm, wasm_exec.js and the images
+cd web && python3 -m http.server  # then open http://localhost:8000
+```
+
+## Updating the catalog
+
+```sh
+go run ./cmd/aggiorna             # rebuilds templates.json and immagini/
+go run ./cmd/aggiorna -embed 40   # fewer embedded images, smaller binary
+```
+
+It reads the templates and their text boxes from memegen, ranks them with the 100 memes most used on [imgflip](https://imgflip.com) in the last 30 days, and merges the search tags from `etichette.json`. No API key needed.
+
+```sh
+go test ./...
+FRAMEDIR=/tmp/frames go test -run 'TestFrame|TestAnteprimaPPM' ./...   # screens as ANSI files
+```
+
+The code and its comments are in Italian; everything on screen is in English.
+
+## Credits
+
+- Templates, example captions and text boxes: [memegen](https://github.com/jacebrowning/memegen) by Jace Browning (MIT).
+- Popularity: the [imgflip](https://imgflip.com) API.
+- TUI: [Bubble Tea](https://github.com/charmbracelet/bubbletea), [Bubbles](https://github.com/charmbracelet/bubbles) and [Lip Gloss](https://github.com/charmbracelet/lipgloss) by Charm. Drawing: [gg](https://github.com/fogleman/gg) and [freetype](https://github.com/golang/freetype).
+- Fallback font: [Anton](https://github.com/googlefonts/AntonFont) by The Anton Project Authors (SIL Open Font License 1.1, in `font/OFL.txt`).
+- Browser terminal: [xterm.js](https://github.com/xtermjs/xterm.js) (MIT, license in `web/vendor/`).
+- The idea started from the `meme` command of [nomad-software](https://github.com/nomad-software/meme), whose text drawing this program follows.
+
+## License
+
+MIT, see [LICENSE](LICENSE). The meme images belong to their owners, and the Anton font in `font/` keeps its own license (SIL Open Font License 1.1).

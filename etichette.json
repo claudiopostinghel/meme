@@ -1,0 +1,7496 @@
+{
+ "3hd": {
+  "mood": {
+   "confused": 0.5,
+   "happy": 0.4,
+   "sarcastic": 0.6,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "dragon",
+   "head",
+   "monster",
+   "horn",
+   "tongue",
+   "eye",
+   "scale",
+   "sky"
+  ],
+  "sinonimi": [
+   "ghidorah",
+   "godzilla",
+   "hydra",
+   "threeheads",
+   "silly",
+   "kaiju",
+   "derp"
+  ],
+  "situazioni": [
+   "two serious options and a dumb one",
+   "the odd one out in a group",
+   "one choice that ruins the set",
+   "being the silly friend",
+   "picking the ridiculous option",
+   "everyone agrees except one"
+  ]
+ },
+ "aag": {
+  "mood": {
+   "confused": 0.5,
+   "excited": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "man",
+   "hair",
+   "suit",
+   "tie",
+   "hands",
+   "beard",
+   "television",
+   "interview",
+   "logo",
+   "gesture"
+  ],
+  "sinonimi": [
+   "aliens",
+   "conspiracy",
+   "history",
+   "tsoukalos",
+   "theory",
+   "ufo",
+   "ancient",
+   "guy"
+  ],
+  "situazioni": [
+   "explaining something with a wild theory",
+   "blaming an absurd cause",
+   "refusing the obvious explanation",
+   "sounding confident about nonsense",
+   "presenting a conspiracy as fact"
+  ]
+ },
+ "ackbar": {
+  "mood": {
+   "fear": 0.6,
+   "panic": 0.5,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "alien",
+   "fish",
+   "eyes",
+   "head",
+   "uniform",
+   "creature",
+   "collar"
+  ],
+  "sinonimi": [
+   "ackbar",
+   "admiral",
+   "starwars",
+   "trap",
+   "squid",
+   "mon",
+   "calamari",
+   "scam"
+  ],
+  "situazioni": [
+   "warning about an obvious trap",
+   "spotting a scam",
+   "sensing a setup",
+   "too good to be true offers",
+   "warning friends before they fall for it",
+   "recognizing a bait"
+  ]
+ },
+ "afraid": {
+  "mood": {
+   "awkward": 0.8,
+   "confused": 0.9,
+   "fear": 0.4,
+   "regret": 0.3
+  },
+  "oggetti": [
+   "man",
+   "shirt",
+   "tie",
+   "office",
+   "beard",
+   "desk",
+   "window",
+   "collar",
+   "ceiling"
+  ],
+  "sinonimi": [
+   "andy",
+   "dwyer",
+   "chris",
+   "pratt",
+   "parks",
+   "recreation",
+   "clueless",
+   "asking",
+   "andydwyer"
+  ],
+  "situazioni": [
+   "not understanding something everyone else gets",
+   "being too embarrassed to ask for help",
+   "faking knowledge in a meeting",
+   "missing the explanation and never asking",
+   "nodding along without a clue",
+   "hiding a gap in your knowledge for years"
+  ]
+ },
+ "agnes": {
+  "mood": {
+   "happy": 0.4,
+   "proud": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "woman",
+   "wink",
+   "necklace",
+   "hair",
+   "grass",
+   "sweater",
+   "collar",
+   "man",
+   "field",
+   "tongue"
+  ],
+  "sinonimi": [
+   "agatha",
+   "harkness",
+   "wanda",
+   "wandavision",
+   "winking",
+   "wink",
+   "marvel",
+   "kathryn",
+   "hahn"
+  ],
+  "situazioni": [
+   "lying with total confidence",
+   "clicking agree without reading",
+   "getting away with something",
+   "hinting that you know more than you say",
+   "an obvious sarcastic claim",
+   "playing dumb on purpose"
+  ]
+ },
+ "aint-got-time": {
+  "mood": {
+   "annoyed": 0.7,
+   "dismissive": 0.6,
+   "sarcastic": 0.7,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "woman",
+   "headscarf",
+   "street",
+   "brick",
+   "wall",
+   "news",
+   "logo",
+   "top",
+   "sidewalk",
+   "face"
+  ],
+  "sinonimi": [
+   "sweet",
+   "brown",
+   "nobody",
+   "time",
+   "interview",
+   "reporter",
+   "busy",
+   "nope"
+  ],
+  "situazioni": [
+   "refusing to deal with nonsense",
+   "being too busy for drama",
+   "dismissing extra work",
+   "rejecting a tedious task",
+   "no patience for someone's problems",
+   "opting out of a hassle"
+  ]
+ },
+ "ams": {
+  "mood": {
+   "awkward": 1.0,
+   "confused": 0.5,
+   "fear": 0.3,
+   "regret": 0.3
+  },
+  "oggetti": [
+   "seal",
+   "whiskers",
+   "eyes",
+   "neck",
+   "sand",
+   "face",
+   "nose",
+   "fur"
+  ],
+  "sinonimi": [
+   "seal",
+   "cringe",
+   "uncomfortable",
+   "moment",
+   "sideeye",
+   "awkwardseal",
+   "walrus"
+  ],
+  "situazioni": [
+   "sitting through an uncomfortable moment",
+   "hearing something you should not have heard",
+   "being stuck in an awkward conversation",
+   "walking in at the worst time",
+   "not knowing where to look",
+   "cringing quietly in public"
+  ]
+ },
+ "ants": {
+  "mood": {
+   "annoyed": 0.5,
+   "sarcastic": 0.9,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "man",
+   "cartoon",
+   "suit",
+   "tie",
+   "office",
+   "desk",
+   "chair",
+   "ceiling",
+   "eyes"
+  ],
+  "sinonimi": [
+   "archer",
+   "sterling",
+   "ants",
+   "cartoon",
+   "spy",
+   "rhetorical",
+   "phrasing"
+  ],
+  "situazioni": [
+   "warning about the obvious consequence",
+   "pointing out that a bad idea causes a known disaster",
+   "answering a stupid question with a rhetorical one",
+   "explaining cause and effect sarcastically",
+   "predicting the mess someone is about to make"
+  ]
+ },
+ "apcr": {
+  "mood": {
+   "awkward": 0.4,
+   "happy": 0.3,
+   "proud": 0.5,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "man",
+   "truck",
+   "mullet",
+   "beard",
+   "ring",
+   "trees",
+   "mirror",
+   "chest",
+   "straw"
+  ],
+  "sinonimi": [
+   "redneck",
+   "mullet",
+   "hillbilly",
+   "pickup",
+   "country",
+   "tolerant",
+   "apcr",
+   "southern"
+  ],
+  "situazioni": [
+   "a surprisingly progressive take from an unexpected person",
+   "being open minded but still yourself",
+   "supporting someone with a rough edge",
+   "breaking a stereotype halfway",
+   "well meaning but clumsy tolerance",
+   "saying the right thing the wrong way"
+  ]
+ },
+ "astronaut": {
+  "mood": {
+   "betrayal": 0.7,
+   "confused": 0.6,
+   "fear": 0.4,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "astronaut",
+   "space",
+   "earth",
+   "gun",
+   "helmet",
+   "stars",
+   "flag",
+   "planet",
+   "spacesuit",
+   "pistol"
+  ],
+  "sinonimi": [
+   "betrayal",
+   "conspiracy",
+   "revelation",
+   "wait",
+   "always",
+   "spaceman",
+   "backstab",
+   "truth"
+  ],
+  "situazioni": [
+   "realizing something was always true",
+   "learning an uncomfortable fact",
+   "revealing a conspiracy",
+   "being told the obvious too late",
+   "shattering someone's illusion",
+   "silencing whoever noticed"
+  ]
+ },
+ "atis": {
+  "mood": {
+   "celebrate": 0.3,
+   "happy": 0.6,
+   "sarcastic": 0.9,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "men",
+   "suits",
+   "party",
+   "glasses",
+   "wine",
+   "room",
+   "mirror",
+   "laughing",
+   "cane"
+  ],
+  "sinonimi": [
+   "reagan",
+   "presidents",
+   "laughing",
+   "politicians",
+   "joke",
+   "punchline",
+   "gathering",
+   "bush"
+  ],
+  "situazioni": [
+   "telling a joke that lands perfectly",
+   "an inside joke among people in power",
+   "saying something absurd with a straight face",
+   "everyone laughing at an obvious lie",
+   "recounting a ridiculous claim",
+   "mocking a promise nobody believes"
+  ]
+ },
+ "away": {
+  "mood": {
+   "confused": 0.5,
+   "fear": 0.4,
+   "sarcastic": 0.5,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "leather",
+   "jacket",
+   "lab",
+   "lamp",
+   "scientist",
+   "curls",
+   "chest"
+  ],
+  "sinonimi": [
+   "goldblum",
+   "malcolm",
+   "jurassic",
+   "dinosaurs",
+   "scientist",
+   "chaos",
+   "uh"
+  ],
+  "situazioni": [
+   "something happening despite all precautions",
+   "nature beating the plan",
+   "an unstoppable outcome",
+   "warning that this will go wrong",
+   "skeptical of a risky idea"
+  ]
+ },
+ "awesome": {
+  "mood": {
+   "happy": 0.7,
+   "proud": 0.8,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "penguin",
+   "bird",
+   "red",
+   "background",
+   "wings",
+   "beak",
+   "rays"
+  ],
+  "sinonimi": [
+   "socially",
+   "penguin",
+   "adelie",
+   "cool",
+   "smooth",
+   "win",
+   "confident"
+  ],
+  "situazioni": [
+   "nailing a social moment",
+   "accidentally being cool",
+   "when everything goes your way in public",
+   "a small victory in front of people",
+   "being unexpectedly smooth"
+  ]
+ },
+ "awesome-awkward": {
+  "mood": {
+   "awkward": 0.8,
+   "proud": 0.3,
+   "regret": 0.5
+  },
+  "oggetti": [
+   "penguin",
+   "bird",
+   "red",
+   "blue",
+   "background",
+   "wings",
+   "beak",
+   "split"
+  ],
+  "sinonimi": [
+   "socially",
+   "penguin",
+   "adelie",
+   "redblue",
+   "confidence",
+   "cringe",
+   "flip"
+  ],
+  "situazioni": [
+   "starting great and then ruining it",
+   "a win that turns into embarrassment",
+   "confidence followed by a faceplant",
+   "peaking too early",
+   "when the good moment collapses"
+  ]
+ },
+ "awkward": {
+  "mood": {
+   "awkward": 0.9,
+   "fear": 0.3,
+   "regret": 0.6,
+   "sad": 0.4
+  },
+  "oggetti": [
+   "penguin",
+   "bird",
+   "blue",
+   "background",
+   "wings",
+   "beak",
+   "rays"
+  ],
+  "sinonimi": [
+   "socially",
+   "penguin",
+   "adelie",
+   "cringe",
+   "shy",
+   "anxiety",
+   "introvert"
+  ],
+  "situazioni": [
+   "embarrassing yourself in public",
+   "failing at basic small talk",
+   "wanting to disappear after saying something",
+   "social anxiety in action",
+   "messing up an easy interaction"
+  ]
+ },
+ "awkward-awesome": {
+  "mood": {
+   "awkward": 0.6,
+   "happy": 0.5,
+   "proud": 0.6
+  },
+  "oggetti": [
+   "penguin",
+   "bird",
+   "blue",
+   "red",
+   "background",
+   "wings",
+   "beak",
+   "split"
+  ],
+  "sinonimi": [
+   "socially",
+   "penguin",
+   "adelie",
+   "bluered",
+   "luck",
+   "redemption",
+   "flip"
+  ],
+  "situazioni": [
+   "an embarrassing move that turns out great",
+   "accidentally doing the right thing",
+   "failing upward",
+   "a cringe moment with a happy ending",
+   "getting lucky after a blunder"
+  ]
+ },
+ "bad": {
+  "mood": {
+   "disappointment": 0.6,
+   "disgust": 0.6,
+   "sarcastic": 0.8
+  },
+  "oggetti": [
+   "lobster",
+   "crab",
+   "hands",
+   "bowtie",
+   "tuxedo",
+   "theater",
+   "audience",
+   "seats",
+   "glasses",
+   "man"
+  ],
+  "sinonimi": [
+   "zoidberg",
+   "futurama",
+   "lobster",
+   "doctor",
+   "shame",
+   "opera",
+   "woopwoop"
+  ],
+  "situazioni": [
+   "shaming someone for a bad take",
+   "reacting to terrible work",
+   "mock disappointment at a friend",
+   "calling out a low effort post",
+   "judging someone harshly for fun"
+  ]
+ },
+ "badchoice": {
+  "mood": {
+   "disgust": 0.6,
+   "regret": 0.9,
+   "sad": 0.3,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "milk",
+   "carton",
+   "shirt",
+   "leaves",
+   "wall",
+   "hand",
+   "sweat"
+  ],
+  "sinonimi": [
+   "anchorman",
+   "ronburgundy",
+   "burgundy",
+   "willferrell",
+   "ferrell",
+   "milk",
+   "mistake",
+   "brick"
+  ],
+  "situazioni": [
+   "regretting a decision immediately",
+   "admitting you picked wrong",
+   "a hot day made worse",
+   "owning up to a dumb idea",
+   "the consequences of a bad call"
+  ]
+ },
+ "balloon": {
+  "mood": {
+   "despair": 0.7,
+   "excited": 0.4,
+   "fear": 0.6,
+   "regret": 0.5
+  },
+  "oggetti": [
+   "balloon",
+   "cartoon",
+   "man",
+   "monster",
+   "hands",
+   "arms",
+   "sky",
+   "sweat",
+   "figure",
+   "blob"
+  ],
+  "sinonimi": [
+   "runningaway",
+   "grabbed",
+   "anxiety",
+   "pulled",
+   "stickman",
+   "chasing",
+   "blocked",
+   "reaching"
+  ],
+  "situazioni": [
+   "something ruins the good thing you wanted",
+   "anxiety blocking an opportunity",
+   "reaching for happiness and being held back",
+   "a problem grabbing you at the worst moment",
+   "being dragged away from what you enjoy"
+  ]
+ },
+ "bd": {
+  "mood": {
+   "awkward": 0.8,
+   "disgust": 0.5,
+   "sarcastic": 0.4,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "ponytail",
+   "beard",
+   "acne",
+   "face",
+   "background"
+  ],
+  "sinonimi": [
+   "gentleman",
+   "nerd",
+   "neckbeard",
+   "loser",
+   "creep",
+   "fedora",
+   "nice guy",
+   "dweller"
+  ],
+  "situazioni": [
+   "bragging about something pathetic",
+   "making a lame excuse",
+   "being a self-important nerd",
+   "creepy oversharing",
+   "pretending to be superior online",
+   "avoiding effort with a bad reason"
+  ]
+ },
+ "because": {
+  "mood": {
+   "angry": 0.3,
+   "awkward": 0.5,
+   "sarcastic": 0.8,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "poster",
+   "sign",
+   "car",
+   "bushes",
+   "mustache",
+   "billboard"
+  ],
+  "sinonimi": [
+   "mib",
+   "willsmith",
+   "smith",
+   "agentj",
+   "jay",
+   "twopanel",
+   "lecture"
+  ],
+  "situazioni": [
+   "making a fair point then undercutting it",
+   "calling out a prejudice",
+   "admitting you did the thing anyway",
+   "a serious lecture with a punchline",
+   "defending yourself badly"
+  ]
+ },
+ "bender": {
+  "mood": {
+   "angry": 0.5,
+   "sarcastic": 0.8,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "robot",
+   "cigar",
+   "cartoon",
+   "metal",
+   "door",
+   "antenna",
+   "teeth",
+   "eyes"
+  ],
+  "sinonimi": [
+   "futurama",
+   "blackjack",
+   "bite",
+   "shiny",
+   "rodriguez",
+   "own",
+   "park"
+  ],
+  "situazioni": [
+   "storming off to do it yourself",
+   "rejecting a group and going solo",
+   "quitting in a huff",
+   "building your own alternative",
+   "petty revenge plans",
+   "declaring independence"
+  ]
+ },
+ "bihw": {
+  "mood": {
+   "proud": 0.7,
+   "resignation": 0.6,
+   "sarcastic": 0.5,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "man",
+   "farmer",
+   "cap",
+   "overalls",
+   "shirt",
+   "field",
+   "corn",
+   "sky",
+   "hills",
+   "grass"
+  ],
+  "sinonimi": [
+   "honest",
+   "work",
+   "farmerman",
+   "peasant",
+   "hardwork",
+   "job",
+   "humble"
+  ],
+  "situazioni": [
+   "doing humble unglamorous work",
+   "being proud of a small job",
+   "settling for a modest result",
+   "working a boring day job",
+   "shipping something crude that works",
+   "accepting low pay"
+  ]
+ },
+ "bilbo": {
+  "mood": {
+   "confused": 0.3,
+   "regret": 0.5,
+   "sad": 0.4,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "ring",
+   "hands",
+   "hair",
+   "coat",
+   "face",
+   "door",
+   "scarf"
+  ],
+  "sinonimi": [
+   "lotr",
+   "hobbit",
+   "baggins",
+   "precious",
+   "ring",
+   "tolkien",
+   "whynot",
+   "temptation"
+  ],
+  "situazioni": [
+   "justifying a bad decision",
+   "being tempted to keep something",
+   "rationalizing greed",
+   "slipping back into an old habit",
+   "talking yourself into it",
+   "refusing to let go"
+  ]
+ },
+ "biw": {
+  "mood": {
+   "excited": 0.7,
+   "happy": 0.4,
+   "sarcastic": 0.5,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "wolf",
+   "pup",
+   "flowers",
+   "grass",
+   "field",
+   "mouth",
+   "ears",
+   "fur",
+   "meadow"
+  ],
+  "sinonimi": [
+   "wolf",
+   "pup",
+   "insanity",
+   "howling",
+   "cub",
+   "babywolf",
+   "howl",
+   "mini"
+  ],
+  "situazioni": [
+   "doing something mildly reckless",
+   "small scale rebellion",
+   "acting tough about something harmless",
+   "a tiny act of chaos",
+   "bragging about a low stakes risk",
+   "cute but troublemaking behavior"
+  ]
+ },
+ "blb": {
+  "mood": {
+   "despair": 0.6,
+   "regret": 0.5,
+   "sad": 0.5,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "boy",
+   "braces",
+   "sweater",
+   "vest",
+   "collar",
+   "smile",
+   "hair",
+   "freckles",
+   "backdrop"
+  ],
+  "sinonimi": [
+   "brian",
+   "badluck",
+   "unlucky",
+   "loser",
+   "misfortune",
+   "nerd",
+   "yearbook",
+   "kid"
+  ],
+  "situazioni": [
+   "everything going wrong at the worst time",
+   "a good thing immediately turning bad",
+   "having terrible luck",
+   "an ironic misfortune",
+   "trying something and it backfiring",
+   "the universe picking on you"
+  ]
+ },
+ "boat": {
+  "mood": {
+   "bored": 0.3,
+   "excited": 0.5,
+   "sarcastic": 0.4,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "cat",
+   "newspaper",
+   "cup",
+   "saucer",
+   "table",
+   "curtain",
+   "window",
+   "suit",
+   "coffee"
+  ],
+  "sinonimi": [
+   "boatcat",
+   "businesscat",
+   "shopping",
+   "splurge",
+   "yacht",
+   "impulse",
+   "kitty"
+  ],
+  "situazioni": [
+   "impulse buying after seeing an ad",
+   "deciding you deserve a treat",
+   "reading something and changing your life plan",
+   "making a bad financial decision",
+   "daydreaming about an expensive purchase",
+   "convincing yourself you need it"
+  ]
+ },
+ "bongo": {
+  "mood": {
+   "excited": 0.8,
+   "happy": 0.6,
+   "sarcastic": 0.3,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "cat",
+   "paws",
+   "arms",
+   "table",
+   "drawing",
+   "muscle",
+   "crack",
+   "line",
+   "kitten",
+   "sketch"
+  ],
+  "sinonimi": [
+   "bongocat",
+   "drum",
+   "bongos",
+   "slap",
+   "smack",
+   "meme cat",
+   "keyboard"
+  ],
+  "situazioni": [
+   "making noise loudly",
+   "hitting something over and over",
+   "spamming a key",
+   "playing music badly",
+   "doing a task with too much energy",
+   "waking everyone up",
+   "typing furiously"
+  ]
+ },
+ "both": {
+  "mood": {
+   "excited": 0.4,
+   "happy": 0.7,
+   "sarcastic": 0.3,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "girl",
+   "child",
+   "dress",
+   "hair",
+   "kitchen",
+   "cactus",
+   "shelf",
+   "face"
+  ],
+  "sinonimi": [
+   "porque",
+   "losdos",
+   "tacos",
+   "oldelpaso",
+   "girl",
+   "kid",
+   "whynotboth"
+  ],
+  "situazioni": [
+   "refusing to choose between options",
+   "wanting everything at once",
+   "rejecting a false dilemma",
+   "proposing a compromise",
+   "taking both choices",
+   "why pick one"
+  ]
+ },
+ "box": {
+  "mood": {
+   "despair": 0.9,
+   "fear": 0.7,
+   "panic": 0.6,
+   "sad": 0.6
+  },
+  "oggetti": [
+   "man",
+   "face",
+   "tears",
+   "sky",
+   "suit",
+   "cut",
+   "eyes",
+   "field"
+  ],
+  "sinonimi": [
+   "seven",
+   "se7en",
+   "brad",
+   "pitt",
+   "mills",
+   "detective",
+   "thebox",
+   "fincher"
+  ],
+  "situazioni": [
+   "dreading an unknown answer",
+   "asking what is inside",
+   "fearing bad news",
+   "opening something you should not",
+   "demanding the truth",
+   "desperate for an explanation"
+  ]
+ },
+ "bs": {
+  "mood": {
+   "amused": 0.5,
+   "disgust": 0.3,
+   "sarcastic": 0.8,
+   "skeptical": 0.7
+  },
+  "oggetti": [
+   "shark",
+   "hand",
+   "beach",
+   "ocean",
+   "waves",
+   "sand",
+   "arm",
+   "fin",
+   "sky",
+   "water"
+  ],
+  "sinonimi": [
+   "bullshark",
+   "bull",
+   "pun",
+   "fish",
+   "catch",
+   "lie",
+   "cap",
+   "nonsense"
+  ],
+  "situazioni": [
+   "calling out an obvious lie",
+   "reacting to nonsense",
+   "catching someone in the act",
+   "pointing at a suspicious claim",
+   "punning on bull",
+   "labeling something fake"
+  ]
+ },
+ "bus": {
+  "mood": {
+   "bored": 0.3,
+   "happy": 0.5,
+   "hopeful": 0.4,
+   "sad": 0.5
+  },
+  "oggetti": [
+   "bus",
+   "man",
+   "window",
+   "seat",
+   "rock",
+   "wall",
+   "mountain",
+   "sunset",
+   "cartoon",
+   "road"
+  ],
+  "sinonimi": [
+   "perspective",
+   "outlook",
+   "twoguys",
+   "optimism",
+   "pessimism",
+   "window",
+   "mindset"
+  ],
+  "situazioni": [
+   "same situation seen two ways",
+   "optimist versus pessimist",
+   "choosing your perspective",
+   "one person miserable one happy",
+   "the view depends on where you sit",
+   "attitude changes everything"
+  ]
+ },
+ "buzz": {
+  "mood": {
+   "bored": 0.5,
+   "excited": 0.4,
+   "sarcastic": 0.7,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "buzz",
+   "woody",
+   "cowboy",
+   "spaceman",
+   "toys",
+   "hand",
+   "room",
+   "hat",
+   "arm",
+   "cartoon"
+  ],
+  "sinonimi": [
+   "everywhere",
+   "lightyear",
+   "toystory",
+   "pointing",
+   "xeverywhere",
+   "look",
+   "cowboy",
+   "spaceranger"
+  ],
+  "situazioni": [
+   "pointing out something is everywhere",
+   "noticing a pattern repeating endlessly",
+   "complaining about an overused thing",
+   "showing how common a problem is",
+   "the same thing in every direction"
+  ]
+ },
+ "cake": {
+  "mood": {
+   "awkward": 0.6,
+   "disappointed": 0.8,
+   "resignation": 0.6,
+   "sad": 0.6,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "mustache",
+   "tie",
+   "desk",
+   "stapler",
+   "badge",
+   "papers",
+   "office",
+   "shirt",
+   "pens"
+  ],
+  "sinonimi": [
+   "milton",
+   "officespace",
+   "stapler",
+   "swingline",
+   "tps",
+   "cubicle",
+   "employee",
+   "nerd"
+  ],
+  "situazioni": [
+   "being promised something that never arrived",
+   "feeling ignored at work",
+   "quietly complaining about broken promises",
+   "showing up for a perk that does not exist",
+   "mumbling frustration instead of confronting"
+  ]
+ },
+ "captain": {
+  "mood": {
+   "excited": 0.4,
+   "proud": 0.6,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "man",
+   "pirate",
+   "finger",
+   "boat",
+   "ship",
+   "hand",
+   "face",
+   "shirt"
+  ],
+  "sinonimi": [
+   "somali",
+   "hijack",
+   "phillips",
+   "captain",
+   "takeover",
+   "boss",
+   "muse",
+   "leader"
+  ],
+  "situazioni": [
+   "taking over something",
+   "claiming leadership",
+   "announcing you are in charge now",
+   "a junior replacing the boss",
+   "seizing control of a project",
+   "declaring a takeover"
+  ]
+ },
+ "captain-america": {
+  "mood": {
+   "angry": 0.4,
+   "awkward": 0.6,
+   "excited": 0.4,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "men",
+   "elevator",
+   "suit",
+   "agent",
+   "fight",
+   "punch",
+   "panels",
+   "tie",
+   "shield"
+  ],
+  "sinonimi": [
+   "marvel",
+   "avengers",
+   "dadjoke",
+   "steve",
+   "rogers",
+   "pun",
+   "lift",
+   "winter soldier"
+  ],
+  "situazioni": [
+   "telling a bad joke to a crowd",
+   "setting up a pun",
+   "saying something that starts a fight",
+   "a group turning on one person",
+   "delivering a punchline with confidence",
+   "an argument escalating fast"
+  ]
+ },
+ "cb": {
+  "mood": {
+   "awkward": 0.6,
+   "regret": 0.7,
+   "sad": 0.4,
+   "smug": 0.3
+  },
+  "oggetti": [
+   "bear",
+   "log",
+   "claws",
+   "paws",
+   "snout",
+   "ears",
+   "wood",
+   "rock"
+  ],
+  "sinonimi": [
+   "confession",
+   "secret",
+   "guilt",
+   "admit",
+   "cub",
+   "sunbear",
+   "sorry"
+  ],
+  "situazioni": [
+   "admitting something shameful",
+   "confessing a secret",
+   "owning up to a bad habit",
+   "revealing what you really did",
+   "guilty admission online"
+  ]
+ },
+ "cbb": {
+  "mood": {
+   "excited": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "rabbit",
+   "bunny",
+   "hammer",
+   "sickle",
+   "star",
+   "arm",
+   "cartoon",
+   "field"
+  ],
+  "sinonimi": [
+   "communism",
+   "soviet",
+   "ours",
+   "bugs",
+   "looney",
+   "comrade",
+   "ussr",
+   "socialism"
+  ],
+  "situazioni": [
+   "claiming something as collective property",
+   "taking credit for the group",
+   "joking about socialism",
+   "sharing what isn't yours",
+   "declaring everything belongs to everyone"
+  ]
+ },
+ "cbg": {
+  "mood": {
+   "angry": 0.4,
+   "disgust": 0.8,
+   "sarcastic": 0.7,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "man",
+   "cartoon",
+   "ponytail",
+   "shirt",
+   "hand",
+   "belly",
+   "face"
+  ],
+  "sinonimi": [
+   "simpsons",
+   "worst",
+   "nerd",
+   "jeff",
+   "albertson",
+   "comic",
+   "gatekeeper",
+   "review"
+  ],
+  "situazioni": [
+   "declaring something the worst ever",
+   "nitpicking a nerd topic",
+   "gatekeeping a fandom",
+   "dramatic overreaction to a small flaw",
+   "reviewing something harshly"
+  ]
+ },
+ "center": {
+  "mood": {
+   "angry": 0.6,
+   "confused": 0.6,
+   "disgust": 0.4,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "model",
+   "building",
+   "table",
+   "hair",
+   "tie",
+   "room"
+  ],
+  "sinonimi": [
+   "zoolander",
+   "derek",
+   "ants",
+   "tiny",
+   "small",
+   "stiller",
+   "model",
+   "school"
+  ],
+  "situazioni": [
+   "something is way too small",
+   "complaining about tiny size",
+   "unveiling a disappointing result",
+   "misunderstanding a plan",
+   "outraged at bad design",
+   "expecting bigger"
+  ]
+ },
+ "ch": {
+  "mood": {
+   "regret": 0.4,
+   "sarcastic": 0.7,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "man",
+   "superhero",
+   "costume",
+   "eye",
+   "finger",
+   "cape",
+   "crowd",
+   "workers",
+   "truck",
+   "shovel",
+   "cartoon"
+  ],
+  "sinonimi": [
+   "hindsight",
+   "southpark",
+   "hero",
+   "toolate",
+   "advice",
+   "obvious",
+   "captain"
+  ],
+  "situazioni": [
+   "pointing out the obvious too late",
+   "useless advice after the disaster",
+   "telling someone what they should have done",
+   "unhelpful commentary",
+   "smug retrospective takes"
+  ]
+ },
+ "chair": {
+  "mood": {
+   "angry": 0.9,
+   "frustrated": 0.8,
+   "sarcastic": 0.6,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "man",
+   "cap",
+   "beard",
+   "chair",
+   "office",
+   "microwave",
+   "paper",
+   "desk",
+   "wall",
+   "tattoo"
+  ],
+  "sinonimi": [
+   "americanchopper",
+   "argument",
+   "shouting",
+   "debate",
+   "fight",
+   "orangecounty",
+   "yelling",
+   "thrown"
+  ],
+  "situazioni": [
+   "an argument escalating into a fight",
+   "going in circles in a debate",
+   "two people talking past each other",
+   "a discussion that ends in throwing things",
+   "back and forth until someone snaps",
+   "the same point repeated louder"
+  ]
+ },
+ "cheems": {
+  "mood": {
+   "awkward": 0.5,
+   "regret": 0.3,
+   "sad": 0.5,
+   "tired": 0.7
+  },
+  "oggetti": [
+   "dog",
+   "shiba",
+   "fur",
+   "paws",
+   "ears",
+   "snout",
+   "white background"
+  ],
+  "sinonimi": [
+   "doge",
+   "shiba",
+   "dog",
+   "balltze",
+   "swole",
+   "burger",
+   "weak",
+   "puppy"
+  ],
+  "situazioni": [
+   "being weak and whiny about a task",
+   "dreading something you have to do",
+   "the pathetic version of yourself",
+   "complaining instead of acting",
+   "saying something that jinxes it"
+  ]
+ },
+ "chosen": {
+  "mood": {
+   "angry": 0.6,
+   "despair": 0.8,
+   "disappointment": 0.8,
+   "regret": 0.7
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "robe",
+   "lava",
+   "fire",
+   "hair",
+   "face",
+   "smoke",
+   "rock"
+  ],
+  "sinonimi": [
+   "obiwan",
+   "kenobi",
+   "starwars",
+   "anakin",
+   "mustafar",
+   "betrayal",
+   "jedi",
+   "ewan"
+  ],
+  "situazioni": [
+   "betrayed by someone you believed in",
+   "a trusted tool failing you",
+   "disappointment in a promising project",
+   "reacting to a friend selling out",
+   "when the reliable thing breaks"
+  ]
+ },
+ "cmm": {
+  "mood": {
+   "confident": 0.6,
+   "proud": 0.5,
+   "sarcastic": 0.7,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "man",
+   "table",
+   "sign",
+   "banner",
+   "mug",
+   "coffee",
+   "chair",
+   "microphone",
+   "camera",
+   "campus",
+   "bricks"
+  ],
+  "sinonimi": [
+   "debate",
+   "hottake",
+   "opinion",
+   "prove",
+   "crowder",
+   "argue",
+   "sign",
+   "convince"
+  ],
+  "situazioni": [
+   "stating a controversial opinion",
+   "daring people to argue with you",
+   "posting a hot take",
+   "defending a stubborn belief",
+   "inviting a debate you will not lose"
+  ]
+ },
+ "country": {
+  "mood": {
+   "confused": 0.7,
+   "excited": 0.3,
+   "happy": 0.4,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "doctor",
+   "coat",
+   "firefighters",
+   "hose",
+   "bottle",
+   "water",
+   "building",
+   "tie"
+  ],
+  "sinonimi": [
+   "drnick",
+   "simpsons",
+   "inflammable",
+   "riviera",
+   "cartoon",
+   "absurd",
+   "america"
+  ],
+  "situazioni": [
+   "discovering a ridiculous contradiction",
+   "being amazed by dumb rules",
+   "language makes no sense",
+   "cheerfully missing the point",
+   "reacting to absurd trivia",
+   "learning something backwards"
+  ]
+ },
+ "crazypills": {
+  "mood": {
+   "angry": 0.8,
+   "confused": 0.7,
+   "despair": 0.5,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "man",
+   "wig",
+   "hair",
+   "teeth",
+   "goatee",
+   "jacket",
+   "scarf",
+   "sign",
+   "stage"
+  ],
+  "sinonimi": [
+   "mugatu",
+   "zoolander",
+   "pills",
+   "insane",
+   "crazy",
+   "willferrell",
+   "madness"
+  ],
+  "situazioni": [
+   "being the only sane person in the room",
+   "nobody else sees the obvious problem",
+   "losing patience with a bad decision",
+   "questioning your own sanity at work",
+   "arguing against something absurd",
+   "reacting to a nonsense meeting"
+  ]
+ },
+ "crow": {
+  "mood": {
+   "awkward": 0.8,
+   "despair": 0.4,
+   "regret": 0.6,
+   "sad": 0.7
+  },
+  "oggetti": [
+   "crow",
+   "bird",
+   "microphone",
+   "stool",
+   "stage",
+   "audience",
+   "cards",
+   "speech",
+   "wall"
+  ],
+  "sinonimi": [
+   "standupcrow",
+   "comediancrow",
+   "raven",
+   "heckled",
+   "openmic",
+   "bombing",
+   "cawcaw"
+  ],
+  "situazioni": [
+   "bombing with a joke nobody liked",
+   "getting harsh feedback on your work",
+   "realizing your material is bad",
+   "being heckled by a crowd",
+   "trying the same joke again anyway",
+   "quietly reworking your notes after failure"
+  ]
+ },
+ "crowd": {
+  "mood": {
+   "celebrate": 0.9,
+   "excited": 0.8,
+   "happy": 0.7
+  },
+  "oggetti": [
+   "crowd",
+   "bar",
+   "screen",
+   "people",
+   "pub",
+   "flag",
+   "bottles",
+   "poster",
+   "fans",
+   "counter"
+  ],
+  "sinonimi": [
+   "pub",
+   "football",
+   "soccer",
+   "cheer",
+   "goal",
+   "greenscreen",
+   "party",
+   "hooray"
+  ],
+  "situazioni": [
+   "celebrating a win together",
+   "the whole team cheering at once",
+   "a build finally passing",
+   "collective relief after a scare",
+   "everyone reacting to good news at the same time"
+  ]
+ },
+ "cryingfloor": {
+  "mood": {
+   "despair": 0.9,
+   "resignation": 0.6,
+   "sad": 0.9,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "person",
+   "puddle",
+   "tears",
+   "floor",
+   "drawing",
+   "figure",
+   "eye"
+  ],
+  "sinonimi": [
+   "crying",
+   "tears",
+   "puddle",
+   "meltdown",
+   "sobbing",
+   "sad",
+   "depressed",
+   "lying"
+  ],
+  "situazioni": [
+   "breaking down over something small",
+   "melting into a puddle of sadness",
+   "giving up completely",
+   "crying dramatically",
+   "being emotionally destroyed"
+  ]
+ },
+ "db": {
+  "mood": {
+   "angry": 0.5,
+   "guilty": 0.6,
+   "sarcastic": 0.4,
+   "tempted": 0.9
+  },
+  "oggetti": [
+   "man",
+   "woman",
+   "girlfriend",
+   "street",
+   "red",
+   "dress",
+   "couple",
+   "city",
+   "shirt",
+   "crowd",
+   "sidewalk"
+  ],
+  "sinonimi": [
+   "cheating",
+   "disloyal",
+   "boyfriend",
+   "wandering",
+   "eye",
+   "temptation",
+   "unfaithful",
+   "flirting"
+  ],
+  "situazioni": [
+   "being tempted by something new",
+   "abandoning the old for the shiny thing",
+   "getting distracted from what matters",
+   "picking a new tool over the reliable one",
+   "cheating on your own priorities",
+   "chasing a trend",
+   "ignoring the loyal option"
+  ]
+ },
+ "dbg": {
+  "mood": {
+   "awkward": 0.4,
+   "disappointment": 0.9,
+   "regret": 0.5,
+   "sad": 0.7
+  },
+  "oggetti": [
+   "man",
+   "face",
+   "smile",
+   "panels",
+   "curtain",
+   "shirt",
+   "room"
+  ],
+  "sinonimi": [
+   "disappointed",
+   "letdown",
+   "expectation",
+   "reality",
+   "smile",
+   "gutted",
+   "reaction"
+  ],
+  "situazioni": [
+   "excitement turning into disappointment",
+   "expectation versus reality",
+   "reading the small print after saying yes",
+   "a good news that immediately gets ruined",
+   "hope collapsing in one second"
+  ]
+ },
+ "dg": {
+  "mood": {
+   "disgust": 0.4,
+   "guilty": 0.5,
+   "sarcastic": 0.6,
+   "tempted": 0.9
+  },
+  "oggetti": [
+   "man",
+   "woman",
+   "couple",
+   "street",
+   "shirt",
+   "jeans",
+   "backpack",
+   "sidewalk",
+   "shops",
+   "people"
+  ],
+  "sinonimi": [
+   "boyfriend",
+   "cheating",
+   "temptation",
+   "jealous",
+   "distracted",
+   "unfaithful",
+   "couple"
+  ],
+  "situazioni": [
+   "being tempted by something new",
+   "abandoning the old thing for the shiny one",
+   "getting distracted from what you should focus on",
+   "cheating on a tool, brand or habit",
+   "wanting what you cannot have"
+  ]
+ },
+ "disastergirl": {
+  "mood": {
+   "celebrate": 0.4,
+   "evil": 0.7,
+   "sarcastic": 0.6,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "girl",
+   "fire",
+   "house",
+   "firetruck",
+   "firefighter",
+   "smoke",
+   "hose",
+   "street",
+   "child",
+   "smirk"
+  ],
+  "sinonimi": [
+   "arson",
+   "chaos",
+   "burning",
+   "evil",
+   "smirk",
+   "kid",
+   "firegirl",
+   "planned"
+  ],
+  "situazioni": [
+   "enjoying chaos you caused",
+   "watching everything burn on purpose",
+   "pretending innocence after ruining something",
+   "taking quiet pride in disaster",
+   "no regrets about the mess"
+  ]
+ },
+ "dodgson": {
+  "mood": {
+   "bored": 0.3,
+   "excited": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "hat",
+   "sunglasses",
+   "table",
+   "food",
+   "cup",
+   "plate",
+   "restaurant",
+   "shirt",
+   "chair",
+   "roof"
+  ],
+  "sinonimi": [
+   "nedry",
+   "jurassic",
+   "park",
+   "dinosaur",
+   "nobody",
+   "cares",
+   "shave",
+   "ice"
+  ],
+  "situazioni": [
+   "pointing out that nobody is paying attention",
+   "blowing someone's cover loudly",
+   "mocking a failed secret",
+   "reacting to being ignored",
+   "calling out something everyone pretends not to notice"
+  ]
+ },
+ "doge": {
+  "mood": {
+   "confused": 0.7,
+   "excited": 0.6,
+   "happy": 0.6,
+   "silly": 0.9
+  },
+  "oggetti": [
+   "dog",
+   "shiba",
+   "fur",
+   "eyes",
+   "snout",
+   "ears",
+   "wall",
+   "face"
+  ],
+  "sinonimi": [
+   "shiba",
+   "dogecoin",
+   "wow",
+   "crypto",
+   "puppy",
+   "such",
+   "inu"
+  ],
+  "situazioni": [
+   "being silly about something you barely understand",
+   "praising something in broken excited words",
+   "joking about crypto and coins",
+   "mock amazement at a small achievement",
+   "acting adorably clueless"
+  ]
+ },
+ "dragon": {
+  "mood": {
+   "confused": 0.3,
+   "love": 0.2,
+   "regret": 0.4,
+   "sad": 0.5
+  },
+  "oggetti": [
+   "santa",
+   "girl",
+   "comic",
+   "beard",
+   "hat",
+   "speech",
+   "list",
+   "child"
+  ],
+  "sinonimi": [
+   "santa",
+   "christmas",
+   "wish",
+   "realistic",
+   "comic",
+   "wishlist",
+   "owlturd",
+   "shen"
+  ],
+  "situazioni": [
+   "asking for something impossible",
+   "being told to be realistic",
+   "lowering your expectations",
+   "getting exactly what you asked for anyway",
+   "negotiating a wish down",
+   "wanting the unrealistic thing"
+  ]
+ },
+ "drake": {
+  "mood": {
+   "disgust": 0.4,
+   "happy": 0.5,
+   "sarcastic": 0.6,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "jacket",
+   "hand",
+   "beard",
+   "shirt",
+   "hood",
+   "wall",
+   "panels"
+  ],
+  "sinonimi": [
+   "hotline",
+   "bling",
+   "rapper",
+   "nope",
+   "prefer",
+   "yes",
+   "no",
+   "choice"
+  ],
+  "situazioni": [
+   "rejecting one option and preferring another",
+   "comparing a bad way with a better way",
+   "picking a favorite between two things",
+   "saying no to this, yes to that",
+   "showing a preference between tools"
+  ]
+ },
+ "drowning": {
+  "mood": {
+   "despair": 0.8,
+   "frustrated": 0.8,
+   "resignation": 0.5,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "hand",
+   "water",
+   "sea",
+   "waves",
+   "comic",
+   "panels",
+   "bubbles",
+   "arm"
+  ],
+  "sinonimi": [
+   "highfive",
+   "drown",
+   "comic",
+   "help",
+   "ignored",
+   "sinking",
+   "handshake"
+  ],
+  "situazioni": [
+   "asking for help and getting nothing useful",
+   "someone replying me too instead of helping",
+   "support that makes things worse",
+   "being ignored while you struggle",
+   "useless sympathy from strangers online"
+  ]
+ },
+ "drunk": {
+  "mood": {
+   "happy": 0.5,
+   "regret": 0.4,
+   "silly": 0.9
+  },
+  "oggetti": [
+   "baby",
+   "beer",
+   "glass",
+   "table",
+   "cardigan",
+   "pub",
+   "houses",
+   "garden",
+   "woman"
+  ],
+  "sinonimi": [
+   "baby",
+   "beer",
+   "wasted",
+   "pub",
+   "toddler",
+   "booze",
+   "alcohol"
+  ],
+  "situazioni": [
+   "acting like a mess and owning it",
+   "joking about being wasted",
+   "failing a simple test badly",
+   "a bad decision made confidently",
+   "admitting you cannot handle it"
+  ]
+ },
+ "ds": {
+  "mood": {
+   "awkward": 0.5,
+   "confused": 0.7,
+   "fear": 0.4,
+   "panic": 0.7
+  },
+  "oggetti": [
+   "man",
+   "buttons",
+   "hand",
+   "sweat",
+   "towel",
+   "panels",
+   "shirt",
+   "face"
+  ],
+  "sinonimi": [
+   "twobuttons",
+   "buttons",
+   "choice",
+   "decision",
+   "sweating",
+   "dilemma",
+   "press",
+   "struggle"
+  ],
+  "situazioni": [
+   "choosing between two options",
+   "agonizing over a tiny decision",
+   "both choices being bad",
+   "hesitating under pressure",
+   "picking a side you can't defend"
+  ]
+ },
+ "dsm": {
+  "mood": {
+   "awkward": 0.6,
+   "creepy": 0.9,
+   "fear": 0.5,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "face",
+   "eyes",
+   "lamp",
+   "shirt",
+   "plaid",
+   "room",
+   "shadow",
+   "stare"
+  ],
+  "sinonimi": [
+   "murderer",
+   "creepy",
+   "killer",
+   "dating",
+   "stalker",
+   "tinder",
+   "serial"
+  ],
+  "situazioni": [
+   "saying something sweet that sounds threatening",
+   "a compliment with a dark second meaning",
+   "flirting in the creepiest way possible",
+   "hiding a menace behind a nice line",
+   "being unsettlingly intense about someone"
+  ]
+ },
+ "dwight": {
+  "mood": {
+   "angry": 0.2,
+   "proud": 0.5,
+   "sarcastic": 0.4,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "shirt",
+   "office",
+   "desk",
+   "printer",
+   "hair",
+   "tie"
+  ],
+  "sinonimi": [
+   "schrute",
+   "theoffice",
+   "false",
+   "fact",
+   "beets",
+   "salesman",
+   "nerd",
+   "correction"
+  ],
+  "situazioni": [
+   "correcting someone confidently",
+   "stating a blunt fact",
+   "declaring something false",
+   "being pedantic about details",
+   "shutting down an argument",
+   "acting like the smartest in the room"
+  ]
+ },
+ "elf": {
+  "mood": {
+   "angry": 0.5,
+   "disappointment": 0.5,
+   "disgust": 0.4,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "man",
+   "elf",
+   "hat",
+   "costume",
+   "snowflakes",
+   "lights",
+   "decorations",
+   "collar",
+   "face"
+  ],
+  "sinonimi": [
+   "buddy",
+   "willferrell",
+   "christmas",
+   "liar",
+   "lies",
+   "throne",
+   "santa",
+   "movie"
+  ],
+  "situazioni": [
+   "calling out an obvious lie",
+   "catching someone bluffing",
+   "reacting to a broken promise",
+   "confronting fake claims",
+   "seeing through marketing spin"
+  ]
+ },
+ "elmo": {
+  "mood": {
+   "despair": 0.4,
+   "regret": 0.5,
+   "sarcastic": 0.7,
+   "silly": 0.8
+  },
+  "oggetti": [
+   "puppet",
+   "elmo",
+   "banana",
+   "apple",
+   "powder",
+   "table",
+   "fruit",
+   "wall"
+  ],
+  "sinonimi": [
+   "sesame",
+   "puppet",
+   "cocaine",
+   "drugs",
+   "choosing",
+   "muppet",
+   "snort"
+  ],
+  "situazioni": [
+   "picking the harmful option over the healthy one",
+   "choosing the worst possible thing on purpose",
+   "ignoring the sensible choice",
+   "going straight for the vice",
+   "knowing better and doing it anyway"
+  ]
+ },
+ "ermg": {
+  "mood": {
+   "excited": 0.9,
+   "happy": 0.8,
+   "silly": 0.7
+  },
+  "oggetti": [
+   "girl",
+   "books",
+   "braces",
+   "pigtails",
+   "bag",
+   "vest",
+   "door",
+   "goosebumps",
+   "backpack"
+  ],
+  "sinonimi": [
+   "goosebumps",
+   "braces",
+   "berks",
+   "fangirl",
+   "nerd",
+   "excited",
+   "nineties"
+  ],
+  "situazioni": [
+   "being way too excited about something nerdy",
+   "fangirling over a discovery",
+   "reacting with over the top enthusiasm",
+   "nostalgia for childhood stuff",
+   "shrieking about a favorite thing"
+  ]
+ },
+ "exit": {
+  "mood": {
+   "panic": 0.6,
+   "reckless": 0.8,
+   "regret": 0.5,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "car",
+   "highway",
+   "sign",
+   "exit",
+   "road",
+   "bridge",
+   "guardrail",
+   "trees",
+   "arrow",
+   "smoke",
+   "tires"
+  ],
+  "sinonimi": [
+   "swerve",
+   "offramp",
+   "ramp",
+   "drift",
+   "veer",
+   "detour",
+   "turn",
+   "lastminute"
+  ],
+  "situazioni": [
+   "swerving to the worse option at the last second",
+   "making an impulsive bad decision",
+   "avoiding the sensible path",
+   "derailing a plan on purpose",
+   "taking a detour you know is wrong",
+   "self sabotage in one move"
+  ]
+ },
+ "fa": {
+  "mood": {
+   "awkward": 0.5,
+   "despair": 0.6,
+   "resignation": 0.7,
+   "sad": 0.8
+  },
+  "oggetti": [
+   "face",
+   "drawing",
+   "head",
+   "smile",
+   "eyes",
+   "darkness",
+   "rageface",
+   "glow"
+  ],
+  "sinonimi": [
+   "lonely",
+   "single",
+   "rageface",
+   "foreveralone",
+   "valentine",
+   "loner",
+   "nofriends"
+  ],
+  "situazioni": [
+   "spending valentines day alone",
+   "joking about never finding love",
+   "being the only single friend",
+   "smiling through loneliness",
+   "getting rejected again",
+   "eating dinner by yourself"
+  ]
+ },
+ "facepalm": {
+  "mood": {
+   "disgust": 0.5,
+   "resignation": 0.8,
+   "sarcastic": 0.5,
+   "tired": 0.8
+  },
+  "oggetti": [
+   "man",
+   "hand",
+   "face",
+   "uniform",
+   "chair",
+   "bald",
+   "bridge",
+   "wall"
+  ],
+  "sinonimi": [
+   "picard",
+   "startrek",
+   "captain",
+   "facepalm",
+   "cringe",
+   "annoyed",
+   "sigh"
+  ],
+  "situazioni": [
+   "reacting to something stupid",
+   "giving up on explaining it again",
+   "second hand embarrassment",
+   "when someone repeats the same mistake",
+   "pure exasperation at a bad take"
+  ]
+ },
+ "fbf": {
+  "mood": {
+   "disgust": 0.7,
+   "sarcastic": 0.4,
+   "smug": 0.4,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "frog",
+   "bullfrog",
+   "eyes",
+   "green",
+   "background",
+   "head",
+   "mouth",
+   "toad"
+  ],
+  "sinonimi": [
+   "bachelorfrog",
+   "bullfrog",
+   "lazy",
+   "slob",
+   "gross",
+   "singleguy",
+   "advicefrog"
+  ],
+  "situazioni": [
+   "admitting a gross lazy habit",
+   "cutting corners at home",
+   "living like a slob",
+   "avoiding basic chores",
+   "reusing dirty dishes and clothes",
+   "confessing something disgusting but relatable"
+  ]
+ },
+ "feelsgood": {
+  "mood": {
+   "excited": 0.3,
+   "happy": 0.9,
+   "proud": 0.5,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "face",
+   "hands",
+   "fingers",
+   "chin",
+   "drawing",
+   "shoulder",
+   "armpit"
+  ],
+  "sinonimi": [
+   "feelsgoodman",
+   "baldman",
+   "satisfied",
+   "bliss",
+   "smugman",
+   "wojak",
+   "contentment"
+  ],
+  "situazioni": [
+   "savoring a small victory",
+   "enjoying something guilt free",
+   "relaxing after finishing work",
+   "feeling smug about a good choice",
+   "basking in comfort",
+   "getting exactly what you wanted"
+  ]
+ },
+ "fetch": {
+  "mood": {
+   "annoyed": 0.6,
+   "bored": 0.3,
+   "sarcastic": 0.8,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "woman",
+   "santa",
+   "hat",
+   "hair",
+   "hand",
+   "earring",
+   "shoulder",
+   "blonde",
+   "pompom"
+  ],
+  "sinonimi": [
+   "regina",
+   "george",
+   "mean",
+   "girls",
+   "gretchen",
+   "wieners",
+   "movie",
+   "christmas"
+  ],
+  "situazioni": [
+   "telling someone their idea will never catch on",
+   "shutting down a bad trend",
+   "refusing to adopt slang",
+   "rejecting someone's pet project",
+   "telling a friend to give up",
+   "dismissing hype"
+  ]
+ },
+ "fine": {
+  "mood": {
+   "calm": 0.5,
+   "despair": 0.7,
+   "resignation": 0.9,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "dog",
+   "fire",
+   "flames",
+   "hat",
+   "table",
+   "cup",
+   "coffee",
+   "chair",
+   "room",
+   "door"
+  ],
+  "sinonimi": [
+   "burning",
+   "disaster",
+   "chaos",
+   "denial",
+   "questionhound",
+   "crisis",
+   "onfire",
+   "meltdown"
+  ],
+  "situazioni": [
+   "pretending everything is fine",
+   "ignoring a disaster in progress",
+   "staying calm while things burn",
+   "denial during a crisis",
+   "production is down and nobody reacts",
+   "accepting a hopeless mess"
+  ]
+ },
+ "firsttry": {
+  "mood": {
+   "celebrate": 0.5,
+   "proud": 0.8,
+   "sarcastic": 0.4,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "batman",
+   "lego",
+   "minifigure",
+   "astronaut",
+   "helmet",
+   "spaceship",
+   "toy",
+   "logo",
+   "mask"
+  ],
+  "sinonimi": [
+   "legobatman",
+   "benny",
+   "spaceman",
+   "brickbatman",
+   "onetry",
+   "nailedit",
+   "legomovie"
+  ],
+  "situazioni": [
+   "nailing something on the first attempt",
+   "bragging about an easy success",
+   "showing off a lucky result",
+   "pretending a fluke was skill",
+   "getting code to work immediately",
+   "beating someone effortlessly"
+  ]
+ },
+ "fmr": {
+  "mood": {
+   "angry": 0.4,
+   "awkward": 0.5,
+   "sarcastic": 0.9,
+   "smug": 0.3
+  },
+  "oggetti": [
+   "man",
+   "party",
+   "hand",
+   "cup",
+   "door",
+   "curtain",
+   "shirt",
+   "girl",
+   "hallway"
+  ],
+  "sinonimi": [
+   "jonahhill",
+   "superbad",
+   "sarcasticguy",
+   "partyguy",
+   "seth",
+   "rightguy",
+   "fuckmeright"
+  ],
+  "situazioni": [
+   "getting screwed over and laughing about it",
+   "pointing out unfair treatment",
+   "reacting to an obvious injustice",
+   "being blamed for someone else's mistake",
+   "sarcastically accepting bad luck",
+   "calling out a double standard"
+  ]
+ },
+ "friends": {
+  "mood": {
+   "awkward": 0.9,
+   "confused": 0.5,
+   "sad": 0.4,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "woman",
+   "men",
+   "uniforms",
+   "dress",
+   "plants",
+   "subtitles",
+   "badge",
+   "panels",
+   "room"
+  ],
+  "sinonimi": [
+   "startrek",
+   "voyager",
+   "tuvok",
+   "kim",
+   "harry",
+   "noyes",
+   "trek",
+   "friendship"
+  ],
+  "situazioni": [
+   "two people disagreeing about their bond",
+   "one sided friendship",
+   "awkward mismatch of feelings",
+   "answering the same question differently",
+   "being closer to someone than they think",
+   "clashing perspectives on a relationship"
+  ]
+ },
+ "fry": {
+  "mood": {
+   "bored": 0.2,
+   "confused": 0.9,
+   "sarcastic": 0.4,
+   "suspicious": 0.8
+  },
+  "oggetti": [
+   "man",
+   "face",
+   "hair",
+   "eye",
+   "jacket",
+   "cartoon",
+   "wall"
+  ],
+  "sinonimi": [
+   "futurama",
+   "squint",
+   "notsure",
+   "suspicious",
+   "doubt",
+   "philip",
+   "skeptical"
+  ],
+  "situazioni": [
+   "not sure if serious or joking",
+   "squinting at a suspicious claim",
+   "unable to tell two things apart",
+   "doubting what you just read",
+   "suspecting bad faith",
+   "weighing two bad explanations"
+  ]
+ },
+ "fwp": {
+  "mood": {
+   "despair": 0.4,
+   "regret": 0.3,
+   "sad": 0.6,
+   "sarcastic": 0.8
+  },
+  "oggetti": [
+   "woman",
+   "face",
+   "hand",
+   "tears",
+   "hair",
+   "eyes",
+   "forehead",
+   "skin"
+  ],
+  "sinonimi": [
+   "cryingwoman",
+   "firstworld",
+   "privilege",
+   "whining",
+   "crying",
+   "sobbing",
+   "richpeople"
+  ],
+  "situazioni": [
+   "complaining about something trivial",
+   "mocking your own privilege",
+   "acting devastated over nothing",
+   "being dramatic about minor inconvenience",
+   "whining about slow wifi",
+   "overreacting to a small annoyance"
+  ]
+ },
+ "gandalf": {
+  "mood": {
+   "awkward": 0.4,
+   "confused": 0.9,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "wizard",
+   "hat",
+   "beard",
+   "torch",
+   "cave",
+   "staff",
+   "wall",
+   "panels",
+   "robe"
+  ],
+  "sinonimi": [
+   "lotr",
+   "wizard",
+   "memory",
+   "lost",
+   "grey",
+   "mines",
+   "moria",
+   "tolkien",
+   "forgot"
+  ],
+  "situazioni": [
+   "being completely lost in a conversation",
+   "not remembering doing something",
+   "walking into the wrong place",
+   "having no idea what is going on",
+   "forgetting your own code"
+  ]
+ },
+ "gb": {
+  "mood": {
+   "confused": 0.2,
+   "proud": 0.4,
+   "sarcastic": 0.9,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "brain",
+   "head",
+   "skull",
+   "skeleton",
+   "glow",
+   "panel",
+   "light",
+   "neurons",
+   "silhouette"
+  ],
+  "sinonimi": [
+   "expandingbrain",
+   "bigbrain",
+   "galaxybrain",
+   "brainexpand",
+   "enlightenment",
+   "iq",
+   "smartbrain"
+  ],
+  "situazioni": [
+   "escalating from a simple idea to an absurd one",
+   "mocking overcomplicated thinking",
+   "ranking options from dumb to genius",
+   "pretending a bad idea is enlightenment",
+   "showing increasing levels of pretension",
+   "building up to a ridiculous conclusion"
+  ]
+ },
+ "gears": {
+  "mood": {
+   "angry": 0.6,
+   "bored": 0.3,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "desk",
+   "papers",
+   "sign",
+   "gears",
+   "cogs",
+   "news",
+   "anchor"
+  ],
+  "sinonimi": [
+   "peter",
+   "griffin",
+   "familyguy",
+   "rant",
+   "peeve",
+   "grinds",
+   "newsdesk",
+   "complaint"
+  ],
+  "situazioni": [
+   "ranting about a pet peeve",
+   "listing something that annoys you",
+   "starting a complaint out of nowhere",
+   "old man yells at trend",
+   "petty grievance post"
+  ]
+ },
+ "genie": {
+  "mood": {
+   "proud": 0.4,
+   "resignation": 0.6,
+   "sarcastic": 0.5,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "genie",
+   "lamp",
+   "hand",
+   "cartoon",
+   "stars",
+   "sand",
+   "muscles",
+   "sky"
+  ],
+  "sinonimi": [
+   "aladdin",
+   "robinwilliams",
+   "djinn",
+   "magiclamp",
+   "wish",
+   "disney",
+   "cosmicpower"
+  ],
+  "situazioni": [
+   "having huge power but no freedom",
+   "being overqualified for a tiny job",
+   "describing a big idea with tiny resources",
+   "contrasting potential with reality",
+   "feeling trapped in a small role",
+   "wasting talent on something small"
+  ]
+ },
+ "ggg": {
+  "mood": {
+   "celebrate": 0.3,
+   "happy": 0.7,
+   "love": 0.4,
+   "proud": 0.5
+  },
+  "oggetti": [
+   "man",
+   "cigarette",
+   "face",
+   "beard",
+   "shirt",
+   "wall",
+   "ear",
+   "smile"
+  ],
+  "sinonimi": [
+   "greg",
+   "goodguy",
+   "smokerguy",
+   "nice",
+   "wholesome",
+   "advicegreg",
+   "bro"
+  ],
+  "situazioni": [
+   "praising someone unexpectedly decent",
+   "describing a considerate friend",
+   "doing the right thing without being asked",
+   "returning a favor generously",
+   "being a good guest or host",
+   "highlighting selfless behavior"
+  ]
+ },
+ "glasses": {
+  "mood": {
+   "awkward": 0.5,
+   "regret": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "boy",
+   "bedroom",
+   "curtain",
+   "shelf",
+   "window",
+   "hands",
+   "face"
+  ],
+  "sinonimi": [
+   "spiderman",
+   "peterparker",
+   "tobey",
+   "truth",
+   "reveal",
+   "honest",
+   "cope",
+   "translation"
+  ],
+  "situazioni": [
+   "revealing the real reason behind a noble claim",
+   "before and after a reframe",
+   "admitting the ugly truth",
+   "the same thing said honestly",
+   "translating an excuse",
+   "putting on the truth"
+  ]
+ },
+ "gone": {
+  "mood": {
+   "despair": 0.6,
+   "panic": 0.3,
+   "resignation": 0.7,
+   "sarcastic": 0.8
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "desk",
+   "monitor",
+   "keyboard",
+   "chair",
+   "window",
+   "office"
+  ],
+  "sinonimi": [
+   "southpark",
+   "banker",
+   "aaand",
+   "money",
+   "vanished",
+   "stan",
+   "bank",
+   "investment"
+  ],
+  "situazioni": [
+   "money disappearing instantly",
+   "losing an investment in seconds",
+   "a savings plan going wrong",
+   "spending everything at once",
+   "watching something vanish before your eyes",
+   "a bad financial decision"
+  ]
+ },
+ "grave": {
+  "mood": {
+   "awkward": 0.4,
+   "happy": 0.5,
+   "sarcastic": 0.8,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "grave",
+   "headstone",
+   "dirt",
+   "grass",
+   "suit",
+   "coat",
+   "crew",
+   "cemetery",
+   "peace"
+  ],
+  "sinonimi": [
+   "grantgustin",
+   "flash",
+   "tombstone",
+   "funeral",
+   "arrow",
+   "burial",
+   "rip",
+   "peacesign"
+  ],
+  "situazioni": [
+   "posing cheerfully next to something dead",
+   "celebrating the death of a bad thing",
+   "declaring something officially over",
+   "being tastelessly happy at a sad moment",
+   "burying an old habit or trend",
+   "mocking the end of something serious"
+  ]
+ },
+ "gru": {
+  "mood": {
+   "confused": 0.6,
+   "despair": 0.5,
+   "regret": 0.8,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "gru",
+   "man",
+   "flipchart",
+   "board",
+   "easel",
+   "presentation",
+   "cartoon",
+   "jacket",
+   "nose",
+   "room"
+  ],
+  "sinonimi": [
+   "plan",
+   "despicable",
+   "backfire",
+   "presentation",
+   "slides",
+   "villain",
+   "scheme",
+   "minions"
+  ],
+  "situazioni": [
+   "a plan backfiring at the last step",
+   "realizing your own idea is bad",
+   "not thinking things through",
+   "the consequence you did not expect",
+   "presenting a scheme that ruins you"
+  ]
+ },
+ "grumpycat": {
+  "mood": {
+   "angry": 0.6,
+   "bored": 0.7,
+   "disgust": 0.6,
+   "sarcastic": 0.8
+  },
+  "oggetti": [
+   "cat",
+   "face",
+   "eyes",
+   "fur",
+   "whiskers",
+   "ears",
+   "hand",
+   "denim",
+   "nose"
+  ],
+  "sinonimi": [
+   "tardar",
+   "grumpy",
+   "cranky",
+   "kitty",
+   "nope",
+   "angrycat",
+   "sourpuss"
+  ],
+  "situazioni": [
+   "shooting down someone's enthusiasm",
+   "refusing to be cheered up",
+   "answering optimism with cynicism",
+   "hating a popular thing",
+   "saying no to plans",
+   "being unimpressed by good news"
+  ]
+ },
+ "hagrid": {
+  "mood": {
+   "awkward": 0.7,
+   "fear": 0.3,
+   "regret": 0.8
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "hair",
+   "face",
+   "eyes",
+   "light",
+   "giant"
+  ],
+  "sinonimi": [
+   "hagrid",
+   "harrypotter",
+   "hogwarts",
+   "spoiler",
+   "oops",
+   "secret",
+   "slipup",
+   "giant"
+  ],
+  "situazioni": [
+   "letting a secret slip",
+   "saying too much by accident",
+   "regretting what you just typed",
+   "spoiling something for everyone",
+   "oversharing in a meeting",
+   "realizing you were not supposed to tell"
+  ]
+ },
+ "handshake": {
+  "mood": {
+   "celebrate": 0.5,
+   "excited": 0.5,
+   "proud": 0.6,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "arms",
+   "hands",
+   "handshake",
+   "muscle",
+   "sleeve",
+   "painting",
+   "grip",
+   "biceps",
+   "shirt"
+  ],
+  "sinonimi": [
+   "alliance",
+   "agreement",
+   "unity",
+   "bros",
+   "teamup",
+   "common",
+   "grip",
+   "predator"
+  ],
+  "situazioni": [
+   "two rivals agreeing on one thing",
+   "finding unexpected common ground",
+   "an unlikely alliance",
+   "different groups sharing a habit",
+   "uniting over a shared enemy",
+   "both approaches ending the same way"
+  ]
+ },
+ "happening": {
+  "mood": {
+   "celebrate": 0.8,
+   "excited": 0.95,
+   "happy": 0.7
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "hands",
+   "stage",
+   "microphone",
+   "lasers",
+   "lights"
+  ],
+  "sinonimi": [
+   "ronpaul",
+   "hype",
+   "happening",
+   "rave",
+   "finally",
+   "itshappening",
+   "politician"
+  ],
+  "situazioni": [
+   "hyping something long awaited",
+   "the moment finally arriving",
+   "celebrating a release",
+   "getting overly excited about news",
+   "announcing that it finally started",
+   "peak anticipation"
+  ]
+ },
+ "harold": {
+  "mood": {
+   "awkward": 0.8,
+   "resignation": 0.7,
+   "sad": 0.7,
+   "tired": 0.6
+  },
+  "oggetti": [
+   "man",
+   "laptop",
+   "mug",
+   "desk",
+   "shirt",
+   "beard",
+   "plant",
+   "window",
+   "notebook"
+  ],
+  "sinonimi": [
+   "stockphoto",
+   "grandpa",
+   "oldman",
+   "fakesmile",
+   "pain",
+   "hidethepain",
+   "smile"
+  ],
+  "situazioni": [
+   "smiling through the pain",
+   "faking that you are okay",
+   "hiding suffering at work",
+   "polite face over inner suffering",
+   "pretending to enjoy the meeting",
+   "quiet despair behind a grin"
+  ]
+ },
+ "headaches": {
+  "mood": {
+   "angry": 0.5,
+   "despair": 0.6,
+   "sarcastic": 0.6,
+   "tired": 0.7
+  },
+  "oggetti": [
+   "head",
+   "chart",
+   "diagram",
+   "text",
+   "skull",
+   "face",
+   "label",
+   "red"
+  ],
+  "sinonimi": [
+   "migraine",
+   "pain",
+   "stress",
+   "chart",
+   "diagram",
+   "hypertension",
+   "brain"
+  ],
+  "situazioni": [
+   "ranking the worst kind of pain",
+   "naming what really stresses you",
+   "comparing annoyances",
+   "the last one is the worst",
+   "listing categories then the killer one",
+   "one problem beats all the others"
+  ]
+ },
+ "hipster": {
+  "mood": {
+   "bored": 0.3,
+   "disgust": 0.4,
+   "sarcastic": 0.6,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "scarf",
+   "beard",
+   "tattoo",
+   "arms",
+   "cafe",
+   "chalkboard",
+   "shirt",
+   "coffee"
+  ],
+  "sinonimi": [
+   "hipster",
+   "barista",
+   "snob",
+   "indie",
+   "gatekeeper",
+   "pretentious",
+   "artisan"
+  ],
+  "situazioni": [
+   "being snobby about something mainstream",
+   "liking something before it was cool",
+   "judging your basic taste",
+   "gatekeeping a niche hobby",
+   "acting superior about coffee or music",
+   "rolling eyes at a popular choice"
+  ]
+ },
+ "home": {
+  "mood": {
+   "despair": 0.4,
+   "disgust": 0.8,
+   "sad": 0.5,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "pan",
+   "sauce",
+   "banana",
+   "stove",
+   "food",
+   "kitchen",
+   "onion",
+   "plate"
+  ],
+  "sinonimi": [
+   "mom",
+   "cheap",
+   "knockoff",
+   "offbrand",
+   "expectation",
+   "leftovers",
+   "dinner"
+  ],
+  "situazioni": [
+   "getting a terrible substitute",
+   "cheap version of what you wanted",
+   "expectation versus reality",
+   "being denied a treat",
+   "off brand disappointment",
+   "settling for something worse"
+  ]
+ },
+ "icanhas": {
+  "mood": {
+   "excited": 0.6,
+   "happy": 0.8,
+   "love": 0.4
+  },
+  "oggetti": [
+   "cat",
+   "kitten",
+   "face",
+   "whiskers",
+   "mouth",
+   "ears",
+   "fur",
+   "wall",
+   "paws"
+  ],
+  "sinonimi": [
+   "cheezburger",
+   "lolcat",
+   "kitty",
+   "cheeseburger",
+   "please",
+   "haz",
+   "cute"
+  ],
+  "situazioni": [
+   "asking for something cutely",
+   "begging for a treat",
+   "making a silly request",
+   "wanting something you cannot have",
+   "being excited about food",
+   "asking politely with bad grammar"
+  ]
+ },
+ "imsorry": {
+  "mood": {
+   "angry": 0.6,
+   "awkward": 0.4,
+   "sarcastic": 0.9,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "cartoon",
+   "police",
+   "officers",
+   "man",
+   "car",
+   "crowd",
+   "trees",
+   "houses",
+   "underwear",
+   "snow",
+   "badge"
+  ],
+  "sinonimi": [
+   "southpark",
+   "randy",
+   "america",
+   "freedom",
+   "patriot",
+   "cops",
+   "arrest",
+   "protest"
+  ],
+  "situazioni": [
+   "mocking someone who claims their freedom is under attack",
+   "reacting to being told you cannot do something",
+   "sarcastic outrage about rules",
+   "defending a bad take with patriotism",
+   "getting stopped by authority"
+  ]
+ },
+ "inigo": {
+  "mood": {
+   "confused": 0.3,
+   "sarcastic": 0.7,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "mustache",
+   "hair",
+   "shirt",
+   "wall",
+   "face",
+   "sword"
+  ],
+  "sinonimi": [
+   "montoya",
+   "princess",
+   "bride",
+   "fencer",
+   "word",
+   "spaniard",
+   "pedantic"
+  ],
+  "situazioni": [
+   "correcting someone's word choice",
+   "pointing out a misused term",
+   "calling out wrong terminology",
+   "being pedantic about definitions",
+   "someone abusing a buzzword",
+   "explaining a mistake politely"
+  ]
+ },
+ "interesting": {
+  "mood": {
+   "confident": 0.7,
+   "proud": 0.6,
+   "sarcastic": 0.5,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "beer",
+   "bottle",
+   "suit",
+   "table",
+   "watch",
+   "chair",
+   "wall"
+  ],
+  "sinonimi": [
+   "dos",
+   "equis",
+   "worlds",
+   "guy",
+   "always",
+   "stay",
+   "thirsty",
+   "commercial",
+   "ad"
+  ],
+  "situazioni": [
+   "bragging with false modesty",
+   "rare but memorable behavior",
+   "stating a personal exception",
+   "flexing casually",
+   "i don't always do x but when i do",
+   "self aware boasting"
+  ]
+ },
+ "ive": {
+  "mood": {
+   "bored": 0.3,
+   "sarcastic": 0.8,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "man",
+   "shirt",
+   "hands",
+   "face",
+   "background",
+   "beard",
+   "head"
+  ],
+  "sinonimi": [
+   "jony",
+   "apple",
+   "designer",
+   "redesign",
+   "minimal",
+   "aluminium",
+   "unibody"
+  ],
+  "situazioni": [
+   "announcing a pointless redesign",
+   "over-explaining a small change",
+   "marketing fluff about design",
+   "removing a useful feature and calling it progress",
+   "praising minimalism",
+   "presenting a product change"
+  ]
+ },
+ "iw": {
+  "mood": {
+   "angry": 0.8,
+   "excited": 0.6,
+   "panic": 0.3
+  },
+  "oggetti": [
+   "wolf",
+   "teeth",
+   "snow",
+   "fur",
+   "eyes",
+   "night",
+   "animal"
+  ],
+  "sinonimi": [
+   "insanity",
+   "wolf",
+   "advice",
+   "animal",
+   "rage",
+   "chaos",
+   "reckless"
+  ],
+  "situazioni": [
+   "doing something reckless on purpose",
+   "escalating way too far",
+   "extreme bad advice",
+   "no fear no consequences",
+   "going full chaos mode",
+   "breaking every rule at once"
+  ]
+ },
+ "jd": {
+  "mood": {
+   "proud": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "painting",
+   "hat",
+   "wig",
+   "coat",
+   "cane",
+   "finger",
+   "portrait"
+  ],
+  "sinonimi": [
+   "ducreux",
+   "archaic",
+   "rap",
+   "oldtimey",
+   "gentleman",
+   "aristocrat",
+   "vintage"
+  ],
+  "situazioni": [
+   "saying something modern in fancy old words",
+   "translating slang into formal english",
+   "mocking rap lyrics",
+   "being pompous on purpose",
+   "overly formal advice",
+   "showing off vocabulary"
+  ]
+ },
+ "jetpack": {
+  "mood": {
+   "awkward": 0.4,
+   "bored": 0.6,
+   "sarcastic": 0.5,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "stickman",
+   "jetpack",
+   "flame",
+   "smoke",
+   "drawing",
+   "man",
+   "rocket",
+   "face"
+  ],
+  "sinonimi": [
+   "rageface",
+   "rage",
+   "flyingaway",
+   "escape",
+   "leaving",
+   "bye",
+   "boredom",
+   "comic"
+  ],
+  "situazioni": [
+   "leaving a conversation abruptly",
+   "escaping an awkward thread",
+   "nothing left to do here",
+   "flying away from a problem",
+   "noping out of a situation",
+   "dropping a comment and leaving"
+  ]
+ },
+ "jim": {
+  "mood": {
+   "happy": 0.4,
+   "proud": 0.5,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "whiteboard",
+   "marker",
+   "office",
+   "tie",
+   "shirt",
+   "blinds",
+   "easel"
+  ],
+  "sinonimi": [
+   "halpert",
+   "office",
+   "presentation",
+   "board",
+   "explaining",
+   "point",
+   "krasinski"
+  ],
+  "situazioni": [
+   "stating an opinion you stand by",
+   "explaining an obvious truth",
+   "presenting a hot take",
+   "making a point and turning to the camera",
+   "declaring a personal rule",
+   "sharing advice smugly"
+  ]
+ },
+ "joker": {
+  "mood": {
+   "disgust": 0.3,
+   "sarcastic": 0.6,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "clown",
+   "makeup",
+   "suit",
+   "hair",
+   "scars",
+   "face",
+   "room"
+  ],
+  "sinonimi": [
+   "joker",
+   "batman",
+   "ledger",
+   "darkknight",
+   "clown",
+   "villain",
+   "chaos"
+  ],
+  "situazioni": [
+   "proposing an absurdly simple solution",
+   "explaining an evil plan",
+   "asking for something outrageous casually",
+   "downplaying a terrible idea",
+   "the plan is chaos",
+   "making a sinister offer"
+  ]
+ },
+ "jw": {
+  "mood": {
+   "disgust": 0.3,
+   "sarcastic": 0.6,
+   "skeptical": 0.9,
+   "worried": 0.5
+  },
+  "oggetti": [
+   "man",
+   "woman",
+   "hallway",
+   "window",
+   "shirt",
+   "stubble",
+   "corridor",
+   "light",
+   "face"
+  ],
+  "sinonimi": [
+   "jurassicworld",
+   "chrispratt",
+   "owen",
+   "dinosaur",
+   "badidea",
+   "warning",
+   "skeptical",
+   "movie"
+  ],
+  "situazioni": [
+   "reacting to an obviously bad decision",
+   "calling out reckless plans",
+   "understated disapproval",
+   "watching someone repeat a known mistake",
+   "predicting a disaster politely"
+  ]
+ },
+ "keanu": {
+  "mood": {
+   "amused": 0.5,
+   "confused": 0.6,
+   "excited": 0.5,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "hair",
+   "jacket",
+   "shirt",
+   "face",
+   "mouth",
+   "trees"
+  ],
+  "sinonimi": [
+   "whoa",
+   "conspiracy",
+   "theory",
+   "reeves",
+   "stoner",
+   "whatif",
+   "ted",
+   "mindblown"
+  ],
+  "situazioni": [
+   "proposing a wild theory",
+   "stoned philosophical thought",
+   "connecting unrelated things",
+   "what if questions at 3am",
+   "conspiracy speculation for fun"
+  ]
+ },
+ "kermit": {
+  "mood": {
+   "amused": 0.5,
+   "sarcastic": 0.9,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "frog",
+   "puppet",
+   "tea",
+   "cup",
+   "teabag",
+   "hand",
+   "window",
+   "muppet"
+  ],
+  "sinonimi": [
+   "tea",
+   "shade",
+   "sipping",
+   "lipton",
+   "gossip",
+   "muppets",
+   "none",
+   "business"
+  ],
+  "situazioni": [
+   "throwing shade at someone",
+   "pointing out hypocrisy",
+   "gossiping without saying names",
+   "judging silently",
+   "calling someone out passively",
+   "minding your own business on purpose"
+  ]
+ },
+ "khaby-lame": {
+  "mood": {
+   "bored": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "jacket",
+   "hands",
+   "wall",
+   "room",
+   "face",
+   "palms"
+  ],
+  "sinonimi": [
+   "khaby",
+   "shrug",
+   "tiktok",
+   "obvious",
+   "simple",
+   "hands",
+   "deadpan"
+  ],
+  "situazioni": [
+   "pointing out the obvious simple solution",
+   "silently judging overcomplicated things",
+   "reacting to nonsense without words",
+   "showing how easy it actually is",
+   "deadpan reaction",
+   "mocking a life hack"
+  ]
+ },
+ "kk": {
+  "mood": {
+   "angry": 0.7,
+   "awkward": 0.5,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "boy",
+   "karate",
+   "uniform",
+   "belt",
+   "glasses",
+   "portrait",
+   "face",
+   "photo"
+  ],
+  "sinonimi": [
+   "karate",
+   "kyle",
+   "badass",
+   "revenge",
+   "tough",
+   "dojo",
+   "yearbook"
+  ],
+  "situazioni": [
+   "overreacting to a small offense",
+   "tough guy revenge fantasy",
+   "empty threats",
+   "acting hard about nothing",
+   "petty escalation",
+   "pretending to be dangerous"
+  ]
+ },
+ "kombucha": {
+  "mood": {
+   "confused": 0.5,
+   "disgust": 0.6,
+   "happy": 0.4
+  },
+  "oggetti": [
+   "woman",
+   "face",
+   "hair",
+   "ceiling",
+   "room",
+   "wall"
+  ],
+  "sinonimi": [
+   "kombucha",
+   "brittany",
+   "tiktok",
+   "taste",
+   "secondtry",
+   "reaction",
+   "girl"
+  ],
+  "situazioni": [
+   "hating something then liking it",
+   "changing your mind on second try",
+   "growing on you slowly",
+   "first impression versus later",
+   "reluctantly accepting something",
+   "acquired taste"
+  ]
+ },
+ "kramer": {
+  "mood": {
+   "angry": 0.5,
+   "awkward": 0.4,
+   "confused": 0.7
+  },
+  "oggetti": [
+   "man",
+   "hair",
+   "door",
+   "hallway",
+   "light",
+   "apartment",
+   "face"
+  ],
+  "sinonimi": [
+   "seinfeld",
+   "kramer",
+   "jerry",
+   "neighbor",
+   "sitcom",
+   "chicken",
+   "roaster"
+  ],
+  "situazioni": [
+   "asking what the noise next door is",
+   "walking in on something weird",
+   "demanding an explanation",
+   "a neighbor annoying you",
+   "reacting to a strange interruption",
+   "getting a bizarre answer"
+  ]
+ },
+ "leo": {
+  "mood": {
+   "awkward": 0.6,
+   "confused": 0.6,
+   "proud": 0.4,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "jacket",
+   "belt",
+   "street",
+   "crowd",
+   "shoes",
+   "hand",
+   "sunglasses"
+  ],
+  "sinonimi": [
+   "leonardo",
+   "dicaprio",
+   "strut",
+   "strutting",
+   "walk",
+   "swagger",
+   "clueless",
+   "actor"
+  ],
+  "situazioni": [
+   "walking away confidently while clueless",
+   "faking competence",
+   "having no idea what you are doing",
+   "bluffing your way through a task",
+   "pretending to be in control"
+  ]
+ },
+ "light": {
+  "mood": {
+   "fear": 0.3,
+   "proud": 0.7,
+   "wise": 0.6
+  },
+  "oggetti": [
+   "lion",
+   "cub",
+   "sunset",
+   "rock",
+   "cliff",
+   "river",
+   "sky",
+   "savanna",
+   "horizon"
+  ],
+  "sinonimi": [
+   "mufasa",
+   "simba",
+   "lionking",
+   "disney",
+   "kingdom",
+   "pridelands",
+   "sunset"
+  ],
+  "situazioni": [
+   "explaining what is in scope and what is not",
+   "warning someone away from a forbidden area",
+   "a mentor teaching the boundaries",
+   "showing off what you own or control",
+   "pointing at the part nobody should touch"
+  ]
+ },
+ "live": {
+  "mood": {
+   "angry": 0.9,
+   "frustrated": 0.8,
+   "panic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "mouth",
+   "studio",
+   "sign",
+   "anchor",
+   "microphone",
+   "stage"
+  ],
+  "sinonimi": [
+   "oreilly",
+   "rant",
+   "yelling",
+   "meltdown",
+   "anchor",
+   "shouting",
+   "news"
+  ],
+  "situazioni": [
+   "losing your temper on camera",
+   "yelling at your team to just ship it",
+   "skipping the test and going straight to production",
+   "an angry outburst about a small problem",
+   "demanding action right now"
+  ]
+ },
+ "ll": {
+  "mood": {
+   "excited": 0.4,
+   "happy": 0.8,
+   "sarcastic": 0.6,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "lizard",
+   "reptile",
+   "mouth",
+   "tongue",
+   "eye",
+   "scales",
+   "spikes",
+   "head",
+   "desert"
+  ],
+  "sinonimi": [
+   "laughing",
+   "lol",
+   "hehe",
+   "bearded",
+   "dragon",
+   "gecko",
+   "iguana",
+   "animal",
+   "chuckle"
+  ],
+  "situazioni": [
+   "laughing at someone else's misfortune",
+   "finding something hilarious",
+   "reacting to a bad joke",
+   "mocking a failure",
+   "smug amusement at chaos"
+  ]
+ },
+ "lrv": {
+  "mood": {
+   "despair": 0.4,
+   "resignation": 0.7,
+   "sarcastic": 0.8,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "man",
+   "basement",
+   "water",
+   "flood",
+   "washer",
+   "dryer",
+   "detergent",
+   "helmet",
+   "horns",
+   "mop",
+   "pipe",
+   "glasses"
+  ],
+  "sinonimi": [
+   "viking",
+   "laundry",
+   "flooded",
+   "basement",
+   "chores",
+   "nerd",
+   "costume",
+   "sailing"
+  ],
+  "situazioni": [
+   "a chore going horribly wrong",
+   "making the best of a disaster",
+   "they said it would be fun",
+   "coping with a mess with humor",
+   "doing housework in bad conditions"
+  ]
+ },
+ "made": {
+  "mood": {
+   "angry": 0.4,
+   "regret": 0.3,
+   "sarcastic": 0.8,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "drawing",
+   "stickman",
+   "ball",
+   "cartoon",
+   "speech",
+   "bubble",
+   "person",
+   "toy",
+   "hands"
+  ],
+  "sinonimi": [
+   "imadethis",
+   "youmadethis",
+   "credit",
+   "stolen",
+   "repost",
+   "comic",
+   "plagiarism"
+  ],
+  "situazioni": [
+   "someone taking credit for your work",
+   "a company reposting a creator's content",
+   "stealing an idea and claiming it",
+   "watching your work get repackaged",
+   "being erased from something you built",
+   "corporate crediting itself for community work"
+  ]
+ },
+ "mb": {
+  "mood": {
+   "bored": 0.3,
+   "happy": 0.5,
+   "regret": 0.4,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "berries",
+   "faces",
+   "purple",
+   "cartoon",
+   "bunch",
+   "table",
+   "door",
+   "wall"
+  ],
+  "sinonimi": [
+   "memberberries",
+   "southpark",
+   "nostalgia",
+   "remember",
+   "grapes",
+   "fruit",
+   "member"
+  ],
+  "situazioni": [
+   "being nostalgic about the past",
+   "remember when things were better",
+   "cheap pandering to nostalgia",
+   "reminiscing about old shows",
+   "avoiding the present by looking back"
+  ]
+ },
+ "michael-scott": {
+  "mood": {
+   "despair": 0.9,
+   "fear": 0.5,
+   "panic": 0.8,
+   "sad": 0.5
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "mouth",
+   "office",
+   "frames",
+   "certificates",
+   "calendar",
+   "wall"
+  ],
+  "sinonimi": [
+   "theoffice",
+   "steve",
+   "carell",
+   "nogod",
+   "screaming",
+   "nooo",
+   "boss",
+   "dundermifflin"
+  ],
+  "situazioni": [
+   "reacting to terrible news",
+   "begging for something not to happen",
+   "dramatic overreaction",
+   "watching a disaster unfold",
+   "denial of an obvious outcome"
+  ]
+ },
+ "midwit": {
+  "mood": {
+   "disgust": 0.3,
+   "proud": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "curve",
+   "chart",
+   "graph",
+   "numbers",
+   "wojak",
+   "hood",
+   "glasses",
+   "tears",
+   "percentages",
+   "face"
+  ],
+  "sinonimi": [
+   "bellcurve",
+   "iq",
+   "wojak",
+   "normie",
+   "brainlet",
+   "jedi",
+   "distribution",
+   "gaussian"
+  ],
+  "situazioni": [
+   "the simple answer being the right one",
+   "overthinking what experts and idiots agree on",
+   "mocking average intelligence takes",
+   "reducing a debate to two extremes",
+   "defending an unsophisticated choice"
+  ]
+ },
+ "millers": {
+  "mood": {
+   "angry": 0.5,
+   "awkward": 0.4,
+   "despair": 0.5,
+   "shock": 0.8
+  },
+  "oggetti": [
+   "man",
+   "woman",
+   "girl",
+   "boy",
+   "family",
+   "faces",
+   "shirt",
+   "polo",
+   "rv",
+   "panels"
+  ],
+  "sinonimi": [
+   "paid",
+   "salary",
+   "wewerethemillers",
+   "underpaid",
+   "shock",
+   "wage",
+   "unfair",
+   "millers"
+  ],
+  "situazioni": [
+   "finding out others get more than you",
+   "discovering you were underpaid",
+   "a chain of escalating disbelief",
+   "realizing you got the worst deal",
+   "someone gets nothing at all"
+  ]
+ },
+ "mini-keanu": {
+  "mood": {
+   "awkward": 0.8,
+   "bored": 0.4,
+   "excited": 0.5,
+   "happy": 0.3
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "beard",
+   "stage",
+   "hands",
+   "shirt",
+   "smoke",
+   "lights"
+  ],
+  "sinonimi": [
+   "keanu",
+   "reeves",
+   "cyberpunk",
+   "breathtaking",
+   "e3",
+   "tiny",
+   "smol",
+   "mini"
+  ],
+  "situazioni": [
+   "waiting impatiently for your turn to talk",
+   "being small and awkward in a big moment",
+   "standing there with nothing to do",
+   "excited but forced to wait",
+   "hovering while someone finishes"
+  ]
+ },
+ "mmm": {
+  "mood": {
+   "awkward": 0.7,
+   "confused": 0.5,
+   "regret": 0.6,
+   "sad": 0.3
+  },
+  "oggetti": [
+   "boy",
+   "microwave",
+   "cup",
+   "food",
+   "cart",
+   "shirt",
+   "sweater",
+   "backpack",
+   "sign",
+   "printer"
+  ],
+  "sinonimi": [
+   "marvin",
+   "minormistake",
+   "kid",
+   "child",
+   "school",
+   "mistake",
+   "oops"
+  ],
+  "situazioni": [
+   "making a small dumb mistake",
+   "a minor error with big consequences",
+   "not thinking something through",
+   "quietly messing up a simple task",
+   "waiting for the fallout of a slip"
+  ]
+ },
+ "money": {
+  "mood": {
+   "excited": 0.9,
+   "happy": 0.5,
+   "impatient": 0.6
+  },
+  "oggetti": [
+   "man",
+   "cash",
+   "money",
+   "bills",
+   "hand",
+   "jacket",
+   "cartoon",
+   "hair"
+  ],
+  "sinonimi": [
+   "fry",
+   "futurama",
+   "cash",
+   "buy",
+   "wallet",
+   "purchase",
+   "instant",
+   "sold"
+  ],
+  "situazioni": [
+   "wanting to buy something immediately",
+   "reacting to a product announcement",
+   "being sold instantly",
+   "throwing money at a problem",
+   "hyped about a new release",
+   "no questions asked purchase"
+  ]
+ },
+ "mordor": {
+  "mood": {
+   "confident": 0.5,
+   "sarcastic": 0.6,
+   "serious": 0.7,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "man",
+   "boromir",
+   "hair",
+   "beard",
+   "hand",
+   "coat",
+   "chair",
+   "hall",
+   "fingers",
+   "collar"
+  ],
+  "sinonimi": [
+   "boromir",
+   "lotr",
+   "simply",
+   "warning",
+   "seanbean",
+   "rings",
+   "hard",
+   "advice"
+  ],
+  "situazioni": [
+   "warning that something is not easy",
+   "explaining a task is harder than it looks",
+   "dismissing a naive plan",
+   "cautioning against a shortcut",
+   "stating a hard truth about difficulty"
+  ]
+ },
+ "morpheus": {
+  "mood": {
+   "confused": 0.3,
+   "sarcastic": 0.5,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "sunglasses",
+   "coat",
+   "collar",
+   "head",
+   "face",
+   "street"
+  ],
+  "sinonimi": [
+   "matrix",
+   "laurence",
+   "fishburne",
+   "redpill",
+   "pill",
+   "neo",
+   "truth",
+   "whatif"
+  ],
+  "situazioni": [
+   "revealing a surprising truth",
+   "what if i told you",
+   "correcting a common misconception",
+   "dropping unexpected knowledge",
+   "setting up a plot twist"
+  ]
+ },
+ "mouth": {
+  "mood": {
+   "awkward": 0.8,
+   "panic": 0.5,
+   "sarcastic": 0.5,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "dog",
+   "woman",
+   "hand",
+   "table",
+   "wine",
+   "glass",
+   "chair",
+   "bandana",
+   "restaurant",
+   "phone",
+   "candle"
+  ],
+  "sinonimi": [
+   "shush",
+   "muzzle",
+   "silence",
+   "quiet",
+   "golden",
+   "retriever",
+   "shut",
+   "cover"
+  ],
+  "situazioni": [
+   "stopping someone from telling the truth",
+   "keeping quiet during a demo",
+   "hiding what you really think",
+   "silencing the one who knows better",
+   "smiling while suffering",
+   "pretending everything is fine"
+  ]
+ },
+ "mw": {
+  "mood": {
+   "happy": 0.4,
+   "proud": 0.7,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "face",
+   "suit",
+   "window",
+   "smile",
+   "eyes"
+  ],
+  "sinonimi": [
+   "menswarehouse",
+   "guarantee",
+   "zimmer",
+   "salesman",
+   "promise",
+   "suits",
+   "confident"
+  ],
+  "situazioni": [
+   "promising something confidently",
+   "backing up a claim with certainty",
+   "reassuring someone about a result",
+   "selling an idea",
+   "vouching for a recommendation",
+   "predicting an obvious outcome"
+  ]
+ },
+ "nails": {
+  "mood": {
+   "confused": 0.4,
+   "despair": 0.5,
+   "resignation": 0.6,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "man",
+   "hammer",
+   "nails",
+   "beach",
+   "sand",
+   "water",
+   "glasses",
+   "jacket",
+   "boots",
+   "shore"
+  ],
+  "sinonimi": [
+   "hammerman",
+   "futile",
+   "pointless",
+   "sisyphus",
+   "beachnails",
+   "oldman",
+   "uselesswork"
+  ],
+  "situazioni": [
+   "doing something completely pointless",
+   "working hard on a doomed task",
+   "trying to control the uncontrollable",
+   "fixing a problem the wrong way",
+   "wasting effort with total seriousness",
+   "insisting on a hopeless method"
+  ]
+ },
+ "nice": {
+  "mood": {
+   "happy": 0.3,
+   "resignation": 0.7,
+   "smug": 0.3,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "man",
+   "hat",
+   "bucket",
+   "shirt",
+   "trees",
+   "porch",
+   "grass",
+   "face"
+  ],
+  "sinonimi": [
+   "caddyshack",
+   "carl",
+   "spackler",
+   "bill",
+   "murray",
+   "golf",
+   "gopher",
+   "nice"
+  ],
+  "situazioni": [
+   "finding one small upside in a bad situation",
+   "settling for a tiny consolation",
+   "making the best of a mess",
+   "quietly accepting a mediocre outcome",
+   "a silver lining that barely counts"
+  ]
+ },
+ "noah": {
+  "mood": {
+   "angry": 0.3,
+   "confused": 0.9,
+   "disgust": 0.4,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "noah",
+   "elephant",
+   "penguin",
+   "ark",
+   "beard",
+   "robe",
+   "wood",
+   "hybrid"
+  ],
+  "sinonimi": [
+   "familyguy",
+   "ark",
+   "hybrid",
+   "cursed",
+   "mashup",
+   "bible",
+   "elephantpenguin"
+  ],
+  "situazioni": [
+   "seeing a bizarre mashup",
+   "reacting to a weird combination",
+   "someone broke the rules",
+   "unexpected cursed creation",
+   "questioning what you just saw",
+   "pointing out an obvious mistake"
+  ]
+ },
+ "noidea": {
+  "mood": {
+   "awkward": 0.6,
+   "confused": 0.8,
+   "panic": 0.3,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "dog",
+   "tie",
+   "laptop",
+   "keyboard",
+   "monitor",
+   "desk",
+   "office",
+   "computer",
+   "printer",
+   "collar"
+  ],
+  "sinonimi": [
+   "doge",
+   "retriever",
+   "impostor",
+   "clueless",
+   "amateur",
+   "workdog",
+   "faking"
+  ],
+  "situazioni": [
+   "faking competence at work",
+   "doing a job you were never trained for",
+   "improvising in a technical task",
+   "pretending to know what you are doing",
+   "copying code you do not understand",
+   "being handed responsibility you cannot handle"
+  ]
+ },
+ "ntot": {
+  "mood": {
+   "angry": 0.4,
+   "confused": 0.4,
+   "excited": 0.5,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "dog",
+   "drawing",
+   "panels",
+   "collar",
+   "hand",
+   "ball",
+   "sketch",
+   "comic",
+   "ears"
+  ],
+  "sinonimi": [
+   "dog",
+   "doodle",
+   "fetch",
+   "throw",
+   "comic",
+   "puppy",
+   "strip",
+   "notake"
+  ],
+  "situazioni": [
+   "wanting something but refusing to give it up",
+   "asking for a favor with impossible terms",
+   "being possessive about a toy or idea",
+   "demanding all the fun and none of the cost",
+   "changing your mind mid-request"
+  ]
+ },
+ "oag": {
+  "mood": {
+   "awkward": 0.7,
+   "creepy": 0.9,
+   "fear": 0.4,
+   "love": 0.6
+  },
+  "oggetti": [
+   "woman",
+   "girl",
+   "smile",
+   "eyes",
+   "webcam",
+   "photos",
+   "wall",
+   "sweater",
+   "poster",
+   "bedroom"
+  ],
+  "sinonimi": [
+   "girlfriend",
+   "clingy",
+   "stalker",
+   "obsessed",
+   "laina",
+   "jealous",
+   "crazyexgirlfriend",
+   "webcam"
+  ],
+  "situazioni": [
+   "being creepily obsessive about someone",
+   "jealous partner jokes",
+   "stalking someone online",
+   "clingy behavior taken too far",
+   "invading privacy out of love",
+   "knowing too much about someone"
+  ]
+ },
+ "officespace": {
+  "mood": {
+   "annoyed": 0.6,
+   "sarcastic": 0.8,
+   "smug": 0.5,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "suspenders",
+   "tie",
+   "mug",
+   "office",
+   "cubicle",
+   "shirt",
+   "ceiling",
+   "desk"
+  ],
+  "sinonimi": [
+   "lumbergh",
+   "boss",
+   "tps",
+   "reports",
+   "movie",
+   "manager",
+   "yeah",
+   "great",
+   "coffee"
+  ],
+  "situazioni": [
+   "passive aggressive request at work",
+   "asking someone to do extra work",
+   "micromanaging a colleague",
+   "adding a pointless requirement",
+   "corporate boss demands",
+   "polite but unreasonable ask"
+  ]
+ },
+ "older": {
+  "mood": {
+   "proud": 0.4,
+   "sarcastic": 0.6,
+   "smug": 0.5,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "man",
+   "officer",
+   "uniform",
+   "cap",
+   "badge",
+   "wall",
+   "collar",
+   "face",
+   "shadow"
+  ],
+  "sinonimi": [
+   "star",
+   "wars",
+   "imperial",
+   "officer",
+   "code",
+   "checks",
+   "legacy",
+   "vintage",
+   "empire"
+  ],
+  "situazioni": [
+   "using an old but still working solution",
+   "recognizing a dated reference",
+   "defending legacy code or tech",
+   "an outdated trick that still fools people",
+   "approving something vintage",
+   "spotting a recycled joke"
+  ]
+ },
+ "oprah": {
+  "mood": {
+   "celebrate": 0.8,
+   "excited": 0.9,
+   "happy": 0.8,
+   "sarcastic": 0.3
+  },
+  "oggetti": [
+   "woman",
+   "oprah",
+   "microphone",
+   "stage",
+   "audience",
+   "suit",
+   "screen",
+   "studio"
+  ],
+  "sinonimi": [
+   "giveaway",
+   "everybody",
+   "car",
+   "generous",
+   "talkshow",
+   "youget",
+   "free"
+  ],
+  "situazioni": [
+   "giving something to everyone",
+   "handing out things generously",
+   "announcing that all get the same",
+   "spreading something everywhere",
+   "everyone gets included",
+   "over the top generosity"
+  ]
+ },
+ "panik-kalm-panik": {
+  "mood": {
+   "awkward": 0.4,
+   "fear": 0.7,
+   "panic": 0.9,
+   "regret": 0.4
+  },
+  "oggetti": [
+   "head",
+   "face",
+   "hand",
+   "text",
+   "panel",
+   "statue",
+   "man"
+  ],
+  "sinonimi": [
+   "mememan",
+   "stonks",
+   "panic",
+   "calm",
+   "meme-man",
+   "three-panel",
+   "relief"
+  ],
+  "situazioni": [
+   "relief that turns back into fear",
+   "realizing the problem is worse",
+   "false reassurance",
+   "a fix that breaks something else",
+   "escalating worry in three steps",
+   "the second thought ruins the calm"
+  ]
+ },
+ "patrick": {
+  "mood": {
+   "confused": 0.7,
+   "excited": 0.4,
+   "sarcastic": 0.5,
+   "smug": 0.3
+  },
+  "oggetti": [
+   "starfish",
+   "fish",
+   "crowd",
+   "cartoon",
+   "hat",
+   "net",
+   "star",
+   "sky",
+   "mouth",
+   "arm"
+  ],
+  "sinonimi": [
+   "spongebob",
+   "bikinibottom",
+   "pushit",
+   "somewhereelse",
+   "dumb",
+   "idea",
+   "nickelodeon"
+  ],
+  "situazioni": [
+   "suggesting a useless solution",
+   "moving a problem instead of fixing it",
+   "giving confident bad advice",
+   "oversimplifying a hard problem",
+   "proposing to just delete everything",
+   "answering a question badly in a meeting"
+  ]
+ },
+ "perfection": {
+  "mood": {
+   "disgust": 0.3,
+   "proud": 0.6,
+   "satisfied": 0.7,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "man",
+   "turtleneck",
+   "window",
+   "night",
+   "face",
+   "room",
+   "panels",
+   "shadow"
+  ],
+  "sinonimi": [
+   "fassbender",
+   "xmen",
+   "magneto",
+   "standards",
+   "picky",
+   "gatekeeping",
+   "ideal",
+   "approval"
+  ],
+  "situazioni": [
+   "rejecting options until the right one appears",
+   "escalating standards",
+   "finally getting exactly what you wanted",
+   "dismissing lesser alternatives",
+   "insisting on the original version"
+  ]
+ },
+ "persian": {
+  "mood": {
+   "awkward": 0.7,
+   "confused": 0.9,
+   "panic": 0.5,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "cat",
+   "fur",
+   "white",
+   "paws",
+   "tail",
+   "eyes",
+   "box",
+   "toy",
+   "backdrop"
+  ],
+  "sinonimi": [
+   "whitecat",
+   "creepycat",
+   "wtf",
+   "cursed",
+   "kitty",
+   "surprised",
+   "startled",
+   "guardian"
+  ],
+  "situazioni": [
+   "reacting to being yelled at out of nowhere",
+   "getting caught off guard",
+   "defending yourself with confusion",
+   "sudden unwanted attention",
+   "being startled awake",
+   "having no idea what is going on"
+  ]
+ },
+ "philosoraptor": {
+  "mood": {
+   "confused": 0.5,
+   "curious": 0.8,
+   "sarcastic": 0.6,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "dinosaur",
+   "raptor",
+   "claw",
+   "green",
+   "background",
+   "eye",
+   "teeth",
+   "head"
+  ],
+  "sinonimi": [
+   "dino",
+   "velociraptor",
+   "thinking",
+   "philosophy",
+   "deepthought",
+   "ponder",
+   "shower",
+   "questions"
+  ],
+  "situazioni": [
+   "asking a fake deep question",
+   "overthinking something trivial",
+   "spotting a logical loophole",
+   "shower thoughts",
+   "pretending to be profound",
+   "poking at a contradiction"
+  ]
+ },
+ "pigeon": {
+  "mood": {
+   "awkward": 0.5,
+   "confused": 0.9,
+   "sarcastic": 0.5,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "glasses",
+   "butterfly",
+   "moth",
+   "window",
+   "anime",
+   "book",
+   "bush",
+   "hand",
+   "shirt",
+   "house"
+  ],
+  "sinonimi": [
+   "butterfly",
+   "moth",
+   "anime",
+   "misidentify",
+   "wrong",
+   "mistake",
+   "isthis",
+   "clueless"
+  ],
+  "situazioni": [
+   "confidently misidentifying something",
+   "getting a basic fact completely wrong",
+   "mistaking one thing for another",
+   "showing off knowledge you do not have",
+   "confusing two obvious concepts"
+  ]
+ },
+ "pooh": {
+  "mood": {
+   "fancy": 0.7,
+   "proud": 0.5,
+   "sarcastic": 0.6,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "bear",
+   "pooh",
+   "tuxedo",
+   "bowtie",
+   "armchair",
+   "shirt",
+   "suit",
+   "cartoon"
+  ],
+  "sinonimi": [
+   "winnie",
+   "classy",
+   "fancy",
+   "posh",
+   "elegant",
+   "sophisticated",
+   "tuxedowinnie"
+  ],
+  "situazioni": [
+   "saying the same thing but fancier",
+   "upgrading a plain idea",
+   "being pretentious on purpose",
+   "the classy version of something basic",
+   "renaming something to sound smarter",
+   "simple option versus refined option"
+  ]
+ },
+ "pool": {
+  "mood": {
+   "despair": 0.7,
+   "neglect": 0.8,
+   "panic": 0.5,
+   "sad": 0.6
+  },
+  "oggetti": [
+   "pool",
+   "water",
+   "kid",
+   "boy",
+   "girl",
+   "mother",
+   "woman",
+   "swimsuit",
+   "fence",
+   "palm",
+   "lifebuoy",
+   "photo"
+  ],
+  "sinonimi": [
+   "drowning",
+   "swimming",
+   "ignored",
+   "favoritism",
+   "mom",
+   "swim",
+   "sinking",
+   "neglected"
+  ],
+  "situazioni": [
+   "ignoring the real problem",
+   "helping the wrong person",
+   "someone drowning while nobody looks",
+   "attention going to the favorite",
+   "being overlooked while struggling",
+   "the popular thing getting all the care",
+   "asking for help and getting none"
+  ]
+ },
+ "prop3": {
+  "mood": {
+   "annoyed": 0.5,
+   "confused": 0.4,
+   "sarcastic": 0.8,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "men",
+   "sign",
+   "banner",
+   "street",
+   "sidewalk",
+   "shirt",
+   "cap",
+   "trees",
+   "cars",
+   "manhole",
+   "buildings"
+  ],
+  "sinonimi": [
+   "proposal",
+   "protest",
+   "michigan",
+   "placard",
+   "picket",
+   "boomers",
+   "vote",
+   "confusing"
+  ],
+  "situazioni": [
+   "calling something needlessly complicated",
+   "opposing a simple idea",
+   "protesting a change",
+   "boomer resistance to new things",
+   "dismissing something as extreme",
+   "holding a silly protest sign"
+  ]
+ },
+ "ptj": {
+  "mood": {
+   "confused": 0.6,
+   "frustrated": 0.8,
+   "sarcastic": 0.5,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "woman",
+   "man",
+   "blonde",
+   "friends",
+   "store",
+   "shelves",
+   "sitcom",
+   "panels",
+   "hair"
+  ],
+  "sinonimi": [
+   "friends",
+   "phoebe",
+   "joey",
+   "teaching",
+   "french",
+   "repeat",
+   "lesson",
+   "fail"
+  ],
+  "situazioni": [
+   "someone repeating instructions wrong",
+   "teaching that goes nowhere",
+   "the moment a lesson falls apart",
+   "confidently doing the opposite of what was asked",
+   "a plan derailed at the last step"
+  ]
+ },
+ "puffin": {
+  "mood": {
+   "awkward": 0.7,
+   "confused": 0.3,
+   "proud": 0.2,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "puffin",
+   "bird",
+   "grass",
+   "beak",
+   "field",
+   "feathers",
+   "wing",
+   "foot"
+  ],
+  "sinonimi": [
+   "unpopular",
+   "opinion",
+   "hottake",
+   "penguin",
+   "seabird",
+   "confession",
+   "controversial"
+  ],
+  "situazioni": [
+   "sharing an unpopular opinion",
+   "admitting something embarrassing",
+   "confessing a hot take",
+   "saying what nobody else will say",
+   "shy disagreement with the crowd",
+   "quietly disliking a popular thing"
+  ]
+ },
+ "red": {
+  "mood": {
+   "angry": 0.8,
+   "confused": 0.3,
+   "sarcastic": 0.6,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "bald",
+   "shirt",
+   "kitchen",
+   "shelves",
+   "cups",
+   "hand",
+   "jars",
+   "dishes"
+  ],
+  "sinonimi": [
+   "redforman",
+   "that70sshow",
+   "dad",
+   "foot",
+   "dumbass",
+   "argue",
+   "fight"
+  ],
+  "situazioni": [
+   "accepting a challenge you did not want",
+   "reacting to someone escalating an argument",
+   "getting ready to fight back",
+   "calling out passive aggression",
+   "responding to a provocation"
+  ]
+ },
+ "regret": {
+  "mood": {
+   "awkward": 0.5,
+   "fear": 0.4,
+   "panic": 0.6,
+   "regret": 0.9
+  },
+  "oggetti": [
+   "man",
+   "mustache",
+   "suit",
+   "tie",
+   "wall",
+   "face",
+   "hands",
+   "jacket"
+  ],
+  "sinonimi": [
+   "ronburgundy",
+   "anchorman",
+   "willferrell",
+   "oops",
+   "mistake",
+   "newsman",
+   "burgundy"
+  ],
+  "situazioni": [
+   "instantly regretting a choice",
+   "realizing a mistake one second too late",
+   "jumping into something without thinking",
+   "clicking the wrong button",
+   "saying yes to a bad idea",
+   "wishing you could undo it"
+  ]
+ },
+ "remembers": {
+  "mood": {
+   "nostalgic": 0.9,
+   "sad": 0.3,
+   "sarcastic": 0.4,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "hat",
+   "cartoon",
+   "wagon",
+   "cookies",
+   "package",
+   "horse",
+   "reins",
+   "field",
+   "television",
+   "trees"
+  ],
+  "sinonimi": [
+   "pepperidge",
+   "familyguy",
+   "oldman",
+   "nostalgia",
+   "remember",
+   "cookies",
+   "grandpa",
+   "throwback"
+  ],
+  "situazioni": [
+   "reminiscing about an old internet thing",
+   "reminding people of forgotten history",
+   "nostalgia for the past",
+   "calling out someone who forgot",
+   "bringing up something everyone else moved on from"
+  ]
+ },
+ "reveal": {
+  "mood": {
+   "confused": 0.2,
+   "excited": 0.5,
+   "sarcastic": 0.4,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "cartoon",
+   "ghost",
+   "sheet",
+   "man",
+   "rope",
+   "scarf",
+   "villain",
+   "mask",
+   "hand"
+  ],
+  "sinonimi": [
+   "scooby",
+   "fred",
+   "unmask",
+   "mystery",
+   "gang",
+   "culprit",
+   "cartoon",
+   "doo"
+  ],
+  "situazioni": [
+   "unmasking the real culprit",
+   "revealing the true cause of a bug",
+   "exposing who was behind it all",
+   "finding out it was you all along",
+   "discovering the obvious answer",
+   "calling out a fake"
+  ]
+ },
+ "right": {
+  "mood": {
+   "awkward": 0.7,
+   "despair": 0.6,
+   "regret": 0.6,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "woman",
+   "field",
+   "flowers",
+   "grass",
+   "headband",
+   "hair",
+   "robe",
+   "panels"
+  ],
+  "sinonimi": [
+   "anakin",
+   "padme",
+   "starwars",
+   "skywalker",
+   "fourpanel",
+   "prequel",
+   "jedi",
+   "amidala"
+  ],
+  "situazioni": [
+   "assuming someone will do the right thing",
+   "realizing a promise will never be kept",
+   "expecting a fix that never comes",
+   "slowly understanding the bad news",
+   "wishful thinking meets reality",
+   "waiting for a reassurance that never arrives"
+  ]
+ },
+ "rollsafe": {
+  "mood": {
+   "confused": 0.2,
+   "proud": 0.5,
+   "sarcastic": 0.7,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "man",
+   "finger",
+   "head",
+   "jacket",
+   "watch",
+   "window",
+   "street",
+   "smile",
+   "sign"
+  ],
+  "sinonimi": [
+   "thinking",
+   "genius",
+   "bigbrain",
+   "tapheadguy",
+   "smart",
+   "hoodocument",
+   "eddie",
+   "clever"
+  ],
+  "situazioni": [
+   "giving fake clever advice",
+   "using loophole logic",
+   "avoiding a problem by avoiding the thing",
+   "thinking you outsmarted the system",
+   "bragging about lazy reasoning",
+   "pretending a bad idea is genius"
+  ]
+ },
+ "sad-biden": {
+  "mood": {
+   "bored": 0.3,
+   "regret": 0.4,
+   "resignation": 0.6,
+   "sad": 0.8
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "window",
+   "lamp",
+   "door",
+   "frame",
+   "president"
+  ],
+  "sinonimi": [
+   "joe",
+   "potus",
+   "president",
+   "politics",
+   "lonely",
+   "leftout",
+   "staring"
+  ],
+  "situazioni": [
+   "being left out of something",
+   "watching from the outside",
+   "feeling forgotten by friends",
+   "quietly sad about a decision",
+   "not being invited",
+   "missing the good old days"
+  ]
+ },
+ "sad-boehner": {
+  "mood": {
+   "regret": 0.5,
+   "resignation": 0.6,
+   "sad": 0.8,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "flag",
+   "stars",
+   "podium",
+   "microphone"
+  ],
+  "sinonimi": [
+   "john",
+   "speaker",
+   "congress",
+   "politics",
+   "crying",
+   "disappointed",
+   "republican"
+  ],
+  "situazioni": [
+   "being disappointed by a vote",
+   "reacting to bad news",
+   "holding back tears",
+   "accepting a loss",
+   "feeling let down at work",
+   "quietly resigning to fate"
+  ]
+ },
+ "sad-bush": {
+  "mood": {
+   "regret": 0.6,
+   "resignation": 0.6,
+   "sad": 0.8,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "flag",
+   "curtain",
+   "president",
+   "podium"
+  ],
+  "sinonimi": [
+   "george",
+   "dubya",
+   "potus",
+   "president",
+   "politics",
+   "disappointed",
+   "frown"
+  ],
+  "situazioni": [
+   "reacting to bad news",
+   "being disappointed in a result",
+   "regretting a decision",
+   "accepting defeat",
+   "feeling unappreciated",
+   "quietly giving up"
+  ]
+ },
+ "sad-clinton": {
+  "mood": {
+   "awkward": 0.4,
+   "regret": 0.7,
+   "resignation": 0.5,
+   "sad": 0.8
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "microphone",
+   "sign",
+   "podium",
+   "hair",
+   "president"
+  ],
+  "sinonimi": [
+   "bill",
+   "potus",
+   "president",
+   "politics",
+   "whitehouse",
+   "apology",
+   "disappointed"
+  ],
+  "situazioni": [
+   "being caught out",
+   "regretting a decision",
+   "reacting to disappointing news",
+   "pretending contrition",
+   "feeling defeated in public",
+   "having to admit a mistake"
+  ]
+ },
+ "sad-obama": {
+  "mood": {
+   "regret": 0.5,
+   "resignation": 0.7,
+   "sad": 0.9,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "flag",
+   "stars",
+   "pin",
+   "president",
+   "podium"
+  ],
+  "sinonimi": [
+   "barack",
+   "potus",
+   "disappointed",
+   "president",
+   "politics",
+   "letdown",
+   "america"
+  ],
+  "situazioni": [
+   "being disappointed in someone",
+   "reacting to bad news",
+   "giving up on people",
+   "feeling let down by a team",
+   "quiet resignation after failure",
+   "mourning something lost"
+  ]
+ },
+ "sadfrog": {
+  "mood": {
+   "regret": 0.5,
+   "resignation": 0.6,
+   "sad": 0.95,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "frog",
+   "cartoon",
+   "face",
+   "eyes",
+   "mouth",
+   "shirt",
+   "drawing",
+   "head"
+  ],
+  "sinonimi": [
+   "pepe",
+   "feelsbadman",
+   "sadpepe",
+   "froggy",
+   "toad",
+   "greenfrog",
+   "feelsbad"
+  ],
+  "situazioni": [
+   "feeling sad about something small",
+   "quietly accepting bad news",
+   "sulking after a letdown",
+   "admitting life is not going well",
+   "sharing a mild misery online",
+   "being disappointed but not surprised"
+  ]
+ },
+ "saltbae": {
+  "mood": {
+   "celebrate": 0.4,
+   "proud": 0.7,
+   "sarcastic": 0.3,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "man",
+   "salt",
+   "hand",
+   "sunglasses",
+   "shirt",
+   "watch",
+   "arm",
+   "plant",
+   "wall",
+   "knife"
+  ],
+  "sinonimi": [
+   "chef",
+   "nusret",
+   "sprinkle",
+   "seasoning",
+   "steak",
+   "cook",
+   "turkish",
+   "fancy"
+  ],
+  "situazioni": [
+   "adding a finishing touch",
+   "showing off a small flourish",
+   "sprinkling extra on something",
+   "being extra about a simple task",
+   "presenting your work with style",
+   "adding the final ingredient"
+  ]
+ },
+ "same": {
+  "mood": {
+   "bored": 0.7,
+   "confused": 0.3,
+   "sarcastic": 0.8,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "woman",
+   "office",
+   "pictures",
+   "papers",
+   "plant",
+   "blinds",
+   "desk",
+   "hands",
+   "fan",
+   "cardigan"
+  ],
+  "sinonimi": [
+   "theoffice",
+   "pam",
+   "identical",
+   "difference",
+   "corporate",
+   "samepicture",
+   "spotthedifference",
+   "equal"
+  ],
+  "situazioni": [
+   "two things being identical",
+   "failing to see any difference",
+   "calling out a fake distinction",
+   "rejecting a pointless comparison",
+   "the rebrand changed nothing"
+  ]
+ },
+ "sarcasticbear": {
+  "mood": {
+   "angry": 0.3,
+   "disgust": 0.3,
+   "sarcastic": 0.9,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "bear",
+   "grass",
+   "rocks",
+   "mouth",
+   "fur",
+   "forest",
+   "teeth",
+   "paw"
+  ],
+  "sinonimi": [
+   "grizzly",
+   "roar",
+   "animal",
+   "mocking",
+   "shouting",
+   "wildlife",
+   "snark"
+  ],
+  "situazioni": [
+   "mocking a dumb question",
+   "reacting to something obvious",
+   "being fake apologetic",
+   "roasting someone online",
+   "responding to entitled demands",
+   "pretending to be shocked"
+  ]
+ },
+ "say": {
+  "mood": {
+   "excited": 0.4,
+   "resignation": 0.6,
+   "sarcastic": 0.7,
+   "tired": 0.6
+  },
+  "oggetti": [
+   "classroom",
+   "desk",
+   "student",
+   "kid",
+   "teacher",
+   "crowd",
+   "cartoon",
+   "school",
+   "cap"
+  ],
+  "sinonimi": [
+   "simpsons",
+   "bart",
+   "catchphrase",
+   "sayit",
+   "classroom",
+   "cliche",
+   "milhouse"
+  ],
+  "situazioni": [
+   "making someone repeat their catchphrase",
+   "reluctantly saying the predictable thing",
+   "the crowd waiting for the cliche",
+   "being forced into your usual answer",
+   "the inevitable stock reply",
+   "everyone knows what comes next"
+  ]
+ },
+ "sb": {
+  "mood": {
+   "awkward": 0.5,
+   "regret": 0.6,
+   "sarcastic": 0.4,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "brain",
+   "organ",
+   "model",
+   "white",
+   "background"
+  ],
+  "sinonimi": [
+   "scumbag",
+   "mind",
+   "memory",
+   "head",
+   "thinking",
+   "anatomy",
+   "forget"
+  ],
+  "situazioni": [
+   "forgetting something important",
+   "remembering useless details instead",
+   "your mind betraying you",
+   "overthinking at bedtime",
+   "blanking on a name",
+   "recalling embarrassing moments randomly"
+  ]
+ },
+ "scc": {
+  "mood": {
+   "awkward": 0.5,
+   "confused": 0.5,
+   "panic": 0.6,
+   "regret": 0.6
+  },
+  "oggetti": [
+   "man",
+   "crowd",
+   "party",
+   "shirt",
+   "people",
+   "face",
+   "concert",
+   "girl",
+   "eyes"
+  ],
+  "sinonimi": [
+   "clarence",
+   "clarity",
+   "realization",
+   "epiphany",
+   "rave",
+   "oh",
+   "sudden",
+   "dawns"
+  ],
+  "situazioni": [
+   "realizing something terrible mid-activity",
+   "sudden uncomfortable realization",
+   "connecting the dots too late",
+   "remembering an embarrassing truth",
+   "a thought that ruins the mood",
+   "epiphany at the worst moment"
+  ]
+ },
+ "seagull": {
+  "mood": {
+   "angry": 0.4,
+   "excited": 0.9,
+   "happy": 0.6,
+   "panic": 0.4
+  },
+  "oggetti": [
+   "seagull",
+   "bird",
+   "beak",
+   "roof",
+   "wall",
+   "sky",
+   "red",
+   "light"
+  ],
+  "sinonimi": [
+   "screaming",
+   "shouting",
+   "gull",
+   "inhale",
+   "yelling",
+   "allstar",
+   "loud"
+  ],
+  "situazioni": [
+   "screaming a song lyric",
+   "reacting way too loud",
+   "recognizing a reference instantly",
+   "sudden burst of energy",
+   "shouting the obvious answer",
+   "getting hyped out of nowhere"
+  ]
+ },
+ "sf": {
+  "mood": {
+   "awkward": 0.5,
+   "fear": 0.7,
+   "regret": 0.6,
+   "sad": 0.4
+  },
+  "oggetti": [
+   "seal",
+   "basket",
+   "wicker",
+   "lid",
+   "animal",
+   "eyes",
+   "nose",
+   "whiskers",
+   "pup",
+   "face"
+  ],
+  "sinonimi": [
+   "sealed",
+   "fate",
+   "doomed",
+   "busted",
+   "caught",
+   "hiding",
+   "peeking",
+   "cute"
+  ],
+  "situazioni": [
+   "knowing you are in trouble",
+   "waiting for the consequences",
+   "getting caught doing something",
+   "hiding and hoping nobody notices",
+   "dreading what comes next",
+   "realizing it is already too late"
+  ]
+ },
+ "sk": {
+  "mood": {
+   "confused": 0.5,
+   "disgust": 0.3,
+   "sarcastic": 0.8
+  },
+  "oggetti": [
+   "boy",
+   "woman",
+   "child",
+   "shirt",
+   "stripes",
+   "sunglasses",
+   "fence",
+   "dirt",
+   "hair",
+   "yard"
+  ],
+  "sinonimi": [
+   "third",
+   "world",
+   "kid",
+   "skeptical",
+   "privilege",
+   "firstworld",
+   "problems",
+   "unimpressed"
+  ],
+  "situazioni": [
+   "hearing a first world problem",
+   "reacting to someone complaining about nothing",
+   "pointing out how spoiled a complaint is",
+   "unimpressed by privileged whining",
+   "putting a small problem in perspective"
+  ]
+ },
+ "ski": {
+  "mood": {
+   "condescending": 0.6,
+   "fear": 0.2,
+   "sarcastic": 0.7,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "instructor",
+   "cartoon",
+   "snow",
+   "mountain",
+   "poles",
+   "headband",
+   "skis",
+   "jacket",
+   "child",
+   "slope"
+  ],
+  "sinonimi": [
+   "southpark",
+   "thumper",
+   "bad",
+   "time",
+   "ski",
+   "cartman",
+   "gonna",
+   "warning"
+  ],
+  "situazioni": [
+   "warning someone about consequences",
+   "predicting a bad outcome",
+   "telling someone their choice will backfire",
+   "condescending advice",
+   "threatening mild doom",
+   "explaining why a shortcut fails"
+  ]
+ },
+ "slap": {
+  "mood": {
+   "angry": 0.8,
+   "awkward": 0.6,
+   "panic": 0.4,
+   "sad": 0.3
+  },
+  "oggetti": [
+   "man",
+   "tuxedo",
+   "stage",
+   "hand",
+   "bowtie",
+   "suit",
+   "microphone",
+   "audience"
+  ],
+  "sinonimi": [
+   "oscars",
+   "willsmith",
+   "chrisrock",
+   "slap",
+   "smack",
+   "academy",
+   "hit",
+   "openhand"
+  ],
+  "situazioni": [
+   "something ruins your good mood",
+   "an interruption you did not want",
+   "reality hitting you hard",
+   "one thing destroying another",
+   "sudden violent reaction",
+   "getting shut down instantly"
+  ]
+ },
+ "snek": {
+  "mood": {
+   "confused": 0.4,
+   "disgust": 0.3,
+   "sarcastic": 0.6,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "snake",
+   "green",
+   "head",
+   "eyes",
+   "neck",
+   "scales",
+   "ground",
+   "dirt"
+  ],
+  "sinonimi": [
+   "snek",
+   "serpent",
+   "vine",
+   "sus",
+   "suspicious",
+   "doubt",
+   "skeptical",
+   "hiss"
+  ],
+  "situazioni": [
+   "doubting what someone just said",
+   "not buying an excuse",
+   "being suspicious of an offer",
+   "side-eyeing a bad explanation",
+   "questioning an obvious lie"
+  ]
+ },
+ "soa": {
+  "mood": {
+   "celebrate": 0.4,
+   "happy": 0.8,
+   "love": 0.3,
+   "proud": 0.5
+  },
+  "oggetti": [
+   "seal",
+   "whiskers",
+   "nose",
+   "fur",
+   "snow",
+   "eyes",
+   "face"
+  ],
+  "sinonimi": [
+   "approval",
+   "approved",
+   "smiling",
+   "content",
+   "cute",
+   "animal",
+   "blessing",
+   "smug"
+  ],
+  "situazioni": [
+   "approving of something",
+   "feeling quiet satisfaction",
+   "enjoying a small win",
+   "giving your blessing",
+   "being content with life",
+   "endorsing a good idea"
+  ]
+ },
+ "sohappy": {
+  "mood": {
+   "awkward": 0.3,
+   "excited": 0.4,
+   "happy": 0.5,
+   "sad": 0.4
+  },
+  "oggetti": [
+   "boy",
+   "kids",
+   "sign",
+   "locker",
+   "hood",
+   "hallway",
+   "school",
+   "card",
+   "cartoon"
+  ],
+  "sinonimi": [
+   "southpark",
+   "craig",
+   "gocows",
+   "wish",
+   "hopeful",
+   "cartoon",
+   "schoolkid"
+  ],
+  "situazioni": [
+   "wishing for something small and specific",
+   "dreaming about a modest win",
+   "asking for one simple thing",
+   "imagining how good it would feel",
+   "hoping someone finally gives you what you want",
+   "wanting a tiny bit of validation"
+  ]
+ },
+ "sohot": {
+  "mood": {
+   "excited": 0.6,
+   "sarcastic": 0.6,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "man",
+   "woman",
+   "poodle",
+   "dog",
+   "crowd",
+   "audience",
+   "leather",
+   "dress",
+   "seats",
+   "blonde",
+   "hair"
+  ],
+  "sinonimi": [
+   "zoolander",
+   "mugatu",
+   "hansel",
+   "hot",
+   "trend",
+   "trendy",
+   "fashion",
+   "runway"
+  ],
+  "situazioni": [
+   "saying something is trendy right now",
+   "hyping a fad",
+   "commenting on what is popular",
+   "declaring something is having a moment",
+   "being ironic about a trend"
+  ]
+ },
+ "soup-nazi": {
+  "mood": {
+   "angry": 0.7,
+   "disgust": 0.3,
+   "sarcastic": 0.5,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "man",
+   "finger",
+   "apron",
+   "kitchen",
+   "mustache",
+   "counter",
+   "cups",
+   "shelf",
+   "cooks"
+  ],
+  "sinonimi": [
+   "seinfeld",
+   "soup",
+   "nazi",
+   "chef",
+   "denied",
+   "nosoup",
+   "kitchen",
+   "rejection"
+  ],
+  "situazioni": [
+   "denying someone what they want",
+   "enforcing an arbitrary rule",
+   "cutting someone off harshly",
+   "refusing service",
+   "being strict about the process"
+  ]
+ },
+ "sparta": {
+  "mood": {
+   "angry": 0.8,
+   "celebrate": 0.4,
+   "dramatic": 0.9,
+   "excited": 0.7
+  },
+  "oggetti": [
+   "man",
+   "sword",
+   "beard",
+   "cape",
+   "soldiers",
+   "battlefield",
+   "spears",
+   "shields",
+   "mouth",
+   "armor"
+  ],
+  "sinonimi": [
+   "leonidas",
+   "300",
+   "gerard",
+   "butler",
+   "spartan",
+   "shout",
+   "yell",
+   "movie",
+   "king"
+  ],
+  "situazioni": [
+   "declaring something dramatically",
+   "shouting an announcement",
+   "over the top reaction",
+   "kicking someone out",
+   "naming a chaotic place",
+   "hyping a moment"
+  ]
+ },
+ "spiderman": {
+  "mood": {
+   "awkward": 0.5,
+   "confused": 0.7,
+   "sarcastic": 0.7,
+   "smug": 0.3
+  },
+  "oggetti": [
+   "spiderman",
+   "mask",
+   "costume",
+   "van",
+   "crate",
+   "wall",
+   "street",
+   "hand"
+  ],
+  "sinonimi": [
+   "pointing",
+   "duplicate",
+   "identical",
+   "blame",
+   "clone",
+   "spidey",
+   "sameness"
+  ],
+  "situazioni": [
+   "two identical things blaming each other",
+   "duplicate work discovered",
+   "accusing someone of being the same as you",
+   "mutual finger pointing",
+   "copy accusing the original",
+   "everyone is equally guilty"
+  ]
+ },
+ "spirit": {
+  "mood": {
+   "sarcastic": 0.9,
+   "silly": 0.7,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "package",
+   "bag",
+   "plastic",
+   "hanger",
+   "label",
+   "logo",
+   "costume",
+   "jester",
+   "table"
+  ],
+  "sinonimi": [
+   "halloween",
+   "costume",
+   "spirit",
+   "package",
+   "roast",
+   "joke",
+   "store"
+  ],
+  "situazioni": [
+   "inventing a joke costume for a person or type",
+   "mocking someone with a fake product",
+   "describing a stereotype as a package",
+   "listing what is included, which is nothing",
+   "roasting a role or job title"
+  ]
+ },
+ "spongebob": {
+  "mood": {
+   "angry": 0.4,
+   "disgust": 0.3,
+   "sarcastic": 0.95,
+   "smug": 0.6
+  },
+  "oggetti": [
+   "spongebob",
+   "chicken",
+   "cartoon",
+   "grass",
+   "sponge",
+   "shoes",
+   "eyes",
+   "tie",
+   "hands",
+   "arms"
+  ],
+  "sinonimi": [
+   "mocking",
+   "mimic",
+   "spongemock",
+   "alternating",
+   "caps",
+   "mimicking",
+   "ridicule",
+   "clown"
+  ],
+  "situazioni": [
+   "mocking what someone just said",
+   "repeating a stupid argument back",
+   "making fun of an opinion",
+   "imitating someone to ridicule them",
+   "sarcastic quoting"
+  ]
+ },
+ "ss": {
+  "mood": {
+   "angry": 0.4,
+   "disgust": 0.6,
+   "sarcastic": 0.6,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "hat",
+   "jacket",
+   "fur",
+   "necklace",
+   "doorway",
+   "shirt",
+   "wall"
+  ],
+  "sinonimi": [
+   "scumbag",
+   "steve",
+   "hat",
+   "freeloader",
+   "jerk",
+   "party",
+   "bro",
+   "leech"
+  ],
+  "situazioni": [
+   "being a bad friend",
+   "taking advantage of hospitality",
+   "acting entitled at a party",
+   "borrowing and never returning",
+   "freeloading off others",
+   "doing something rude and shameless"
+  ]
+ },
+ "stew": {
+  "mood": {
+   "celebrate": 0.4,
+   "excited": 0.6,
+   "happy": 0.7,
+   "proud": 0.5
+  },
+  "oggetti": [
+   "man",
+   "men",
+   "glasses",
+   "sweater",
+   "shirt",
+   "hand",
+   "lights",
+   "plant",
+   "shrimp"
+  ],
+  "sinonimi": [
+   "carl",
+   "weathers",
+   "arrested",
+   "development",
+   "baby",
+   "cooking",
+   "soup",
+   "stewing"
+  ],
+  "situazioni": [
+   "something coming together nicely",
+   "celebrating a small win in the kitchen",
+   "an idea starting to work out",
+   "hyping up someone else's progress",
+   "approving of a mixture of things",
+   "encouraging a project that is heating up"
+  ]
+ },
+ "stonks": {
+  "mood": {
+   "celebrate": 0.5,
+   "excited": 0.4,
+   "sarcastic": 0.7,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "arrow",
+   "numbers",
+   "chart",
+   "screen",
+   "head",
+   "mannequin",
+   "board"
+  ],
+  "sinonimi": [
+   "stonks",
+   "meme",
+   "man",
+   "profit",
+   "stocks",
+   "market",
+   "invest",
+   "gains",
+   "surreal"
+  ],
+  "situazioni": [
+   "celebrating a dumb financial decision",
+   "profit from something that makes no sense",
+   "bragging about fake gains",
+   "a plan that somehow pays off",
+   "ironic business genius"
+  ]
+ },
+ "stop": {
+  "mood": {
+   "confused": 0.7,
+   "fear": 0.4,
+   "panic": 0.6,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "patrick",
+   "starfish",
+   "squidward",
+   "spongebob",
+   "cartoon",
+   "panels",
+   "water",
+   "hands",
+   "sponge"
+  ],
+  "sinonimi": [
+   "spongebob",
+   "patrick",
+   "squidward",
+   "bikini",
+   "bottom",
+   "claustrophobic",
+   "santa",
+   "comic"
+  ],
+  "situazioni": [
+   "someone explaining something completely wrong",
+   "confidently spreading misinformation",
+   "a conversation going off the rails",
+   "scaring someone with bad information",
+   "correcting a friend who keeps talking"
+  ]
+ },
+ "stop-it": {
+  "mood": {
+   "concerned": 0.5,
+   "disgust": 0.3,
+   "sarcastic": 0.8,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "jacket",
+   "face",
+   "shoulder",
+   "hand",
+   "studio",
+   "collar",
+   "interview"
+  ],
+  "sinonimi": [
+   "jordan",
+   "michael",
+   "basketball",
+   "help",
+   "intervention",
+   "quit",
+   "psa",
+   "commercial"
+  ],
+  "situazioni": [
+   "telling someone to quit a bad habit",
+   "reacting to obsessive behavior",
+   "calling out an addiction",
+   "mocking someone who won't let something go",
+   "intervening on a friend",
+   "shutting down cringe behavior"
+  ]
+ },
+ "success": {
+  "mood": {
+   "celebrate": 0.8,
+   "happy": 0.8,
+   "proud": 0.9,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "baby",
+   "fist",
+   "sand",
+   "shirt",
+   "toddler",
+   "face",
+   "hand",
+   "background"
+  ],
+  "sinonimi": [
+   "kid",
+   "win",
+   "victory",
+   "yes",
+   "nailed",
+   "sammy",
+   "griner",
+   "toddler"
+  ],
+  "situazioni": [
+   "small unexpected win",
+   "getting away with something",
+   "a lucky break at work",
+   "plan actually working",
+   "beating the odds on a tiny thing",
+   "quiet personal victory"
+  ]
+ },
+ "tenguy": {
+  "mood": {
+   "bored": 0.4,
+   "confused": 0.8,
+   "happy": 0.3,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "face",
+   "smile",
+   "hair",
+   "shoulder",
+   "wall",
+   "bag",
+   "chair",
+   "eyes",
+   "teen"
+  ],
+  "sinonimi": [
+   "stoner",
+   "high",
+   "weed",
+   "guy",
+   "dude",
+   "tenguy",
+   "stoned",
+   "blazed",
+   "420"
+  ],
+  "situazioni": [
+   "saying something obvious while high",
+   "having a slow realization",
+   "stoner logic that almost makes sense",
+   "spacing out in a conversation",
+   "asking a very dumb question",
+   "deep thought that goes nowhere"
+  ]
+ },
+ "toohigh": {
+  "mood": {
+   "angry": 0.7,
+   "frustrated": 0.7,
+   "passionate": 0.6,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "suit",
+   "glasses",
+   "glove",
+   "hand",
+   "tie",
+   "curtain",
+   "stage"
+  ],
+  "sinonimi": [
+   "jimmy",
+   "mcmillan",
+   "rent",
+   "damn",
+   "debate",
+   "politician",
+   "party",
+   "candidate"
+  ],
+  "situazioni": [
+   "complaining about prices",
+   "protesting a cost",
+   "one issue obsession",
+   "shouting a simple complaint",
+   "calling something outrageous",
+   "ranting at a debate"
+  ]
+ },
+ "touch": {
+  "mood": {
+   "confused": 0.4,
+   "proud": 0.4,
+   "sarcastic": 0.7,
+   "smug": 0.8
+  },
+  "oggetti": [
+   "cartoon",
+   "man",
+   "suit",
+   "tie",
+   "buildings",
+   "sky",
+   "clouds",
+   "tree",
+   "city",
+   "fireescape"
+  ],
+  "sinonimi": [
+   "skinner",
+   "simpsons",
+   "principal",
+   "outoftouch",
+   "children",
+   "boomer",
+   "denial",
+   "boss"
+  ],
+  "situazioni": [
+   "blaming everyone else instead of yourself",
+   "refusing to admit you are outdated",
+   "dismissing criticism",
+   "a manager rejecting feedback",
+   "doubling down on being right"
+  ]
+ },
+ "tried": {
+  "mood": {
+   "love": 0.3,
+   "resignation": 0.5,
+   "sad": 0.4,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "wolves",
+   "puppies",
+   "snow",
+   "sky",
+   "paw",
+   "head",
+   "fur",
+   "ice",
+   "animals"
+  ],
+  "sinonimi": [
+   "wolf",
+   "pup",
+   "headpat",
+   "consolation",
+   "pity",
+   "effort",
+   "snow",
+   "cub"
+  ],
+  "situazioni": [
+   "consoling someone after a failure",
+   "giving a participation trophy",
+   "praising a weak effort",
+   "a good attempt with bad results",
+   "patting someone on the head condescendingly",
+   "failing but at least showing up"
+  ]
+ },
+ "trump": {
+  "mood": {
+   "proud": 0.8,
+   "sarcastic": 0.6,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "microphone",
+   "hands",
+   "fingers",
+   "stage",
+   "flag",
+   "podium"
+  ],
+  "sinonimi": [
+   "donald",
+   "president",
+   "politics",
+   "bigly",
+   "huge",
+   "brag",
+   "election"
+  ],
+  "situazioni": [
+   "bragging in the biggest possible terms",
+   "declaring something the greatest ever",
+   "an over the top confident claim",
+   "self promotion with no evidence",
+   "making a political joke"
+  ]
+ },
+ "ugandanknuck": {
+  "mood": {
+   "amused": 0.7,
+   "annoying": 0.8,
+   "excited": 0.5,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "cartoon",
+   "spear",
+   "echidna",
+   "eyes",
+   "sky",
+   "hands",
+   "smile",
+   "headband",
+   "clouds"
+  ],
+  "sinonimi": [
+   "knuckles",
+   "uganda",
+   "wey",
+   "vrchat",
+   "sonic",
+   "queen",
+   "clicking",
+   "tribe"
+  ],
+  "situazioni": [
+   "asking a nonsense question",
+   "swarming someone with a running joke",
+   "acting deliberately annoying",
+   "spamming a catchphrase",
+   "finding the way",
+   "chaotic group behavior"
+  ]
+ },
+ "vince": {
+  "mood": {
+   "celebrate": 0.5,
+   "excited": 0.9,
+   "happy": 0.6,
+   "smug": 0.3
+  },
+  "oggetti": [
+   "man",
+   "chair",
+   "suit",
+   "face",
+   "eyes",
+   "mouth",
+   "crowd",
+   "audience"
+  ],
+  "sinonimi": [
+   "mcmahon",
+   "wwe",
+   "wrestling",
+   "reaction",
+   "escalating",
+   "hype",
+   "increasingly",
+   "tiers"
+  ],
+  "situazioni": [
+   "getting more and more excited",
+   "escalating hype over options",
+   "ranking things from good to amazing",
+   "reacting to an upgrade",
+   "each choice better than the last",
+   "increasingly impressed"
+  ]
+ },
+ "wallet": {
+  "mood": {
+   "confused": 0.8,
+   "frustrated": 0.7,
+   "sarcastic": 0.7,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "patrick",
+   "starfish",
+   "cartoon",
+   "wallet",
+   "id",
+   "card",
+   "cave",
+   "hand",
+   "monster",
+   "villain",
+   "rocks"
+  ],
+  "sinonimi": [
+   "spongebob",
+   "manray",
+   "dumb",
+   "stupid",
+   "logic",
+   "id",
+   "argument",
+   "circular"
+  ],
+  "situazioni": [
+   "refusing to accept obvious logic",
+   "arguing in bad faith",
+   "technically correct but useless answers",
+   "dodging responsibility with wordplay",
+   "an argument going in circles",
+   "someone missing the point on purpose"
+  ]
+ },
+ "waygd": {
+  "mood": {
+   "bored": 0.3,
+   "resignation": 0.9,
+   "sarcastic": 0.5,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "monster",
+   "horns",
+   "fur",
+   "teeth",
+   "hand",
+   "whistle",
+   "tail",
+   "wall"
+  ],
+  "sinonimi": [
+   "bigmouth",
+   "hormone",
+   "monster",
+   "shrug",
+   "whatever",
+   "gremlin",
+   "maury"
+  ],
+  "situazioni": [
+   "shrugging off a problem",
+   "accepting a bad outcome",
+   "giving up on fixing something",
+   "resigned to how things are",
+   "excusing bad behavior",
+   "nothing to be done about it"
+  ]
+ },
+ "wddth": {
+  "mood": {
+   "angry": 0.2,
+   "awkward": 0.3,
+   "disgust": 0.4,
+   "smug": 0.4
+  },
+  "oggetti": [
+   "man",
+   "hand",
+   "beard",
+   "robe",
+   "necklace",
+   "suit",
+   "city",
+   "ring"
+  ],
+  "sinonimi": [
+   "tchalla",
+   "wakanda",
+   "marvel",
+   "boseman",
+   "nope",
+   "stop",
+   "boundary"
+  ],
+  "situazioni": [
+   "shutting down bad behavior politely",
+   "setting a boundary",
+   "telling someone that is not acceptable",
+   "rejecting a habit",
+   "calmly refusing something",
+   "correcting a newcomer"
+  ]
+ },
+ "whatyear": {
+  "mood": {
+   "awkward": 0.4,
+   "confused": 0.9,
+   "panic": 0.3,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "hair",
+   "trees",
+   "face",
+   "leaves",
+   "clothes",
+   "forest"
+  ],
+  "sinonimi": [
+   "jumanji",
+   "robinwilliams",
+   "alanparrish",
+   "timelost",
+   "outdated",
+   "necro",
+   "yearis"
+  ],
+  "situazioni": [
+   "coming back after a long absence",
+   "losing track of time",
+   "waking up disoriented",
+   "reacting to outdated news",
+   "finding an old post",
+   "someone still using ancient tech"
+  ]
+ },
+ "winter": {
+  "mood": {
+   "fear": 0.5,
+   "sarcastic": 0.4,
+   "serious": 0.8,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "man",
+   "beard",
+   "fur",
+   "coat",
+   "sword",
+   "snow",
+   "cloak",
+   "hair",
+   "armor"
+  ],
+  "sinonimi": [
+   "stark",
+   "ned",
+   "got",
+   "thrones",
+   "westeros",
+   "sean",
+   "bean",
+   "eddard",
+   "winterfell"
+  ],
+  "situazioni": [
+   "warning about something coming",
+   "bracing for a busy season",
+   "announcing an inevitable deadline",
+   "telling people to prepare",
+   "predicting doom ahead",
+   "hyping an upcoming event"
+  ]
+ },
+ "wishes": {
+  "mood": {
+   "awkward": 0.4,
+   "confused": 0.3,
+   "sarcastic": 0.8,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "genie",
+   "man",
+   "turban",
+   "rules",
+   "text",
+   "hand",
+   "shirt",
+   "cartoon",
+   "grave"
+  ],
+  "sinonimi": [
+   "threerules",
+   "genierules",
+   "wish",
+   "loophole",
+   "fourrules",
+   "lamp",
+   "djinn",
+   "aladdin"
+  ],
+  "situazioni": [
+   "finding a loophole in the rules",
+   "asking for the one thing that is forbidden",
+   "breaking a system with an edge case",
+   "adding an extra rule after someone abuses it",
+   "requesting something absurd",
+   "outsmarting a restriction"
+  ]
+ },
+ "wkh": {
+  "mood": {
+   "awkward": 0.5,
+   "guilt": 0.4,
+   "sarcastic": 0.9,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "gun",
+   "suit",
+   "body",
+   "chair",
+   "curtain",
+   "globe",
+   "stage",
+   "tie"
+  ],
+  "sinonimi": [
+   "ericandre",
+   "whodidthis",
+   "shooting",
+   "innocent",
+   "blame",
+   "hannibal",
+   "culprit"
+  ],
+  "situazioni": [
+   "causing a problem then asking who did it",
+   "blaming others for your own mess",
+   "playing innocent after breaking things",
+   "fake surprise at your own damage",
+   "deflecting responsibility",
+   "pretending not to be the culprit"
+  ]
+ },
+ "woman-cat": {
+  "mood": {
+   "angry": 0.8,
+   "confused": 0.6,
+   "sarcastic": 0.5,
+   "smug": 0.5
+  },
+  "oggetti": [
+   "woman",
+   "cat",
+   "salad",
+   "table",
+   "plate",
+   "hand",
+   "finger",
+   "glass",
+   "fork",
+   "napkin"
+  ],
+  "sinonimi": [
+   "smudge",
+   "screaming",
+   "yelling",
+   "argument",
+   "housewives",
+   "taylor",
+   "confused",
+   "shouting"
+  ],
+  "situazioni": [
+   "arguing with someone who does not care",
+   "being accused of something",
+   "shouting at an unbothered person",
+   "one side yelling and one side confused",
+   "pointless online argument",
+   "blaming someone who shrugs"
+  ]
+ },
+ "wonka": {
+  "mood": {
+   "amused": 0.5,
+   "sarcastic": 0.9,
+   "smug": 0.9
+  },
+  "oggetti": [
+   "man",
+   "hat",
+   "hand",
+   "bowtie",
+   "coat",
+   "curls",
+   "chin",
+   "face"
+  ],
+  "sinonimi": [
+   "willy",
+   "chocolate",
+   "gene",
+   "wilder",
+   "condescending",
+   "tellmemore",
+   "sarcasm"
+  ],
+  "situazioni": [
+   "mocking someone who thinks they're smart",
+   "sarcastic fake interest",
+   "condescending to a know-it-all",
+   "belittling someone's brag",
+   "asking a loaded question"
+  ]
+ },
+ "worst": {
+  "mood": {
+   "despair": 0.4,
+   "resignation": 0.6,
+   "sad": 0.5,
+   "sarcastic": 0.7
+  },
+  "oggetti": [
+   "cartoon",
+   "boy",
+   "father",
+   "road",
+   "bridge",
+   "hills",
+   "house",
+   "grass",
+   "finger",
+   "shirt"
+  ],
+  "sinonimi": [
+   "simpsons",
+   "homer",
+   "bart",
+   "worst",
+   "day",
+   "life",
+   "cartoon",
+   "dad"
+  ],
+  "situazioni": [
+   "telling someone it gets worse",
+   "putting complaints in perspective",
+   "dismissing someone's bad day",
+   "warning about the future",
+   "older person lecturing a younger one",
+   "comparing suffering"
+  ]
+ },
+ "xy": {
+  "mood": {
+   "excited": 0.9,
+   "happy": 0.6,
+   "panic": 0.5
+  },
+  "oggetti": [
+   "cartoon",
+   "person",
+   "broom",
+   "mouth",
+   "eyes",
+   "shirt",
+   "arm",
+   "stick"
+  ],
+  "sinonimi": [
+   "allie",
+   "hyperbole",
+   "clean",
+   "everything",
+   "things",
+   "scream",
+   "sweep",
+   "manic"
+  ],
+  "situazioni": [
+   "doing everything at once with no plan",
+   "wild overenthusiasm",
+   "manic productivity burst",
+   "deciding to fix all the things",
+   "reckless ambition",
+   "going overboard on a task"
+  ]
+ },
+ "yallgot": {
+  "mood": {
+   "desperate": 0.8,
+   "excited": 0.5,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "beanie",
+   "hat",
+   "jacket",
+   "hand",
+   "neck",
+   "street",
+   "face"
+  ],
+  "sinonimi": [
+   "tyrone",
+   "biggums",
+   "chappelle",
+   "crackhead",
+   "addict",
+   "more",
+   "fiend",
+   "beanie"
+  ],
+  "situazioni": [
+   "craving more of something addictive",
+   "asking for another dose of content",
+   "being hooked on a trend",
+   "desperate for more updates",
+   "binge consuming something"
+  ]
+ },
+ "yodawg": {
+  "mood": {
+   "happy": 0.6,
+   "sarcastic": 0.6,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "man",
+   "braids",
+   "chain",
+   "necklace",
+   "shirt",
+   "teeth",
+   "smile",
+   "face"
+  ],
+  "sinonimi": [
+   "xzibit",
+   "pimp",
+   "ride",
+   "dawg",
+   "recursion",
+   "inception",
+   "nested",
+   "heard"
+  ],
+  "situazioni": [
+   "putting a thing inside the same thing",
+   "nesting something recursively",
+   "adding a layer nobody asked for",
+   "meta joke about itself",
+   "over-engineering a solution"
+  ]
+ },
+ "yuno": {
+  "mood": {
+   "angry": 0.7,
+   "confused": 0.4,
+   "despair": 0.3,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "cartoon",
+   "face",
+   "hands",
+   "arms",
+   "shirt",
+   "eyes",
+   "mouth",
+   "rage"
+  ],
+  "sinonimi": [
+   "rage",
+   "ragecomic",
+   "why",
+   "guy",
+   "yuno",
+   "wojak",
+   "frustration"
+  ],
+  "situazioni": [
+   "begging someone to just do the thing",
+   "frustration with a stubborn person",
+   "complaining about ignored advice",
+   "asking why a feature does not exist",
+   "annoyed at slow replies"
+  ]
+ },
+ "zero-wing": {
+  "mood": {
+   "excited": 0.4,
+   "proud": 0.3,
+   "sarcastic": 0.8,
+   "smug": 0.7
+  },
+  "oggetti": [
+   "villain",
+   "cape",
+   "cyborg",
+   "face",
+   "eye",
+   "armor",
+   "pixels",
+   "screen",
+   "helmet"
+  ],
+  "sinonimi": [
+   "cats",
+   "zerowing",
+   "base",
+   "engrish",
+   "sega",
+   "retro",
+   "videogame",
+   "translation",
+   "1998"
+  ],
+  "situazioni": [
+   "declaring total victory over someone",
+   "an old internet joke resurfacing",
+   "taking over something completely",
+   "mocking a bad translation",
+   "announcing a takeover dramatically",
+   "nostalgia for early internet humor"
+  ]
+ }
+}

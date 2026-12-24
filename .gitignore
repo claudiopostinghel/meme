@@ -1,0 +1,7 @@
+# Built by web/build.sh
+web/meme.wasm
+web/wasm_exec.js
+web/img/
+
+# Local scratch
+base/

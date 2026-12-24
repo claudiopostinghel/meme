@@ -25,9 +25,6 @@ archives:
 checksum:
   name_template: checksums.txt
 
-changelog:
-  sort: asc
-
 homebrew_casks:
   - name: meme
     repository:

@@ -8,14 +8,23 @@ Pick a meme template by looking at it, find it by what you mean, and write the c
 
 ## Install
 
-You need Go 1.25 or newer and a terminal with true color, at least 76×22.
+You need a terminal with true color, at least 76×22.
 
-Captions are drawn in Impact, taken from the fonts installed on your computer: macOS and Windows have it, and on Linux it comes with the Microsoft core fonts package. Where Impact is missing, meme uses [Anton](https://github.com/googlefonts/AntonFont), a free font that looks like it, and says so when it starts. Impact itself can't ship with meme: its license doesn't allow it.
+With Homebrew, on macOS:
+
+```sh
+brew install claudiopostinghel/tap/meme
+```
+
+With Go 1.25 or newer:
 
 ```sh
 go install github.com/claudiopostinghel/meme@latest
-meme
 ```
+
+Or download the archive for macOS, Linux or Windows from [Releases](https://github.com/claudiopostinghel/meme/releases) and put `meme` somewhere in your `PATH`. Then run `meme`.
+
+Captions are drawn in Impact, taken from the fonts installed on your computer: macOS and Windows have it, and on Linux it comes with the Microsoft core fonts package. Where Impact is missing, meme uses [Anton](https://github.com/googlefonts/AntonFont), a free font that looks like it, and says so when it starts. Impact itself can't ship with meme: its license doesn't allow it.
 
 The PNG lands in `~/Downloads` (or the temp folder) as `meme-<template>-<time>.png`. From the last screen you can copy the image itself to the clipboard (macOS, or Linux with `xclip`), open it, or reveal it in its folder.
 
@@ -72,6 +81,8 @@ It reads the templates and their text boxes from memegen, ranks them with the 10
 go test ./...
 FRAMEDIR=/tmp/frames go test -run 'TestFrame|TestAnteprimaPPM' ./...   # screens as ANSI files
 ```
+
+Releases: push a tag like `v1.2.0` and `.github/workflows/release.yml` runs [GoReleaser](https://goreleaser.com), which builds the archives and updates the cask in [claudiopostinghel/homebrew-tap](https://github.com/claudiopostinghel/homebrew-tap).
 
 The code and its comments are in Italian; everything on screen is in English.
 

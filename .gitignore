@@ -5,3 +5,6 @@ web/img/
 
 # Local scratch
 base/
+
+# GoReleaser output
+dist/

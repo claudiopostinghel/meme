@@ -1,0 +1,41 @@
+# A tag vX.Y.Z publishes the binaries on GitHub Releases and the Homebrew cask
+# in claudiopostinghel/homebrew-tap. Writing to the tap needs a token with
+# access to that repository, saved as the HOMEBREW_TAP_GITHUB_TOKEN secret:
+# without it the job only leaves a note in the run summary.
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-go@v6
+        with:
+          go-version-file: go.mod
+      - name: Check the tap token
+        id: tap
+        env:
+          TAP: ${{ secrets.HOMEBREW_TAP_GITHUB_TOKEN }}
+        run: |
+          if [ -n "$TAP" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "HOMEBREW_TAP_GITHUB_TOKEN is not set: nothing was released." >> "$GITHUB_STEP_SUMMARY"
+          fi
+      - uses: goreleaser/goreleaser-action@v6
+        if: steps.tap.outputs.ok == 'true'
+        with:
+          version: "~> v2"
+          args: release --clean
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HOMEBREW_TAP_GITHUB_TOKEN: ${{ secrets.HOMEBREW_TAP_GITHUB_TOKEN }}

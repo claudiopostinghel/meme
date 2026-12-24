@@ -193,7 +193,9 @@ func TestPunteggio(t *testing.T) {
 func TestAvantiIndietro(t *testing.T) {
 	m := nuovoModel()
 	m.w, m.h = 110, 32
-	m = tasto(m, runes("spongebob"))
+	// Un template a tre righe, cercato per nome intero: il primo risultato non
+	// cambia quando il catalogo cresce.
+	m = tasto(m, runes("distracted boyfriend"))
 	m = tasto(m, tea.KeyMsg{Type: tea.KeyEnter})
 	m = tasto(m, runes("prima riga"))
 

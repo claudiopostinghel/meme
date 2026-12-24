@@ -675,6 +675,41 @@
    "being dragged away from what you enjoy"
   ]
  },
+ "batman": {
+  "mood": {
+   "angry": 0.8,
+   "annoyed": 0.7,
+   "frustrated": 0.5,
+   "serious": 0.4
+  },
+  "oggetti": [
+   "batman",
+   "robin",
+   "superhero",
+   "slap",
+   "hand",
+   "cape",
+   "mask",
+   "comic",
+   "speech bubble"
+  ],
+  "sinonimi": [
+   "slap",
+   "slapping",
+   "dc",
+   "comics",
+   "shut",
+   "stop",
+   "interrupt"
+  ],
+  "situazioni": [
+   "shutting down a bad idea",
+   "stopping someone mid sentence",
+   "correcting someone harshly",
+   "reacting to a dumb suggestion",
+   "putting someone in their place"
+  ]
+ },
  "bd": {
   "mood": {
    "awkward": 0.8,
@@ -743,6 +778,40 @@
    "admitting you did the thing anyway",
    "a serious lecture with a punchline",
    "defending yourself badly"
+  ]
+ },
+ "bed": {
+  "mood": {
+   "condescending": 0.6,
+   "dismissive": 0.6,
+   "nostalgic": 0.4,
+   "amused": 0.4
+  },
+  "oggetti": [
+   "grandma",
+   "old",
+   "woman",
+   "walker",
+   "girl",
+   "garden",
+   "flowers",
+   "cardigan"
+  ],
+  "sinonimi": [
+   "grandma",
+   "bed",
+   "outdated",
+   "boomer",
+   "backinmyday",
+   "old",
+   "sure"
+  ],
+  "situazioni": [
+   "dismissing an outdated opinion",
+   "humoring someone who talks about the old days",
+   "an old take nobody believes",
+   "politely ignoring nonsense",
+   "back in my day stories"
   ]
  },
  "bender": {
@@ -814,6 +883,41 @@
    "working a boring day job",
    "shipping something crude that works",
    "accepting low pay"
+  ]
+ },
+ "bike": {
+  "mood": {
+   "regret": 0.6,
+   "silly": 0.6,
+   "frustrated": 0.4,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "bike",
+   "bicycle",
+   "stick",
+   "wheel",
+   "man",
+   "road",
+   "grass",
+   "fall",
+   "comic"
+  ],
+  "sinonimi": [
+   "stick",
+   "wheel",
+   "baton",
+   "roue",
+   "sabotage",
+   "selfinflicted",
+   "fall"
+  ],
+  "situazioni": [
+   "causing your own problem and blaming others",
+   "sabotaging yourself",
+   "a mistake that backfires on you",
+   "skipping a step and crashing",
+   "complaining about what you caused"
   ]
  },
  "bilbo": {
@@ -924,6 +1028,42 @@
    "an ironic misfortune",
    "trying something and it backfiring",
    "the universe picking on you"
+  ]
+ },
+ "boardroom": {
+  "mood": {
+   "angry": 0.6,
+   "frustrated": 0.5,
+   "annoyed": 0.5,
+   "silly": 0.4
+  },
+  "oggetti": [
+   "office",
+   "meeting",
+   "table",
+   "boss",
+   "men",
+   "woman",
+   "window",
+   "suit",
+   "comic",
+   "speech bubble"
+  ],
+  "sinonimi": [
+   "boardroom",
+   "meeting",
+   "suggestion",
+   "window",
+   "thrown",
+   "boss",
+   "fired"
+  ],
+  "situazioni": [
+   "the sensible idea gets rejected",
+   "the only good suggestion gets thrown out",
+   "a meeting full of bad ideas",
+   "saying the obvious and paying for it",
+   "management ignoring common sense"
   ]
  },
  "boat": {
@@ -1109,6 +1249,74 @@
    "labeling something fake"
   ]
  },
+ "buff-doge": {
+  "mood": {
+   "nostalgic": 0.6,
+   "proud": 0.5,
+   "sarcastic": 0.6,
+   "condescending": 0.5,
+   "sad": 0.3
+  },
+  "oggetti": [
+   "dog",
+   "doge",
+   "shiba",
+   "muscles",
+   "small",
+   "cartoon",
+   "white background"
+  ],
+  "sinonimi": [
+   "swole",
+   "doge",
+   "cheems",
+   "strong",
+   "weak",
+   "then",
+   "now",
+   "shiba"
+  ],
+  "situazioni": [
+   "comparing the past with today",
+   "the strong version versus the weak version",
+   "old times were tougher",
+   "people back then versus people now",
+   "how something got worse over time"
+  ]
+ },
+ "burning-paper": {
+  "mood": {
+   "dismissive": 0.7,
+   "disgust": 0.5,
+   "angry": 0.4,
+   "satisfied": 0.5
+  },
+  "oggetti": [
+   "spongebob",
+   "paper",
+   "fire",
+   "flames",
+   "page",
+   "cartoon",
+   "hand"
+  ],
+  "sinonimi": [
+   "spongebob",
+   "burning",
+   "burn",
+   "paper",
+   "notworthreading",
+   "trash",
+   "reject"
+  ],
+  "situazioni": [
+   "reading something and destroying it",
+   "rejecting an idea instantly",
+   "not worth reading",
+   "throwing away bad plans",
+   "burning old promises"
+  ]
+ },
  "bus": {
   "mood": {
    "bored": 0.3,
@@ -1292,6 +1500,39 @@
    "a group turning on one person",
    "delivering a punchline with confidence",
    "an argument escalating fast"
+  ]
+ },
+ "cat-inside": {
+  "mood": {
+   "shock": 0.6,
+   "curious": 0.6,
+   "disgust": 0.4,
+   "silly": 0.5
+  },
+  "oggetti": [
+   "cat",
+   "face",
+   "eyes",
+   "camera",
+   "close",
+   "wall",
+   "greentext"
+  ],
+  "sinonimi": [
+   "cat",
+   "inside",
+   "look",
+   "lookinside",
+   "greentext",
+   "surprise",
+   "reveal"
+  ],
+  "situazioni": [
+   "looking inside something and finding a mess",
+   "discovering what's really under the surface",
+   "a surprise reveal",
+   "opening something you shouldn't have",
+   "finding out the truth after a closer look"
   ]
  },
  "cb": {
@@ -1540,6 +1781,40 @@
    "saying something that jinxes it"
   ]
  },
+ "cheers": {
+  "mood": {
+   "celebrate": 0.9,
+   "happy": 0.6,
+   "confident": 0.5,
+   "fancy": 0.6
+  },
+  "oggetti": [
+   "man",
+   "glass",
+   "champagne",
+   "tuxedo",
+   "bowtie",
+   "fireworks",
+   "party",
+   "smile"
+  ],
+  "sinonimi": [
+   "leonardo",
+   "dicaprio",
+   "gatsby",
+   "toast",
+   "cheers",
+   "raising",
+   "glass"
+  ],
+  "situazioni": [
+   "raising a glass to someone",
+   "celebrating a small victory",
+   "congratulating a good choice",
+   "toasting to someone who gets it",
+   "showing approval"
+  ]
+ },
  "chosen": {
   "mood": {
    "angry": 0.6,
@@ -1574,6 +1849,75 @@
    "disappointment in a promising project",
    "reacting to a friend selling out",
    "when the reliable thing breaks"
+  ]
+ },
+ "cinema": {
+  "mood": {
+   "excited": 0.6,
+   "passionate": 0.7,
+   "proud": 0.5,
+   "happy": 0.4,
+   "dramatic": 0.6
+  },
+  "oggetti": [
+   "man",
+   "old",
+   "glasses",
+   "hands",
+   "chair",
+   "black",
+   "white",
+   "suit",
+   "director"
+  ],
+  "sinonimi": [
+   "scorsese",
+   "masterpiece",
+   "cinema",
+   "perfection",
+   "art",
+   "flawless",
+   "chef"
+  ],
+  "situazioni": [
+   "praising something as a masterpiece",
+   "reacting to a perfect ending",
+   "something done exactly right",
+   "celebrating great craft",
+   "being amazed by a scene"
+  ]
+ },
+ "clown": {
+  "mood": {
+   "regret": 0.6,
+   "silly": 0.7,
+   "guilt": 0.4,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "clown",
+   "makeup",
+   "face",
+   "wig",
+   "nose",
+   "man",
+   "paint",
+   "hair"
+  ],
+  "sinonimi": [
+   "clown",
+   "makeup",
+   "fool",
+   "foolish",
+   "selfdeception",
+   "honk"
+  ],
+  "situazioni": [
+   "fooling yourself step by step",
+   "making one bad decision after another",
+   "believing excuses you know are false",
+   "getting more ridiculous with each choice",
+   "realizing you were the fool"
   ]
  },
  "cmm": {
@@ -1612,6 +1956,37 @@
    "posting a hot take",
    "defending a stubborn belief",
    "inviting a debate you will not lose"
+  ]
+ },
+ "cmon": {
+  "mood": {
+   "impatient": 0.7,
+   "frustrated": 0.5,
+   "bored": 0.5,
+   "annoyed": 0.5
+  },
+  "oggetti": [
+   "stick",
+   "drawing",
+   "figure",
+   "white background",
+   "line",
+   "poking"
+  ],
+  "sinonimi": [
+   "poke",
+   "stick",
+   "ninja",
+   "motivation",
+   "nudge",
+   "lazy"
+  ],
+  "situazioni": [
+   "poking something to make it work",
+   "waiting for something that won't move",
+   "trying to wake up your motivation",
+   "pushing a lazy friend",
+   "nudging a frozen program"
   ]
  },
  "country": {
@@ -1789,6 +2164,41 @@
    "giving up completely",
    "crying dramatically",
    "being emotionally destroyed"
+  ]
+ },
+ "days-without": {
+  "mood": {
+   "resignation": 0.6,
+   "disappointment": 0.5,
+   "sarcastic": 0.6,
+   "tired": 0.4
+  },
+  "oggetti": [
+   "man",
+   "sign",
+   "board",
+   "number",
+   "cartoon",
+   "simpsons",
+   "uniform",
+   "factory"
+  ],
+  "sinonimi": [
+   "days",
+   "accident",
+   "accidents",
+   "lenny",
+   "simpsons",
+   "safety",
+   "reset",
+   "counter"
+  ],
+  "situazioni": [
+   "resetting a streak to zero",
+   "a record that just ended",
+   "the same mistake happening again",
+   "counting days since the last disaster",
+   "breaking a good run"
   ]
  },
  "db": {
@@ -2359,6 +2769,39 @@
    "shrieking about a favorite thing"
   ]
  },
+ "evil-kermit": {
+  "mood": {
+   "tempted": 0.8,
+   "evil": 0.7,
+   "guilty": 0.4,
+   "reckless": 0.5
+  },
+  "oggetti": [
+   "frog",
+   "kermit",
+   "hood",
+   "puppet",
+   "green",
+   "dark",
+   "cloak"
+  ],
+  "sinonimi": [
+   "kermit",
+   "dark",
+   "side",
+   "hooded",
+   "metome",
+   "temptation",
+   "evil"
+  ],
+  "situazioni": [
+   "your bad side tempting you",
+   "talking yourself into a bad idea",
+   "giving in to temptation",
+   "the voice that says do it anyway",
+   "breaking your own rules"
+  ]
+ },
  "exit": {
   "mood": {
    "panic": 0.6,
@@ -2537,6 +2980,40 @@
    "getting exactly what you wanted"
   ]
  },
+ "fellow-kids": {
+  "mood": {
+   "awkward": 0.8,
+   "silly": 0.6,
+   "desperate": 0.4,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "man",
+   "cap",
+   "skateboard",
+   "hoodie",
+   "shirt",
+   "band",
+   "hallway",
+   "lockers"
+  ],
+  "sinonimi": [
+   "fellow",
+   "kids",
+   "buscemi",
+   "steve",
+   "cringe",
+   "undercover",
+   "youth"
+  ],
+  "situazioni": [
+   "trying too hard to look young",
+   "a brand pretending to be cool",
+   "fitting in badly",
+   "adults using teen slang",
+   "being obviously out of place"
+  ]
+ },
  "fetch": {
   "mood": {
    "annoyed": 0.6,
@@ -2646,6 +3123,42 @@
    "pretending a fluke was skill",
    "getting code to work immediately",
    "beating someone effortlessly"
+  ]
+ },
+ "flex": {
+  "mood": {
+   "confident": 0.6,
+   "reckless": 0.6,
+   "sarcastic": 0.6,
+   "desperate": 0.4
+  },
+  "oggetti": [
+   "man",
+   "tape",
+   "water",
+   "tank",
+   "hand",
+   "leak",
+   "boat",
+   "black",
+   "shirt"
+  ],
+  "sinonimi": [
+   "flex",
+   "tape",
+   "phil",
+   "swift",
+   "patch",
+   "fix",
+   "quickfix",
+   "hack"
+  ],
+  "situazioni": [
+   "patching a problem instead of fixing it",
+   "a quick fix over a real fix",
+   "covering a leak and moving on",
+   "hiding a bug with a hack",
+   "taping over the cracks"
   ]
  },
  "fmr": {
@@ -3042,6 +3555,73 @@
    "a bad financial decision"
   ]
  },
+ "goosebumps": {
+  "mood": {
+   "excited": 0.6,
+   "love": 0.6,
+   "passionate": 0.5,
+   "satisfied": 0.5
+  },
+  "oggetti": [
+   "ear",
+   "mouth",
+   "lips",
+   "skin",
+   "arm",
+   "hair",
+   "goosebumps",
+   "face"
+  ],
+  "sinonimi": [
+   "whisper",
+   "chills",
+   "goosebumps",
+   "ear",
+   "thrill",
+   "shivers"
+  ],
+  "situazioni": [
+   "hearing exactly what you wanted",
+   "getting chills from good news",
+   "words that hit just right",
+   "being thrilled by a small thing",
+   "a sweet promise"
+  ]
+ },
+ "grandma": {
+  "mood": {
+   "confused": 0.7,
+   "curious": 0.5,
+   "amused": 0.4,
+   "silly": 0.4
+  },
+  "oggetti": [
+   "grandma",
+   "old",
+   "woman",
+   "glasses",
+   "laptop",
+   "computer",
+   "screen",
+   "hand"
+  ],
+  "sinonimi": [
+   "grandma",
+   "granny",
+   "internet",
+   "boomer",
+   "technology",
+   "laptop",
+   "computer"
+  ],
+  "situazioni": [
+   "someone not getting technology",
+   "an old person online",
+   "being confused by something new",
+   "discovering something everyone already knows",
+   "using a computer the wrong way"
+  ]
+ },
  "grave": {
   "mood": {
    "awkward": 0.4,
@@ -3151,6 +3731,39 @@
    "hating a popular thing",
    "saying no to plans",
    "being unimpressed by good news"
+  ]
+ },
+ "gus": {
+  "mood": {
+   "serious": 0.6,
+   "smug": 0.7,
+   "confident": 0.7,
+   "condescending": 0.5
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "glasses",
+   "tie",
+   "jacket",
+   "hands",
+   "dark"
+  ],
+  "sinonimi": [
+   "gus",
+   "fring",
+   "breaking",
+   "bad",
+   "different",
+   "same",
+   "superior"
+  ],
+  "situazioni": [
+   "comparing yourself to someone with a twist",
+   "doing the same thing for a silly reason",
+   "claiming to be on another level",
+   "a ridiculous difference made to sound serious",
+   "setting yourself apart"
   ]
  },
  "hagrid": {
@@ -3434,6 +4047,39 @@
    "wanting something you cannot have",
    "being excited about food",
    "asking politely with bad grammar"
+  ]
+ },
+ "imagination": {
+  "mood": {
+   "excited": 0.7,
+   "happy": 0.6,
+   "hopeful": 0.5,
+   "silly": 0.5,
+   "sarcastic": 0.4
+  },
+  "oggetti": [
+   "spongebob",
+   "rainbow",
+   "hands",
+   "sky",
+   "cartoon",
+   "stars",
+   "smile"
+  ],
+  "sinonimi": [
+   "imagination",
+   "spongebob",
+   "rainbow",
+   "magic",
+   "pretend",
+   "wishful"
+  ],
+  "situazioni": [
+   "solving a problem with wishful thinking",
+   "an answer that relies on fantasy",
+   "pretending a plan will work",
+   "making things up",
+   "dreaming instead of planning"
   ]
  },
  "imsorry": {
@@ -3986,6 +4632,40 @@
    "getting a bizarre answer"
   ]
  },
+ "laughing-leo": {
+  "mood": {
+   "amused": 0.9,
+   "sarcastic": 0.6,
+   "smug": 0.5,
+   "happy": 0.5
+  },
+  "oggetti": [
+   "man",
+   "drink",
+   "glass",
+   "suit",
+   "mustache",
+   "laugh",
+   "wall",
+   "flower"
+  ],
+  "sinonimi": [
+   "leonardo",
+   "dicaprio",
+   "django",
+   "laughing",
+   "laugh",
+   "calvin",
+   "candie"
+  ],
+  "situazioni": [
+   "laughing at something nobody believes",
+   "not believing an obvious lie",
+   "mocking someone's promise",
+   "finding someone's claim hilarious",
+   "knowing how this will really end"
+  ]
+ },
  "leo": {
   "mood": {
    "awkward": 0.6,
@@ -4202,6 +4882,40 @@
    "corporate crediting itself for community work"
   ]
  },
+ "math-lady": {
+  "mood": {
+   "confused": 0.9,
+   "skeptical": 0.5,
+   "worried": 0.4,
+   "tired": 0.3
+  },
+  "oggetti": [
+   "woman",
+   "math",
+   "formulas",
+   "equations",
+   "geometry",
+   "triangle",
+   "face",
+   "hair"
+  ],
+  "sinonimi": [
+   "math",
+   "lady",
+   "confused",
+   "calculating",
+   "thinking",
+   "formula",
+   "puzzled"
+  ],
+  "situazioni": [
+   "trying to understand something complicated",
+   "doing mental math",
+   "being lost in details",
+   "reading something that makes no sense",
+   "overthinking a simple question"
+  ]
+ },
  "mb": {
   "mood": {
    "bored": 0.3,
@@ -4234,6 +4948,39 @@
    "cheap pandering to nostalgia",
    "reminiscing about old shows",
    "avoiding the present by looking back"
+  ]
+ },
+ "medal": {
+  "mood": {
+   "proud": 0.8,
+   "smug": 0.6,
+   "silly": 0.5,
+   "sarcastic": 0.6
+  },
+  "oggetti": [
+   "man",
+   "medal",
+   "suit",
+   "ribbon",
+   "smile",
+   "flag",
+   "ceremony"
+  ],
+  "sinonimi": [
+   "obama",
+   "medal",
+   "award",
+   "self",
+   "selfaward",
+   "congratulate",
+   "pat"
+  ],
+  "situazioni": [
+   "rewarding yourself for nothing",
+   "being proud of a tiny achievement",
+   "patting yourself on the back",
+   "giving yourself credit",
+   "celebrating the bare minimum"
   ]
  },
  "michael-scott": {
@@ -4924,6 +5671,77 @@
    "over the top generosity"
   ]
  },
+ "other-women": {
+  "mood": {
+   "suspicious": 0.8,
+   "worried": 0.5,
+   "silly": 0.5,
+   "annoyed": 0.4
+  },
+  "oggetti": [
+   "woman",
+   "man",
+   "bed",
+   "couple",
+   "pillow",
+   "blanket",
+   "bedroom",
+   "night"
+  ],
+  "sinonimi": [
+   "jealous",
+   "girlfriend",
+   "thinking",
+   "bed",
+   "overthinking",
+   "random",
+   "thoughts"
+  ],
+  "situazioni": [
+   "one person worried while the other thinks something silly",
+   "overthinking what someone else is thinking",
+   "lying in bed with a random thought",
+   "suspecting the worst for nothing",
+   "a deep thought at the wrong moment"
+  ]
+ },
+ "pablo": {
+  "mood": {
+   "bored": 0.8,
+   "sad": 0.6,
+   "resignation": 0.5,
+   "neglect": 0.5
+  },
+  "oggetti": [
+   "man",
+   "swing",
+   "garden",
+   "grass",
+   "table",
+   "pool",
+   "empty",
+   "shirt",
+   "chair",
+   "lawn"
+  ],
+  "sinonimi": [
+   "escobar",
+   "narcos",
+   "waiting",
+   "lonely",
+   "alone",
+   "bored",
+   "empty"
+  ],
+  "situazioni": [
+   "waiting alone with nothing to do",
+   "finishing early while everyone is busy",
+   "being bored and lonely",
+   "waiting for someone who never comes",
+   "feeling left out",
+   "killing time"
+  ]
+ },
  "panik-kalm-panik": {
   "mood": {
    "awkward": 0.4,
@@ -4993,6 +5811,78 @@
    "oversimplifying a hard problem",
    "proposing to just delete everything",
    "answering a question badly in a meeting"
+  ]
+ },
+ "pawn": {
+  "mood": {
+   "dismissive": 0.6,
+   "sarcastic": 0.6,
+   "condescending": 0.5,
+   "serious": 0.4
+  },
+  "oggetti": [
+   "man",
+   "men",
+   "shop",
+   "counter",
+   "store",
+   "glass",
+   "shirt",
+   "bald",
+   "tattoo"
+  ],
+  "sinonimi": [
+   "pawn",
+   "stars",
+   "rick",
+   "harrison",
+   "lowball",
+   "price",
+   "offer",
+   "bestican"
+  ],
+  "situazioni": [
+   "getting a lowball offer",
+   "offering much less than asked",
+   "haggling over a price",
+   "someone undervaluing your work",
+   "a counteroffer that insults"
+  ]
+ },
+ "pepe-silvia": {
+  "mood": {
+   "passionate": 0.7,
+   "panic": 0.5,
+   "confused": 0.5,
+   "desperate": 0.4,
+   "dramatic": 0.6
+  },
+  "oggetti": [
+   "man",
+   "board",
+   "papers",
+   "string",
+   "wall",
+   "tie",
+   "office",
+   "notes",
+   "mail"
+  ],
+  "sinonimi": [
+   "pepe",
+   "silvia",
+   "charlie",
+   "conspiracy",
+   "theory",
+   "sunny",
+   "connected"
+  ],
+  "situazioni": [
+   "explaining a wild theory",
+   "connecting things that are not related",
+   "obsessing over a mystery",
+   "trying to explain something too complicated",
+   "seeing patterns everywhere"
   ]
  },
  "perfection": {
@@ -5141,6 +6031,38 @@
    "confusing two obvious concepts"
   ]
  },
+ "pikachu": {
+  "mood": {
+   "shock": 0.9,
+   "silly": 0.5,
+   "sarcastic": 0.5,
+   "confused": 0.4
+  },
+  "oggetti": [
+   "pikachu",
+   "pokemon",
+   "face",
+   "mouth",
+   "yellow",
+   "cartoon",
+   "cheeks"
+  ],
+  "sinonimi": [
+   "pikachu",
+   "pokemon",
+   "shocked",
+   "surprised",
+   "obvious",
+   "gasp"
+  ],
+  "situazioni": [
+   "being surprised by an obvious consequence",
+   "acting shocked at a predictable result",
+   "doing something dumb and expecting a different outcome",
+   "fake surprise",
+   "not seeing it coming when everyone did"
+  ]
+ },
  "pooh": {
   "mood": {
    "fancy": 0.7,
@@ -5215,6 +6137,38 @@
    "being overlooked while struggling",
    "the popular thing getting all the care",
    "asking for help and getting none"
+  ]
+ },
+ "power": {
+  "mood": {
+   "proud": 0.6,
+   "smug": 0.6,
+   "silly": 0.5,
+   "sarcastic": 0.5
+  },
+  "oggetti": [
+   "chart",
+   "bars",
+   "graph",
+   "drawing",
+   "text",
+   "white background"
+  ],
+  "sinonimi": [
+   "power",
+   "feelings",
+   "chart",
+   "money",
+   "status",
+   "graph",
+   "control"
+  ],
+  "situazioni": [
+   "a silly thing that makes you feel powerful",
+   "small control that feels huge",
+   "ranking what matters with a chart",
+   "an unexpected source of pride",
+   "petty power"
   ]
  },
  "prop3": {
@@ -5325,6 +6279,42 @@
    "saying what nobody else will say",
    "shy disagreement with the crowd",
    "quietly disliking a popular thing"
+  ]
+ },
+ "reaper": {
+  "mood": {
+   "fear": 0.6,
+   "creepy": 0.5,
+   "nostalgic": 0.4,
+   "sarcastic": 0.5,
+   "dramatic": 0.5
+  },
+  "oggetti": [
+   "death",
+   "reaper",
+   "scythe",
+   "door",
+   "doors",
+   "blood",
+   "hallway",
+   "skeleton",
+   "cloak"
+  ],
+  "sinonimi": [
+   "reaper",
+   "death",
+   "knocking",
+   "doors",
+   "next",
+   "killed",
+   "obsolete"
+  ],
+  "situazioni": [
+   "one thing killing off others in turn",
+   "something that's next to go",
+   "technology replacing older things",
+   "a trend making everything obsolete",
+   "who's next on the list"
   ]
  },
  "red": {
@@ -5507,6 +6497,39 @@
    "slowly understanding the bad news",
    "wishful thinking meets reality",
    "waiting for a reassurance that never arrives"
+  ]
+ },
+ "rock": {
+  "mood": {
+   "shock": 0.6,
+   "concerned": 0.6,
+   "suspicious": 0.4,
+   "awkward": 0.4
+  },
+  "oggetti": [
+   "man",
+   "girl",
+   "car",
+   "driving",
+   "steering",
+   "seat",
+   "speech bubble"
+  ],
+  "sinonimi": [
+   "rock",
+   "dwayne",
+   "johnson",
+   "driving",
+   "car",
+   "conversation",
+   "glance"
+  ],
+  "situazioni": [
+   "hearing an alarming answer",
+   "a reply that makes you worried",
+   "being shocked by what someone says",
+   "a conversation that takes a bad turn",
+   "reacting to a terrible idea"
   ]
  },
  "rollsafe": {
@@ -5969,6 +6992,75 @@
    "epiphany at the worst moment"
   ]
  },
+ "scientist": {
+  "mood": {
+   "proud": 0.7,
+   "smug": 0.7,
+   "confident": 0.6,
+   "silly": 0.4
+  },
+  "oggetti": [
+   "man",
+   "suit",
+   "tie",
+   "smile",
+   "street",
+   "park",
+   "cars",
+   "city",
+   "buildings"
+  ],
+  "sinonimi": [
+   "scientist",
+   "dafoe",
+   "willem",
+   "osborn",
+   "spiderman",
+   "genius",
+   "expert"
+  ],
+  "situazioni": [
+   "feeling smart about something basic",
+   "calling a simple trick science",
+   "being proud of a small hack",
+   "pretending to be an expert",
+   "mixing things and calling it research"
+  ]
+ },
+ "scroll": {
+  "mood": {
+   "disgust": 0.6,
+   "angry": 0.5,
+   "dismissive": 0.7,
+   "frustrated": 0.4
+  },
+  "oggetti": [
+   "scroll",
+   "paper",
+   "chest",
+   "treasure",
+   "cave",
+   "man",
+   "hat",
+   "comic",
+   "crystals"
+  ],
+  "sinonimi": [
+   "scroll",
+   "truth",
+   "chest",
+   "throw",
+   "denial",
+   "nyeh"
+  ],
+  "situazioni": [
+   "rejecting a truth you don't want to hear",
+   "throwing away good advice",
+   "refusing to accept facts",
+   "finding the answer and ignoring it",
+   "denial of an uncomfortable truth"
+  ]
+ },
  "seagull": {
   "mood": {
    "angry": 0.4,
@@ -6002,6 +7094,39 @@
    "sudden burst of energy",
    "shouting the obvious answer",
    "getting hyped out of nowhere"
+  ]
+ },
+ "second": {
+  "mood": {
+   "shock": 0.6,
+   "despair": 0.5,
+   "worried": 0.6,
+   "serious": 0.5
+  },
+  "oggetti": [
+   "man",
+   "men",
+   "president",
+   "whisper",
+   "ear",
+   "suit",
+   "classroom"
+  ],
+  "sinonimi": [
+   "bush",
+   "president",
+   "whisper",
+   "news",
+   "second",
+   "plane",
+   "worse"
+  ],
+  "situazioni": [
+   "hearing that something bad happened again",
+   "receiving bad news quietly",
+   "the situation just got worse",
+   "being told about a second disaster",
+   "keeping a straight face after bad news"
   ]
  },
  "sf": {
@@ -6476,6 +7601,40 @@
    "sarcastic quoting"
   ]
  },
+ "squidward": {
+  "mood": {
+   "sad": 0.6,
+   "neglect": 0.5,
+   "tired": 0.5,
+   "tempted": 0.4
+  },
+  "oggetti": [
+   "squidward",
+   "spongebob",
+   "patrick",
+   "window",
+   "blinds",
+   "cartoon",
+   "fun",
+   "outside"
+  ],
+  "sinonimi": [
+   "squidward",
+   "spongebob",
+   "patrick",
+   "window",
+   "jealous",
+   "outside",
+   "fomo"
+  ],
+  "situazioni": [
+   "watching others have fun while you work",
+   "stuck inside while everyone plays",
+   "missing out",
+   "studying while friends go out",
+   "looking at a life you don't have"
+  ]
+ },
  "ss": {
   "mood": {
    "angry": 0.4,
@@ -6697,6 +7856,76 @@
    "quiet personal victory"
   ]
  },
+ "tap-sign": {
+  "mood": {
+   "annoyed": 0.8,
+   "impatient": 0.6,
+   "condescending": 0.5,
+   "tired": 0.5
+  },
+  "oggetti": [
+   "bus",
+   "driver",
+   "sign",
+   "hand",
+   "finger",
+   "cartoon",
+   "simpsons",
+   "hat",
+   "uniform"
+  ],
+  "sinonimi": [
+   "tap",
+   "sign",
+   "rules",
+   "driver",
+   "reminder",
+   "again",
+   "simpsons"
+  ],
+  "situazioni": [
+   "reminding people of a rule they keep ignoring",
+   "pointing at the obvious instructions",
+   "repeating yourself for the hundredth time",
+   "enforcing a rule",
+   "losing patience with the same question"
+  ]
+ },
+ "tdk": {
+  "mood": {
+   "awkward": 0.7,
+   "proud": 0.5,
+   "smug": 0.5,
+   "bored": 0.4
+  },
+  "oggetti": [
+   "party",
+   "people",
+   "man",
+   "hat",
+   "drink",
+   "corner",
+   "dancing",
+   "drawing",
+   "wall"
+  ],
+  "sinonimi": [
+   "wojak",
+   "feels",
+   "party",
+   "secret",
+   "corner",
+   "introvert",
+   "know"
+  ],
+  "situazioni": [
+   "standing alone at a party",
+   "secretly proud of something nobody knows",
+   "feeling out of place at an event",
+   "knowing something others don't",
+   "being the quiet one in the corner"
+  ]
+ },
  "tenguy": {
   "mood": {
    "bored": 0.4,
@@ -6736,6 +7965,40 @@
    "deep thought that goes nowhere"
   ]
  },
+ "thanos": {
+  "mood": {
+   "sad": 0.6,
+   "regret": 0.6,
+   "dramatic": 0.7,
+   "despair": 0.4
+  },
+  "oggetti": [
+   "thanos",
+   "girl",
+   "red",
+   "orange",
+   "giant",
+   "armor",
+   "face",
+   "sky"
+  ],
+  "sinonimi": [
+   "thanos",
+   "avengers",
+   "infinity",
+   "cost",
+   "everything",
+   "sacrifice",
+   "price"
+  ],
+  "situazioni": [
+   "getting what you wanted at a huge price",
+   "a victory that cost too much",
+   "sacrificing everything for something small",
+   "succeeding and regretting it",
+   "fixing one thing and breaking the rest"
+  ]
+ },
  "toohigh": {
   "mood": {
    "angry": 0.7,
@@ -6771,6 +8034,40 @@
    "shouting a simple complaint",
    "calling something outrageous",
    "ranting at a debate"
+  ]
+ },
+ "tornado": {
+  "mood": {
+   "panic": 0.8,
+   "fear": 0.6,
+   "despair": 0.5,
+   "dramatic": 0.6
+  },
+  "oggetti": [
+   "man",
+   "tornado",
+   "storm",
+   "selfie",
+   "mouth",
+   "field",
+   "sky",
+   "dust"
+  ],
+  "sinonimi": [
+   "tornado",
+   "selfie",
+   "incoming",
+   "scream",
+   "screaming",
+   "herecomes",
+   "storm"
+  ],
+  "situazioni": [
+   "trouble approaching fast",
+   "screaming at what's coming",
+   "a disaster right behind you",
+   "monday arriving",
+   "panicking about the inevitable"
   ]
  },
  "touch": {
@@ -6810,6 +8107,75 @@
    "doubling down on being right"
   ]
  },
+ "trade": {
+  "mood": {
+   "confident": 0.7,
+   "smug": 0.6,
+   "sarcastic": 0.5,
+   "amused": 0.4
+  },
+  "oggetti": [
+   "man",
+   "hands",
+   "fingers",
+   "suit",
+   "hair",
+   "purple",
+   "light",
+   "plant",
+   "warning"
+  ],
+  "sinonimi": [
+   "offer",
+   "deal",
+   "exchange",
+   "tiktok",
+   "receive",
+   "bargain",
+   "swap"
+  ],
+  "situazioni": [
+   "proposing an unfair deal",
+   "offering a trade that only benefits you",
+   "negotiating something silly",
+   "giving little and asking a lot",
+   "an exchange that sounds generous"
+  ]
+ },
+ "train": {
+  "mood": {
+   "panic": 0.6,
+   "shock": 0.6,
+   "despair": 0.5,
+   "dramatic": 0.5
+  },
+  "oggetti": [
+   "train",
+   "school",
+   "bus",
+   "yellow",
+   "rail",
+   "tracks",
+   "crash",
+   "desert"
+  ],
+  "sinonimi": [
+   "train",
+   "bus",
+   "crash",
+   "wreck",
+   "collision",
+   "railroad",
+   "destroyed"
+  ],
+  "situazioni": [
+   "a small thing destroying something big",
+   "something unstoppable hitting you",
+   "a disaster you can see coming",
+   "plans getting wrecked",
+   "a collision of two things"
+  ]
+ },
  "tried": {
   "mood": {
    "love": 0.3,
@@ -6847,6 +8213,41 @@
    "failing but at least showing up"
   ]
  },
+ "trophy": {
+  "mood": {
+   "sad": 0.5,
+   "sarcastic": 0.7,
+   "disappointment": 0.5,
+   "dramatic": 0.4
+  },
+  "oggetti": [
+   "man",
+   "cartoon",
+   "shelf",
+   "pedestal",
+   "empty",
+   "spotlight",
+   "curtain",
+   "rope",
+   "room"
+  ],
+  "sinonimi": [
+   "trophy",
+   "fairly",
+   "oddparents",
+   "timmy",
+   "dad",
+   "empty",
+   "nothing"
+  ],
+  "situazioni": [
+   "pointing at something you don't have",
+   "never having won anything",
+   "a place reserved for success that never comes",
+   "admitting you have no achievements",
+   "showing an empty space with pride"
+  ]
+ },
  "trump": {
   "mood": {
    "proud": 0.8,
@@ -6879,6 +8280,42 @@
    "an over the top confident claim",
    "self promotion with no evidence",
    "making a political joke"
+  ]
+ },
+ "two-paths": {
+  "mood": {
+   "dramatic": 0.7,
+   "worried": 0.5,
+   "tempted": 0.5,
+   "confused": 0.4
+  },
+  "oggetti": [
+   "road",
+   "path",
+   "boy",
+   "castle",
+   "sign",
+   "sky",
+   "storm",
+   "lightning",
+   "fork",
+   "grass"
+  ],
+  "sinonimi": [
+   "crossroads",
+   "roads",
+   "choice",
+   "fork",
+   "yugioh",
+   "decision",
+   "paths"
+  ],
+  "situazioni": [
+   "choosing between a good and a bad option",
+   "standing at a crossroads",
+   "a decision you know you'll get wrong",
+   "the right way versus the fun way",
+   "picking your future"
   ]
  },
  "ugandanknuck": {
@@ -6916,6 +8353,75 @@
    "spamming a catchphrase",
    "finding the way",
    "chaotic group behavior"
+  ]
+ },
+ "undertaker": {
+  "mood": {
+   "fear": 0.6,
+   "creepy": 0.6,
+   "excited": 0.4,
+   "panic": 0.4
+  },
+  "oggetti": [
+   "man",
+   "men",
+   "wrestler",
+   "hat",
+   "smoke",
+   "dark",
+   "behind",
+   "shirt"
+  ],
+  "sinonimi": [
+   "undertaker",
+   "aj",
+   "styles",
+   "wwe",
+   "wrestling",
+   "behind",
+   "incoming"
+  ],
+  "situazioni": [
+   "something bad standing right behind you",
+   "enjoying yourself before trouble arrives",
+   "not noticing the danger",
+   "the monday after the weekend",
+   "a threat you haven't seen yet"
+  ]
+ },
+ "uno": {
+  "mood": {
+   "guilty": 0.5,
+   "sarcastic": 0.6,
+   "smug": 0.5,
+   "annoyed": 0.4
+  },
+  "oggetti": [
+   "card",
+   "cards",
+   "man",
+   "table",
+   "hand",
+   "chair",
+   "can",
+   "game",
+   "uno"
+  ],
+  "sinonimi": [
+   "draw25",
+   "uno",
+   "stubborn",
+   "refuse",
+   "pride",
+   "cardgame",
+   "instead"
+  ],
+  "situazioni": [
+   "refusing to do something simple",
+   "choosing a huge cost over admitting a mistake",
+   "being too stubborn to change",
+   "avoiding an easy task at any price",
+   "picking the hard way out of pride"
   ]
  },
  "vince": {
@@ -7096,6 +8602,37 @@
    "reacting to outdated news",
    "finding an old post",
    "someone still using ancient tech"
+  ]
+ },
+ "win": {
+  "mood": {
+   "confident": 0.5,
+   "sarcastic": 0.6,
+   "silly": 0.5,
+   "amused": 0.4
+  },
+  "oggetti": [
+   "versus",
+   "two",
+   "pictures",
+   "text",
+   "white background"
+  ],
+  "sinonimi": [
+   "versus",
+   "vs",
+   "matchup",
+   "fight",
+   "battle",
+   "who",
+   "win"
+  ],
+  "situazioni": [
+   "a big thing against a tiny thing",
+   "an unfair fight",
+   "comparing two opponents",
+   "the small thing that always wins",
+   "a matchup with an obvious winner"
   ]
  },
  "winter": {
@@ -7385,6 +8922,39 @@
    "being hooked on a trend",
    "desperate for more updates",
    "binge consuming something"
+  ]
+ },
+ "yoda": {
+  "mood": {
+   "wise": 0.9,
+   "calm": 0.6,
+   "serious": 0.4,
+   "condescending": 0.3
+  },
+  "oggetti": [
+   "yoda",
+   "jedi",
+   "alien",
+   "green",
+   "ears",
+   "robe",
+   "puppet"
+  ],
+  "sinonimi": [
+   "yoda",
+   "jedi",
+   "starwars",
+   "master",
+   "wisdom",
+   "advice",
+   "backwards"
+  ],
+  "situazioni": [
+   "giving wise advice",
+   "talking backwards",
+   "teaching a lesson",
+   "a mentor speaking",
+   "stating the obvious like ancient wisdom"
   ]
  },
  "yodawg": {

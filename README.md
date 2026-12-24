@@ -31,7 +31,7 @@ The frame at the top only shows the keys that matter where you are.
 
 ## How it works
 
-**Search by meaning, not by name.** You remember the name of a meme only if you already know it, so every one of the 209 templates carries four kinds of tags besides its name: what is in the picture, when people post it, its mood with a strength from 0 to 1, and its other names. That is 5,404 tags in all. Each word you type is scored against every field and the cheapest match wins:
+**Search by meaning, not by name.** You remember the name of a meme only if you already know it, so every one of the 255 templates carries four kinds of tags besides its name: what is in the picture, when people post it, its mood with a strength from 0 to 1, and its other names. That is 6,514 tags in all. Each word you type is scored against every field and the cheapest match wins:
 
 | Where the word matches | Cost |
 |---|---|
@@ -50,7 +50,7 @@ A word that starts a tag costs a little more than one that fills it, one that fa
 
 **Captions where they go.** The text boxes come from the `config.yml` of each [memegen](https://github.com/jacebrowning/memegen) template: anchor, size, rotation, color, alignment and style, as fractions of the image. While you write, the boxes are tinted on the preview before the pixels become characters, and the active one breathes on a cosine (14 frames at 90 ms). The PNG uses Impact (or Anton, see above) with an outline whose radius follows the font size, and the size steps down from 85 pt until the wrapped text fits its box. Two details that bit: memegen counts angles counterclockwise and [gg](https://github.com/fogleman/gg) clockwise, and the vertical fit has to use the font height, not the height of the drawn glyphs.
 
-**One binary.** The catalog, the 100 most used images (4.6 MB, resized to 700 px) and the fallback font are embedded with `go:embed`. The other templates download on first use into the user cache folder, together with the list of recent memes.
+**One binary.** The catalog, the 100 most used images (4.8 MB, resized to 700 px) and the fallback font are embedded with `go:embed`. The other templates download on first use into the user cache folder, together with the list of recent memes.
 
 **The same code in the browser.** Disk, clipboard and the system's "open" are behind build tags: `cache.go`, `uscita.go` and `azioni.go` for the terminal, `web_js.go` for the browser, where the PNG goes to the page and the images come over `fetch`. Bubble Tea v1 has no terminal code for `GOOS=js`, so `web/build.sh` compiles against a temporary copy with the few missing functions added, from `web/overlay/`. The project's own `go.mod` stays as it is.
 

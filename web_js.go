@@ -178,40 +178,72 @@ func azionePagina(nome string) error {
 
 // ---------------------------------------------------------------- ricerca
 
+var nomiCampi = [nCampi]string{
+	cNome: "name", cMood: "mood", cSinonimo: "synonym", cChiave: "keyword",
+	cSignificato: "meaning", cSituazione: "situation", cOggetto: "object",
+	cScena: "scene", cEsempio: "example",
+}
+
+var nomiTipi = map[tipo]string{
+	tParola: "word", tAffine: "related", tInizio: "start", tPezzo: "piece",
+	tRefuso: "typo", tSparse: "letters", tUnite: "joined",
+}
+
 type parolaPresa struct {
-	Parola  string `json:"word"`
-	Trovata bool   `json:"found"`
-	presa
+	Parola  string  `json:"word"`
+	Trovata bool    `json:"found"`
+	Campo   string  `json:"field,omitempty"`
+	Valore  string  `json:"value,omitempty"`
+	Tipo    string  `json:"kind,omitempty"`
+	Forza   float64 `json:"strength,omitempty"`
+	Punti   float64 `json:"points"`
 }
 
 type spiegato struct {
-	Nome   string        `json:"name"`
-	Slug   string        `json:"slug"`
-	Totale int           `json:"total"`
-	Parole []parolaPresa `json:"words"`
+	Nome    string        `json:"name"`
+	Slug    string        `json:"slug"`
+	Punti   float64       `json:"score"`
+	PerNome float64       `json:"nameBonus,omitempty"`
+	Parole  []parolaPresa `json:"words"`
+}
+
+type pesata struct {
+	Parola string  `json:"word"`
+	Peso   float64 `json:"weight"`
+	Quanti int     `json:"matches"`
 }
 
 // spiega manda alla pagina i primi risultati, parola per parola: e' quello che
-// la demo mostra accanto al terminale, preso dallo stesso combaciaDove che
-// ordina la lista.
-func spiega(parole []string, vis []int) {
-	out := []spiegato{}
-	if len(parole) > 0 {
+// la demo mostra accanto al terminale, preso dagli stessi conti che ordinano
+// la lista.
+func spiega(a *analisi, vis []int) {
+	out, ws := []spiegato{}, []pesata{}
+	if a != nil {
+		for k, w := range a.parole {
+			ws = append(ws, pesata{w, a.rare[k], len(a.per[k])})
+		}
 		for _, i := range vis {
 			if len(out) == 5 {
 				break
 			}
 			t := templates[i]
-			tot, _ := valuta(t, parole)
-			s := spiegato{Nome: t.Nome, Slug: t.Slug, Totale: tot}
-			for _, w := range parole {
-				p, ok := combaciaDove(t, w)
-				s.Parole = append(s.Parole, parolaPresa{Parola: w, Trovata: ok, presa: p})
+			s := spiegato{Nome: t.Nome, Slug: t.Slug, Punti: a.punti[i], PerNome: a.nome[i]}
+			for k, w := range a.parole {
+				p := parolaPresa{Parola: w}
+				if x, ok := a.per[k][i]; ok && x > 0 {
+					m := a.perche[k][i]
+					p.Trovata, p.Campo, p.Valore, p.Tipo = true, nomiCampi[m.campo], m.parola, nomiTipi[m.tipo]
+					p.Punti = x * a.rare[k]
+					if m.campo == cMood {
+						p.Forza = (m.peso - pesoMoodMin) / (pesoMoodMax - pesoMoodMin)
+					}
+				}
+				s.Parole = append(s.Parole, p)
 			}
 			out = append(out, s)
 		}
 	}
-	b, err := json.Marshal(map[string]any{"words": parole, "results": out, "matches": len(vis), "total": len(templates)})
+	b, err := json.Marshal(map[string]any{"words": ws, "results": out, "matches": len(vis), "total": len(templates)})
 	if err == nil {
 		chiama("ricerca", string(b))
 	}

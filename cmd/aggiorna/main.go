@@ -100,10 +100,12 @@ type template struct {
 
 	// Le parole con cui si cerca il meme senza saperne il nome, da
 	// etichette.json.
-	Oggetti    []string           `json:"oggetti,omitempty"`
-	Situazioni []string           `json:"situazioni,omitempty"`
-	Mood       map[string]float64 `json:"mood,omitempty"`
-	Sinonimi   []string           `json:"sinonimi,omitempty"`
+	Oggetti     []string           `json:"oggetti,omitempty"`
+	Scena       []string           `json:"scena,omitempty"`
+	Significato []string           `json:"significato,omitempty"`
+	Situazioni  []string           `json:"situazioni,omitempty"`
+	Mood        map[string]float64 `json:"mood,omitempty"`
+	Sinonimi    []string           `json:"sinonimi,omitempty"`
 }
 
 func main() {

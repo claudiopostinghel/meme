@@ -176,9 +176,9 @@
     { wait: 1900 },
     { key: ESC },
     { wait: 400 },
-    { say: "No need to remember names: <b>tempt</b> finds the mood “tempted”." },
-    { type: "tempt" },
-    { wait: 1700 },
+    { say: "No need to remember names: describe what you see, in your own words." },
+    { type: "guy stares at girl in red dress" },
+    { wait: 2300 },
     { key: ENTER },
     { say: "Each caption gets its box from the template's config. The one you are writing breathes." },
     { wait: 1700 },
@@ -276,32 +276,40 @@
   // ------------------------------------------------------------ panels
 
   const FIELD = {
-    name: "name", mood: "mood", synonym: "synonym", keyword: "keyword",
-    situation: "situation", object: "object", example: "example caption",
+    name: "name", mood: "mood", synonym: "synonym", keyword: "keyword", meaning: "meaning",
+    situation: "situation", object: "object", scene: "scene", example: "example caption",
+  };
+  const KIND = {
+    related: "related word", start: "start of a word", piece: "part of a word",
+    typo: "typo", letters: "letters in order", joined: "two words as one",
   };
 
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 
   function renderWhy(data) {
     if (!data.words.length) {
-      why.innerHTML = '<p class="mute">Type in the search field. Every template carries four kinds of tags: what is in the picture, when people post it, its mood with a strength, and its other names.</p>';
+      why.innerHTML = '<p class="mute">Type in the search field: a name, a feeling, or what happens in the picture. Every template carries six kinds of tags: what is in the picture, who does what, when people post it, what it means, its mood with a strength, and its other names.</p>';
       return;
     }
+    const words = data.words.map((w) =>
+      `<li><b>${esc(w.word)}</b> · in ${w.matches} ${w.matches === 1 ? "template" : "templates"} · weight ${w.weight.toFixed(2)}</li>`).join("");
+    const head = `<ul class="words">${words}</ul>`;
     if (!data.results.length) {
-      why.innerHTML = '<p class="mute">No template matches any of these words.</p>';
+      why.innerHTML = head + '<p class="mute">No template matches these words.</p>';
       return;
     }
     const items = data.results.map((r) => {
       const hits = r.words.map((w) => {
         if (!w.found) return `<li>${esc(w.word)} <span class="miss">no match</span></li>`;
-        const what = w.field === "name" ? "" : ` <q>${esc(w.value)}</q>`;
-        const weight = w.field === "mood" ? ` · strength ${w.weight.toFixed(2)}` : "";
-        return `<li>${esc(w.word)} → <span class="field">${FIELD[w.field] || w.field}</span>${what}${weight} · ${w.cost}</li>`;
+        const what = w.value && w.value !== w.word ? ` <q>${esc(w.value)}</q>` : "";
+        const kind = KIND[w.kind] ? ` · ${KIND[w.kind]}` : "";
+        const strength = w.field === "mood" ? ` · strength ${w.strength.toFixed(2)}` : "";
+        return `<li>${esc(w.word)} → <span class="field">${FIELD[w.field] || w.field}</span>${what}${kind}${strength} · +${w.points.toFixed(2)}</li>`;
       }).join("");
-      const cost = r.total >= 100000 ? "a word missing" : `cost ${r.total}`;
-      return `<li class="result"><div class="result-head"><span class="name">${esc(r.name)}</span><span class="cost">${cost}</span></div><ul class="hits">${hits}</ul></li>`;
+      const bonus = r.nameBonus ? `<li><span class="field">name</span> written out · ×${r.nameBonus}</li>` : "";
+      return `<li class="result"><div class="result-head"><span class="name">${esc(r.name)}</span><span class="cost">${r.score.toFixed(2)}</span></div><ul class="hits">${hits}${bonus}</ul></li>`;
     }).join("");
-    why.innerHTML = `<ul class="results">${items}</ul><p class="summary">${data.matches} of ${data.total} templates in the list</p>`;
+    why.innerHTML = `${head}<ul class="results">${items}</ul><p class="summary">${data.matches} of ${data.total} templates in the list</p>`;
   }
 
   let image = null; // { blob, url, name }
@@ -385,8 +393,9 @@
 
   // ------------------------------------------------------------ boot
 
-  // Warm the cache for the images the tour opens first.
-  ["db", "cryingfloor", "drowning"].forEach((s) => fetch(`img/${s}.jpg`).catch(() => {}));
+  // Warm the cache for the images the tour opens first. The others it shows
+  // are not in img/: they come from memegen, as in the terminal.
+  ["db", "cryingfloor"].forEach((s) => fetch(`img/${s}.jpg`).catch(() => {}));
 
   async function boot() {
     const go = new Go();

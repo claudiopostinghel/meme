@@ -149,6 +149,10 @@ html, body {
 }
 .costs b { font-family: var(--mono); font-weight: 500; color: var(--fg); }
 
+.costs i { font-style: normal; color: var(--fg); }
+
+.words { list-style: none; margin: 0 0 12px; padding: 0 0 10px; border-bottom: 1px solid var(--line); font-family: var(--mono); font-size: 11.5px; line-height: 1.5; color: var(--mute); }
+.words b { font-weight: 500; color: var(--fg); }
 .results { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
 .result-head {
   display: flex;

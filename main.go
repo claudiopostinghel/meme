@@ -2,7 +2,6 @@ package main
 
 import (
 	"fmt"
-	"sort"
 	"strings"
 	"time"
 
@@ -76,9 +75,10 @@ func nuovoModel() model {
 	f.Prompt = ""
 	// Il campo dice da solo cosa ci si puo' cercare: e' l'unico posto dove
 	// serve, e vale piu' di una voce fra i tasti.
-	f.Placeholder = "Search by name, object, mood"
+	f.Placeholder = "Describe it: scene, mood, name"
 	f.PlaceholderStyle = sFioco
-	f.CharLimit = 30
+	// Largo abbastanza per raccontare la scena: il campo scorre da solo.
+	f.CharLimit = 120
 	f.Width = colLista - 2
 	f.Focus()
 
@@ -117,221 +117,26 @@ func (m model) evidenziato() (Template, bool) {
 	return templates[m.vis[m.cur]], true
 }
 
-// ---------------------------------------------------------------- filtro
-
-// punteggio decide se e quanto bene una voce corrisponde a quanto digitato.
-// Piu' basso e' meglio: prefisso, poi sottostringa, poi lettere in ordine.
-func punteggio(nome, q string) (int, bool) {
-	if q == "" {
-		return 0, true
-	}
-	n, q := strings.ToLower(nome), strings.ToLower(q)
-	if strings.HasPrefix(n, q) {
-		return 0, true
-	}
-	if i := strings.Index(n, q); i >= 0 {
-		return 10 + i, true
-	}
-	i, gap := 0, 0
-	for j := 0; j < len(n) && i < len(q); j++ {
-		if n[j] == q[i] {
-			i++
-		} else if i > 0 {
-			gap++
-		}
-	}
-	if i == len(q) {
-		return 100 + gap, true
-	}
-	return 0, false
-}
-
-// I campi valgono diversamente: un meme trovato per nome deve stare sopra a
-// uno trovato per un oggetto che gli sta sullo sfondo. Il costo del campo si
-// somma al punteggio della corrispondenza.
-const (
-	costoSinonimo   = 200
-	costoChiave     = 260
-	costoSituazione = 320
-	costoOggetto    = 420
-	costoEsempio    = 520
-
-	// Le lettere in ordine sparso nel nome sono l'ultima spiaggia, dopo che
-	// ogni etichetta ha detto la sua: prese sul serio, "cat" tirava su "Sad
-	// Bill Clinton" e lo metteva davanti ai gatti veri.
-	costoFuzzy = 600
-
-	// Una parola che ne comincia un'altra vale meno di una che la esaurisce, e
-	// una che casca in mezzo vale meno ancora: fra i tre "car" di "Car",
-	// "Cares" e "Scaring" il primo e' l'unico che si stava cercando.
-	costoParziale = 30
-	costoDentro   = 90
-
-	// Sotto le quattro lettere il fuzzy non discrimina piu' niente: "cat" sta
-	// in ordine sparso dentro mezzo catalogo.
-	minFuzzy = 4
-)
-
-func confine(b byte) bool { return b == ' ' || b == '-' || b == '\'' }
-
-// posizione dice quanto costa una parola trovata dentro una stringa: niente
-// se ne occupa una intera, poco se ne comincia una, molto se ci casca dentro.
-func posizione(s, q string) (int, bool) {
-	i := strings.Index(s, q)
-	if i < 0 {
-		return 0, false
-	}
-	inizio := i == 0 || confine(s[i-1])
-	fine := i+len(q) == len(s) || confine(s[i+len(q)])
-	switch {
-	case inizio && fine:
-		return i, true
-	case inizio:
-		return costoParziale + i, true
-	default:
-		return costoDentro + i, true
-	}
-}
-
-// perNome cerca fra nome e slug, l'unico campo dove ha senso essere generosi.
-func perNome(t Template, q string) (int, bool) {
-	n := strings.ToLower(t.cercabile())
-	if p, ok := posizione(n, q); ok {
-		return p, true
-	}
-	if len(q) >= minFuzzy {
-		if p, ok := punteggio(n, q); ok && p >= 100 {
-			return costoFuzzy + p - 100, true
-		}
-	}
-	return 0, false
-}
-
-// secco cerca una parola in un elenco di etichette senza fuzzy: sulle
-// etichette le lettere in ordine sparso fanno solo danni.
-func secco(elenco []string, q string) (int, string, bool) {
-	best, quale, ok := 0, "", false
-	for _, s := range elenco {
-		s = strings.ToLower(s)
-		p, si := posizione(s, q)
-		if !si {
-			continue
-		}
-		if !ok || p < best {
-			best, quale, ok = p, s, true
-		}
-	}
-	return best, quale, ok
-}
-
-// presa dice come una parola ha trovato un template: quanto costa, in quale
-// campo e con quale etichetta.
-type presa struct {
-	Costo  int     `json:"cost"`
-	Campo  string  `json:"field"`
-	Valore string  `json:"value"`
-	Peso   float64 `json:"weight,omitempty"`
-}
-
-// combacia da' il costo migliore con cui il template risponde a una parola.
-func combacia(t Template, q string) (int, bool) {
-	p, ok := combaciaDove(t, q)
-	return p.Costo, ok
-}
-
-// combaciaDove e' combacia che dice anche dove ha trovato la parola.
-// Sui mood il punteggio dipende dalla forza dichiarata: cercando "despair"
-// vengono prima i meme che sono disperazione pura, non quelli che la sfiorano.
-func combaciaDove(t Template, q string) (presa, bool) {
-	var best presa
-	ok := false
-	prendi := func(p presa) {
-		if !ok || p.Costo < best.Costo {
-			best, ok = p, true
-		}
-	}
-
-	if p, si := perNome(t, q); si {
-		prendi(presa{Costo: p, Campo: "name", Valore: t.Nome})
-	}
-	for nome, peso := range t.Mood {
-		if strings.HasPrefix(nome, q) {
-			prendi(presa{Costo: 100 + int((1-peso)*220), Campo: "mood", Valore: nome, Peso: peso})
-		}
-	}
-	if p, v, si := secco(t.Sinonimi, q); si {
-		prendi(presa{Costo: costoSinonimo + p, Campo: "synonym", Valore: v})
-	}
-	if p, v, si := secco(t.Chiavi, q); si {
-		prendi(presa{Costo: costoChiave + p, Campo: "keyword", Valore: v})
-	}
-	if p, v, si := secco(t.Situazioni, q); si {
-		prendi(presa{Costo: costoSituazione + p, Campo: "situation", Valore: v})
-	}
-	if p, v, si := secco(t.Oggetti, q); si {
-		prendi(presa{Costo: costoOggetto + p, Campo: "object", Valore: v})
-	}
-	if p, v, si := secco(t.esempi(), q); si {
-		prendi(presa{Costo: costoEsempio + p, Campo: "example", Valore: v})
-	}
-	return best, ok
-}
-
-// Quanto costa non aver trovato una delle parole scritte. E' abbastanza da
-// mettere sempre dietro chi ne ha trovata una in meno, qualunque sia il resto.
-const costoMancante = 100000
-
-// valuta somma il costo di ogni parola scritta. Le parole non devono cadere
-// tutte nello stesso campo (una puo' pescare l'umore e l'altra un oggetto
-// nell'immagine), e chi le prende tutte vince su chi ne prende meno; ma un
-// template che ne soddisfa almeno una resta in lista, perche' una ricerca che
-// non trova niente e' peggio di una che trova qualcosa di approssimato.
-func valuta(t Template, parole []string) (int, bool) {
-	tot, prese := 0, 0
-	for _, w := range parole {
-		p, ok := combacia(t, w)
-		if !ok {
-			tot += costoMancante
-			continue
-		}
-		tot += p
-		prese++
-	}
-	return tot, prese > 0 || len(parole) == 0
-}
+// ---------------------------------------------------------------- lista
 
 func (m *model) aggiornaVis() {
-	q := m.fil.Value()
-	parole := strings.Fields(strings.ToLower(q))
-	type voce struct{ idx, p int }
-	var trovate []voce
-	for i, t := range templates {
-		if p, ok := valuta(t, parole); ok {
-			trovate = append(trovate, voce{i, p})
-		}
-	}
-	sort.SliceStable(trovate, func(a, b int) bool { return trovate[a].p < trovate[b].p })
-
-	m.vis = m.vis[:0]
-	if q == "" {
+	m.vis, m.nRec = m.vis[:0], 0
+	a := analizza(m.fil.Value())
+	if a != nil {
+		m.vis = append(m.vis, a.vis...)
+	} else {
 		// Senza ricerca comandano i recenti: vanno in cima nel loro ordine, e
 		// il resto del catalogo li segue senza ripeterli.
-		m.nRec = 0
 		for _, slug := range m.rec {
 			if i := indiceDi(slug); i >= 0 {
 				m.vis = append(m.vis, i)
 				m.nRec++
 			}
 		}
-		for _, v := range trovate {
-			if !contiene(m.vis[:m.nRec], v.idx) {
-				m.vis = append(m.vis, v.idx)
+		for i := range templates {
+			if !contiene(m.vis[:m.nRec], i) {
+				m.vis = append(m.vis, i)
 			}
-		}
-	} else {
-		m.nRec = 0
-		for _, v := range trovate {
-			m.vis = append(m.vis, v.idx)
 		}
 	}
 	if m.cur >= len(m.vis) {
@@ -341,14 +146,14 @@ func (m *model) aggiornaVis() {
 		m.cur = 0
 	}
 	if dopoRicerca != nil {
-		dopoRicerca(parole, m.vis)
+		dopoRicerca(a, m.vis)
 	}
 }
 
-// dopoRicerca, se c'e', viene chiamata a ogni ricerca con le parole scritte e
-// i risultati in ordine. Nel terminale non serve; nel browser la demo la usa
-// per mostrare accanto perche' ogni meme e' in lista.
-var dopoRicerca func(parole []string, vis []int)
+// dopoRicerca, se c'e', viene chiamata a ogni ricerca con i suoi conti (nil se
+// non c'e' scritto niente) e i risultati in ordine. Nel terminale non serve;
+// nel browser la demo la usa per mostrare accanto perche' ogni meme e' in lista.
+var dopoRicerca func(a *analisi, vis []int)
 
 // Il riquadro dove sta andando il testo respira: un battito ogni tanto,
 // abbastanza lento da restare in fondo all'occhio mentre si scrive.

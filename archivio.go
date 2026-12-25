@@ -44,12 +44,14 @@ type Template struct {
 	Frasi    []Frase  `json:"frasi"`
 
 	// Le parole con cui si trova il meme senza ricordarne il nome: cosa si
-	// vede dentro, a cosa serve, che umore porta (con quanta forza), e i modi
-	// alternativi di chiamarlo. Vengono da etichette.json.
-	Oggetti    []string           `json:"oggetti"`
-	Situazioni []string           `json:"situazioni"`
-	Mood       map[string]float64 `json:"mood"`
-	Sinonimi   []string           `json:"sinonimi"`
+	// vede dentro, chi fa cosa, a cosa serve, che umore porta (con quanta
+	// forza), e i modi alternativi di chiamarlo. Vengono da etichette.json.
+	Oggetti     []string           `json:"oggetti"`
+	Scena       []string           `json:"scena"`
+	Significato []string           `json:"significato"`
+	Situazioni  []string           `json:"situazioni"`
+	Mood        map[string]float64 `json:"mood"`
+	Sinonimi    []string           `json:"sinonimi"`
 }
 
 var templates []Template
@@ -58,6 +60,7 @@ func init() {
 	if err := json.Unmarshal(catalogo, &templates); err != nil {
 		panic("templates.json illeggibile: " + err.Error())
 	}
+	indicizza()
 }
 
 // ---------------------------------------------------------------- cache

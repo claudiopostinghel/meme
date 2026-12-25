@@ -17,14 +17,16 @@ import (
 const fileEtichette = "etichette.json"
 
 type etichette struct {
-	Oggetti    []string           `json:"oggetti,omitempty"`
-	Situazioni []string           `json:"situazioni,omitempty"`
-	Mood       map[string]float64 `json:"mood,omitempty"`
-	Sinonimi   []string           `json:"sinonimi,omitempty"`
+	Oggetti     []string           `json:"oggetti,omitempty"`
+	Scena       []string           `json:"scena,omitempty"`
+	Significato []string           `json:"significato,omitempty"`
+	Situazioni  []string           `json:"situazioni,omitempty"`
+	Mood        map[string]float64 `json:"mood,omitempty"`
+	Sinonimi    []string           `json:"sinonimi,omitempty"`
 }
 
 func (e etichette) vuota() bool {
-	return len(e.Oggetti) == 0 && len(e.Situazioni) == 0 && len(e.Mood) == 0 && len(e.Sinonimi) == 0
+	return len(e.Oggetti) == 0 && len(e.Scena) == 0 && len(e.Significato) == 0 && len(e.Situazioni) == 0 && len(e.Mood) == 0 && len(e.Sinonimi) == 0
 }
 
 // etichetta versa in ogni template le sue parole di ricerca. Un template senza
@@ -47,6 +49,8 @@ func etichetta(elenco []template) {
 			continue
 		}
 		elenco[i].Oggetti = e.Oggetti
+		elenco[i].Scena = e.Scena
+		elenco[i].Significato = e.Significato
 		elenco[i].Situazioni = e.Situazioni
 		elenco[i].Mood = e.Mood
 		elenco[i].Sinonimi = e.Sinonimi

@@ -170,24 +170,6 @@ func TestRiquadriPPM(t *testing.T) {
 	}
 }
 
-func TestPunteggio(t *testing.T) {
-	casi := []struct {
-		nome, q string
-		ok      bool
-	}{
-		{"Kirk Khan", "kirk", true},
-		{"Kirk Khan", "khan", true},
-		{"Kirk Khan", "kk", true},
-		{"Kirk Khan", "zzz", false},
-		{"Kirk Khan", "", true},
-	}
-	for _, c := range casi {
-		if _, ok := punteggio(c.nome, c.q); ok != c.ok {
-			t.Errorf("punteggio(%q,%q) = %v, atteso %v", c.nome, c.q, ok, c.ok)
-		}
-	}
-}
-
 // TestAvantiIndietro controlla che dalla schermata finale si torni a
 // correggere le frasi senza perderle: e' tutto il senso dell'andare indietro.
 func TestAvantiIndietro(t *testing.T) {
@@ -224,5 +206,22 @@ func TestAvantiIndietro(t *testing.T) {
 	}
 	if got := m.campi[0].Value(); got != "prima riga" {
 		t.Errorf("la frase e' andata persa: %q", got)
+	}
+}
+
+// TestCursoreInCima: cambiando la ricerca la selezione torna sul primo.
+func TestCursoreInCima(t *testing.T) {
+	m := nuovoModel()
+	m.w, m.h = 110, 32
+	for range 4 {
+		m = tasto(m, tea.KeyMsg{Type: tea.KeyDown})
+	}
+	m = tasto(m, runes("cat"))
+	if m.cur != 0 {
+		t.Errorf("dopo aver scritto il cursore sta a %d, atteso 0", m.cur)
+	}
+	m = tasto(m, tea.KeyMsg{Type: tea.KeyDown})
+	if m = tasto(m, tea.KeyMsg{Type: tea.KeyLeft}); m.cur != 1 {
+		t.Errorf("muovendosi nel testo la scelta si perde: %d, atteso 1", m.cur)
 	}
 }

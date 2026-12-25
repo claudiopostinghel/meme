@@ -57,6 +57,26 @@
       "shirt",
       "face"
     ],
+    "scena": [
+      "a sweating man can't decide which of two red buttons to press",
+      "cartoon guy wiping sweat off his forehead with a cloth, looking stressed",
+      "a gloved finger hovers over two big red buttons, about to push one"
+    ],
+    "significato": [
+      "dilemma",
+      "indecision",
+      "tough call",
+      "can't decide",
+      "torn",
+      "hard decision",
+      "conflicted",
+      "sweating",
+      "which one",
+      "contradiction",
+      "stressed out",
+      "damned either way",
+      "decision paralysis"
+    ],
     "situazioni": [
       "choosing between two options",
       "agonizing over a tiny decision",
@@ -136,6 +156,28 @@
       "crowd",
       "sidewalk"
     ],
+    "scena": [
+      "guy turns around to check out another girl while holding his girlfriend's hand",
+      "woman in a light blue top glares at her man, shocked and angry",
+      "a girl in a red dress walks past and he stares at her from behind",
+      "man looking back at another girl"
+    ],
+    "significato": [
+      "temptation",
+      "disloyal",
+      "unfaithful",
+      "infidelity",
+      "wandering eye",
+      "jealous girlfriend",
+      "checking someone out",
+      "side project",
+      "shiny object syndrome",
+      "procrastination",
+      "grass is greener",
+      "fomo",
+      "caught looking",
+      "fickle"
+    ],
     "situazioni": [
       "being tempted by something new",
       "abandoning the old for the shiny thing",
@@ -205,6 +247,24 @@
       "chair",
       "can",
       "game",
+      "uno"
+    ],
+    "scena": [
+      "a man holds a big hand of cards next to an uno card that says or draw 25",
+      "guy at a table with a fan of uno cards and a soda can",
+      "uno card with a choice on the left, man with lots of cards on the right"
+    ],
+    "significato": [
+      "stubborn",
+      "draw 25",
+      "refuse",
+      "rather die",
+      "never",
+      "no way",
+      "pride",
+      "won't do it",
+      "ultimatum",
+      "choose",
       "uno"
     ],
     "situazioni": [
@@ -294,6 +354,26 @@
       "planet",
       "spacesuit",
       "pistol"
+    ],
+    "scena": [
+      "an astronaut points a gun at the back of another astronaut's head",
+      "two men in white space suits floating in space, one about to shoot the other",
+      "spaceman stares at planet earth while someone behind him holds a pistol"
+    ],
+    "significato": [
+      "plot twist",
+      "mind blown",
+      "hidden truth",
+      "the truth",
+      "revelation",
+      "wake up call",
+      "never changed",
+      "nothing new",
+      "backstab",
+      "cover up",
+      "you knew",
+      "disillusioned",
+      "since the beginning"
     ],
     "situazioni": [
       "realizing something was always true",
@@ -385,6 +465,27 @@
       "nose",
       "room"
     ],
+    "scena": [
+      "bald villain with a long pointy nose proudly presents his idea on a flip chart",
+      "man in black turns to look at the board again and his smile drops",
+      "guy with a big nose and gray scarf explains something on a whiteboard, then looks confused"
+    ],
+    "significato": [
+      "oh no",
+      "wait what",
+      "flawed plan",
+      "unintended consequences",
+      "overlooked something",
+      "double take",
+      "epic fail",
+      "didn't think",
+      "oops",
+      "poor planning",
+      "bad strategy",
+      "own goal",
+      "shot myself",
+      "unforeseen problem"
+    ],
     "situazioni": [
       "a plan backfiring at the last step",
       "realizing your own idea is bad",
@@ -465,6 +566,26 @@
       "smoke",
       "tires"
     ],
+    "scena": [
+      "a blue car swerves hard across the road to take the ramp at the last second",
+      "car drifting off the highway with smoke coming from the tires",
+      "green road sign with one arrow going straight and one turning right"
+    ],
+    "significato": [
+      "last minute change",
+      "wrong choice",
+      "bad idea",
+      "sudden turn",
+      "dodging responsibility",
+      "procrastination",
+      "avoidance",
+      "can't resist",
+      "poor judgment",
+      "screw it",
+      "abrupt change",
+      "skipping work",
+      "priorities"
+    ],
     "situazioni": [
       "swerving to the worse option at the last second",
       "making an impulsive bad decision",
@@ -532,6 +653,27 @@
       "street",
       "child",
       "smirk"
+    ],
+    "scena": [
+      "little girl smirks at the camera while a house burns down behind her",
+      "a kid with an evil smile looks back as firefighters stand by a big fire",
+      "child grinning in front of a burning home and a fire truck"
+    ],
+    "significato": [
+      "evil smile",
+      "mischief",
+      "arson",
+      "sabotage",
+      "revenge",
+      "sinister",
+      "wasn't me",
+      "schadenfreude",
+      "troublemaker",
+      "villain",
+      "malicious",
+      "guilty pleasure",
+      "devious",
+      "let it burn"
     ],
     "situazioni": [
       "enjoying chaos you caused",
@@ -616,6 +758,27 @@
       "biceps",
       "shirt"
     ],
+    "scena": [
+      "two muscular arms clasp hands in the air like they're arm wrestling",
+      "a black man and a white man grip each other's hand, biceps bulging",
+      "painting of two strong guys shaking hands, one in a red shirt, one in white"
+    ],
+    "significato": [
+      "agreement",
+      "teamwork",
+      "we agree",
+      "solidarity",
+      "in common",
+      "same boat",
+      "truce",
+      "collaboration",
+      "partnership",
+      "bipartisan",
+      "mutual hatred",
+      "strange bedfellows",
+      "unity",
+      "brotherhood"
+    ],
     "situazioni": [
       "two rivals agreeing on one thing",
       "finding unexpected common ground",
@@ -698,6 +861,27 @@
       "figure",
       "blob"
     ],
+    "scena": [
+      "a little white cartoon guy happily reaches out for a big yellow ball",
+      "a big pink blob grabs him from behind and holds him back",
+      "sweating man stretches his arms but can't get to the yellow thing"
+    ],
+    "significato": [
+      "held back",
+      "missed chance",
+      "social anxiety",
+      "insecurity",
+      "self doubt",
+      "overthinking",
+      "obstacle",
+      "can't have nice things",
+      "fear of failure",
+      "out of reach",
+      "let me go",
+      "sabotage",
+      "dreams crushed",
+      "procrastination"
+    ],
     "situazioni": [
       "something ruins the good thing you wanted",
       "anxiety blocking an opportunity",
@@ -768,6 +952,27 @@
       "hat",
       "arm",
       "cartoon"
+    ],
+    "scena": [
+      "buzz lightyear puts a hand on woody's shoulder and points at something far away",
+      "toy cowboy looks worried while the space toy next to him smiles and waves his arm",
+      "two toys stand side by side, one excited and showing the view, one scared"
+    ],
+    "significato": [
+      "all around us",
+      "too many",
+      "so many",
+      "surrounded",
+      "can't escape",
+      "overrun",
+      "swarm",
+      "infestation",
+      "epidemic",
+      "widespread",
+      "flooded with",
+      "look at this",
+      "ubiquitous",
+      "bugs in code"
     ],
     "situazioni": [
       "pointing out something is everywhere",
@@ -853,6 +1058,25 @@
       "chair",
       "lawn"
     ],
+    "scena": [
+      "a man sits alone on a garden swing looking sad",
+      "pablo escobar waits at a table, then stands by an empty pool",
+      "three pictures of a guy alone and bored in a big empty place"
+    ],
+    "significato": [
+      "waiting",
+      "lonely",
+      "alone",
+      "nothing to do",
+      "empty",
+      "bored",
+      "abandoned",
+      "forever alone",
+      "no one came",
+      "sitting alone",
+      "melancholy",
+      "deserted"
+    ],
     "situazioni": [
       "waiting alone with nothing to do",
       "finishing early while everyone is busy",
@@ -910,6 +1134,26 @@
       "camera",
       "campus",
       "bricks"
+    ],
+    "scena": [
+      "guy sits at a table outdoors with a big sign on the front, drinking coffee",
+      "man in a blue sweater holds a mug and smiles smugly, waiting for people to debate",
+      "dude sitting behind a desk on a brick sidewalk with a white poster taped to it"
+    ],
+    "significato": [
+      "unpopular opinion",
+      "prove me wrong",
+      "fight me",
+      "convince me",
+      "disagree with me",
+      "debate me",
+      "i'm right",
+      "strong opinion",
+      "hill to die",
+      "provocation",
+      "stand my ground",
+      "argument",
+      "not sorry"
     ],
     "situazioni": [
       "stating a controversial opinion",
@@ -981,6 +1225,24 @@
       "plant",
       "warning"
     ],
+    "scena": [
+      "a man with long hair holds his fingers together under trade offer text",
+      "guy in a suit under purple light says i receive and you receive",
+      "man staring at you with steepled hands and a warning sign"
+    ],
+    "significato": [
+      "trade offer",
+      "deal",
+      "i receive",
+      "you receive",
+      "exchange",
+      "proposal",
+      "offer",
+      "bargain",
+      "negotiate",
+      "unfair deal",
+      "win win"
+    ],
     "situazioni": [
       "proposing an unfair deal",
       "offering a trade that only benefits you",
@@ -1046,6 +1308,26 @@
       "hall",
       "fingers",
       "collar"
+    ],
+    "scena": [
+      "man with long hair and a beard makes a circle with his fingers while talking",
+      "boromir from lord of the rings holds up his hand and explains something seriously",
+      "a medieval guy in dark leather clothes gestures with thumb and finger touching"
+    ],
+    "significato": [
+      "difficult",
+      "impossible",
+      "easier said",
+      "not so fast",
+      "no easy way",
+      "underestimating",
+      "challenge",
+      "can't just",
+      "hard work",
+      "daunting",
+      "be realistic",
+      "complicated",
+      "overly optimistic"
     ],
     "situazioni": [
       "warning that something is not easy",
@@ -1118,6 +1400,24 @@
       "comic",
       "speech bubble"
     ],
+    "scena": [
+      "batman slaps robin across the face in an old comic",
+      "robin is cut off mid sentence by a hard slap",
+      "superhero in a mask hits his sidekick, both with speech bubbles"
+    ],
+    "significato": [
+      "shut up",
+      "stop talking",
+      "nope",
+      "not again",
+      "enough",
+      "be quiet",
+      "wrong answer",
+      "silence",
+      "smack",
+      "dumb question",
+      "cut off"
+    ],
     "situazioni": [
       "shutting down a bad idea",
       "stopping someone mid sentence",
@@ -1183,6 +1483,27 @@
       "tie",
       "hands",
       "arms"
+    ],
+    "scena": [
+      "spongebob bends over with his hand on his back, acting like a chicken",
+      "yellow sponge cartoon makes a dumb face with bulging eyes and a twisted mouth",
+      "a square yellow character in a little sailor hat leans forward looking silly"
+    ],
+    "significato": [
+      "mockery",
+      "mimicking",
+      "taunting",
+      "teasing",
+      "you sound stupid",
+      "childish comeback",
+      "whatever you say",
+      "parroting",
+      "patronizing",
+      "belittle",
+      "mean voice",
+      "nah nah nah",
+      "eye roll",
+      "petty"
     ],
     "situazioni": [
       "mocking what someone just said",
@@ -1253,6 +1574,25 @@
       "white",
       "suit",
       "director"
+    ],
+    "scena": [
+      "an old man in a black and white photo raises both hands with palms open",
+      "man with glasses sitting in a chair holds up his hands in awe",
+      "film director lifts his arms as if showing something great"
+    ],
+    "significato": [
+      "masterpiece",
+      "peak",
+      "perfection",
+      "chef's kiss",
+      "beautiful",
+      "art",
+      "genius",
+      "iconic",
+      "legendary",
+      "flawless",
+      "goosebumps",
+      "best scene"
     ],
     "situazioni": [
       "praising something as a masterpiece",
@@ -1343,6 +1683,27 @@
       "rv",
       "panels"
     ],
+    "scena": [
+      "four people stare in shock and confusion, each in their own picture",
+      "a man, a blonde woman, a girl and a teenage boy all look surprised",
+      "young guy in a striped polo shirt frowns, confused, while the others look stunned"
+    ],
+    "significato": [
+      "ripped off",
+      "unpaid",
+      "low salary",
+      "wage gap",
+      "unfair pay",
+      "exploited",
+      "unpaid intern",
+      "wait what",
+      "left out",
+      "free labor",
+      "raise",
+      "inequality",
+      "pay discrepancy",
+      "volunteer work"
+    ],
     "situazioni": [
       "finding out others get more than you",
       "discovering you were underpaid",
@@ -1421,6 +1782,27 @@
       "hand",
       "shirt",
       "house"
+    ],
+    "scena": [
+      "anime guy with glasses holds out his hand toward a yellow butterfly",
+      "a man holding a book looks at a flying butterfly and asks a question",
+      "dark haired cartoon dude in a white coat and red collar points at a bug"
+    ],
+    "significato": [
+      "mistaken",
+      "misunderstanding",
+      "wrong label",
+      "clueless",
+      "ignorance",
+      "misinterpret",
+      "mix up",
+      "misreading signals",
+      "what is this",
+      "naive",
+      "delusional",
+      "so wrong",
+      "out of touch",
+      "false assumption"
     ],
     "situazioni": [
       "confidently misidentifying something",
@@ -1504,6 +1886,23 @@
       "fall",
       "comic"
     ],
+    "scena": [
+      "a guy on a bike puts a stick in his own front wheel and falls",
+      "stick figure riding a bicycle crashes and lies on the ground blaming someone",
+      "three panels: riding, jamming a stick in the wheel, falling off"
+    ],
+    "significato": [
+      "self sabotage",
+      "own fault",
+      "shot yourself in the foot",
+      "my own doing",
+      "blame game",
+      "backfire",
+      "self inflicted",
+      "victim complex",
+      "own goal",
+      "irony"
+    ],
     "situazioni": [
       "causing your own problem and blaming others",
       "sabotaging yourself",
@@ -1572,6 +1971,27 @@
       "interview",
       "logo",
       "gesture"
+    ],
+    "scena": [
+      "man with crazy hair standing up talks and waves both hands in the air",
+      "a guy in a suit and tie with wild messy hair explains something on tv",
+      "tanned dude squints and holds his hands apart while making a point"
+    ],
+    "significato": [
+      "pseudoscience",
+      "far fetched",
+      "no proof",
+      "crackpot",
+      "tinfoil hat",
+      "unexplained",
+      "mystery",
+      "no other explanation",
+      "crazy theory",
+      "jumping to conclusions",
+      "fake expert",
+      "paranoid",
+      "supernatural",
+      "coincidence i think"
     ],
     "situazioni": [
       "explaining something with a wild theory",
@@ -1656,6 +2076,26 @@
       "lifebuoy",
       "photo"
     ],
+    "scena": [
+      "mom plays with a little girl in the pool while another kid is drowning",
+      "a child struggles to keep his head above water and nobody notices",
+      "woman lifts a smiling girl with pigtails in the water, ignoring the boy behind her"
+    ],
+    "significato": [
+      "ignored",
+      "neglected",
+      "forgotten",
+      "left out",
+      "favoritism",
+      "misplaced priorities",
+      "invisible",
+      "middle child",
+      "unnoticed",
+      "help me",
+      "abandoned",
+      "no one cares",
+      "unfair treatment"
+    ],
     "situazioni": [
       "ignoring the real problem",
       "helping the wrong person",
@@ -1727,6 +2167,26 @@
       "screen",
       "studio"
     ],
+    "scena": [
+      "woman in a red suit screams with her arms wide open on stage",
+      "a tv host holding a microphone yells with excitement and points at the audience",
+      "black lady with curly hair shouting happily, head thrown back, arms spread"
+    ],
+    "significato": [
+      "free stuff",
+      "giveaway",
+      "for everybody",
+      "gifts",
+      "sharing",
+      "you get one",
+      "no one left",
+      "prizes",
+      "charity",
+      "mass distribution",
+      "spread disease",
+      "bonus for all",
+      "indiscriminate"
+    ],
     "situazioni": [
       "giving something to everyone",
       "handing out things generously",
@@ -1797,6 +2257,24 @@
       "rope",
       "room"
     ],
+    "scena": [
+      "a cartoon man points to an empty pedestal under a spotlight",
+      "the guy then looks angry at the empty spot where a trophy should be",
+      "fairly oddparents dad in a room with a shelf and velvet rope"
+    ],
+    "significato": [
+      "no trophy",
+      "never won",
+      "loser",
+      "empty",
+      "participation",
+      "if i had one",
+      "no award",
+      "jealousy",
+      "bitter",
+      "failure",
+      "no recognition"
+    ],
     "situazioni": [
       "pointing at something you don't have",
       "never having won anything",
@@ -1860,6 +2338,27 @@
       "shirt",
       "suit",
       "cartoon"
+    ],
+    "scena": [
+      "a yellow bear sits in an armchair looking bored, then fancy in a black suit",
+      "cartoon bear in a red shirt, and below the same bear dressed up with a bow tie",
+      "teddy bear smirks and raises his eyebrows like a classy rich gentleman"
+    ],
+    "significato": [
+      "classy",
+      "sophisticated",
+      "elegant",
+      "posh",
+      "snob",
+      "gentleman",
+      "euphemism",
+      "high society",
+      "fine taste",
+      "bougie",
+      "big words",
+      "eloquent",
+      "superior",
+      "glow up"
     ],
     "situazioni": [
       "saying the same thing but fancier",
@@ -1952,6 +2451,26 @@
       "neurons",
       "silhouette"
     ],
+    "scena": [
+      "a head with a small brain that lights up more and more in four pictures",
+      "x-ray of a skull, then a glowing brain, then beams of light shooting out",
+      "the brain gets bigger and brighter until rays burst out of the person's head"
+    ],
+    "significato": [
+      "big brain",
+      "enlightened",
+      "pseudo intellectual",
+      "mind expanding",
+      "ascended",
+      "overthinking",
+      "iq levels",
+      "5d chess",
+      "ironic genius",
+      "transcendence",
+      "levels of smart",
+      "next level",
+      "stupid but smart"
+    ],
     "situazioni": [
       "escalating from a simple idea to an absurd one",
       "mocking overcomplicated thinking",
@@ -2031,6 +2550,27 @@
       "hands",
       "fan",
       "cardigan"
+    ],
+    "scena": [
+      "someone holds up two sheets of paper and asks to spot what's different",
+      "pam from the office smiles at the camera, sitting in a purple cardigan",
+      "woman at a desk compares two photos and says they are identical"
+    ],
+    "significato": [
+      "no difference",
+      "same thing",
+      "identical",
+      "copycat",
+      "equivalent",
+      "indistinguishable",
+      "lookalike",
+      "knockoff",
+      "spot the difference",
+      "synonyms",
+      "double standard",
+      "potato potahto",
+      "duplicate",
+      "interchangeable"
     ],
     "situazioni": [
       "two things being identical",
@@ -2122,6 +2662,24 @@
       "cartoon",
       "white background"
     ],
+    "scena": [
+      "a huge muscular shiba dog stands next to a small sad shiba dog",
+      "buff doge with big arms on the left and a tiny crying cheems on the right",
+      "two cartoon dogs on white, one strong and one weak"
+    ],
+    "significato": [
+      "then vs now",
+      "back in my day",
+      "strong vs weak",
+      "kids these days",
+      "glory days",
+      "soft generation",
+      "used to be better",
+      "before and after",
+      "chad vs virgin",
+      "tough vs soft",
+      "downgrade"
+    ],
     "situazioni": [
       "comparing the past with today",
       "the strong version versus the weak version",
@@ -2190,6 +2748,27 @@
       "room",
       "door"
     ],
+    "scena": [
+      "a dog sits calmly at a table while the whole room is on fire",
+      "cartoon dog in a little hat smiles with flames all around him",
+      "dog with a cup of coffee ignores the burning house and the smoke above"
+    ],
+    "significato": [
+      "it's okay",
+      "i'm okay",
+      "not okay",
+      "in denial",
+      "burnout",
+      "stressed",
+      "overwhelmed",
+      "losing control",
+      "ignoring problems",
+      "coping",
+      "chaos",
+      "dumpster fire",
+      "keep calm",
+      "falling apart"
+    ],
     "situazioni": [
       "pretending everything is fine",
       "ignoring a disaster in progress",
@@ -2251,6 +2830,24 @@
       "dancing",
       "drawing",
       "wall"
+    ],
+    "scena": [
+      "a guy with a party hat stands alone in the corner holding a drink",
+      "drawing of people dancing at a party while one guy waits by the wall",
+      "lonely man in a corner while others have fun"
+    ],
+    "significato": [
+      "they don't know",
+      "secret",
+      "hidden talent",
+      "nobody knows",
+      "inner thoughts",
+      "loner",
+      "introvert",
+      "party",
+      "wallflower",
+      "secretly",
+      "if only they knew"
     ],
     "situazioni": [
       "standing alone at a party",
@@ -2321,6 +2918,24 @@
       "bald",
       "tattoo"
     ],
+    "scena": [
+      "a bald man leans on a shop counter and makes an offer",
+      "two men in black shirts behind a store counter look at you",
+      "pawn shop owner with tattoos on his arms says that's the best he can do"
+    ],
+    "significato": [
+      "lowball",
+      "best i can do",
+      "negotiation",
+      "bargain",
+      "offer",
+      "cheap",
+      "haggle",
+      "price",
+      "take it or leave it",
+      "deal",
+      "worth"
+    ],
     "situazioni": [
       "getting a lowball offer",
       "offering much less than asked",
@@ -2387,6 +3002,27 @@
       "window",
       "notebook"
     ],
+    "scena": [
+      "old man with a white beard forces a smile while sitting at his laptop",
+      "grandpa holds a coffee mug and smiles awkwardly, but his eyes look sad",
+      "an elderly guy in a gray shirt works on the computer and grins at the camera"
+    ],
+    "significato": [
+      "fake smile",
+      "forced smile",
+      "dying inside",
+      "suffering in silence",
+      "i'm fine",
+      "depression",
+      "awkward smile",
+      "keep smiling",
+      "putting up",
+      "discomfort",
+      "miserable",
+      "brave face",
+      "monday",
+      "crying inside"
+    ],
     "situazioni": [
       "smiling through the pain",
       "faking that you are okay",
@@ -2452,6 +3088,26 @@
       "street",
       "smile",
       "sign"
+    ],
+    "scena": [
+      "black guy tapping his temple with his finger and smirking",
+      "man pointing at his head with a sly smile, looking at the camera",
+      "smiling dude in a leather jacket and gold watch touches his forehead"
+    ],
+    "significato": [
+      "big brain",
+      "life hack",
+      "think about it",
+      "smart",
+      "modern problems",
+      "technically true",
+      "can't fail",
+      "outsmart",
+      "galaxy brain",
+      "twisted logic",
+      "use your head",
+      "pro tip",
+      "200 iq"
     ],
     "situazioni": [
       "giving fake clever advice",
@@ -2522,6 +3178,24 @@
       "blanket",
       "bedroom",
       "night"
+    ],
+    "scena": [
+      "a woman in bed looks at her boyfriend who stares into nothing",
+      "couple lying in bed, she looks suspicious and he is deep in thought",
+      "girl glances sideways at a man thinking in bed at night"
+    ],
+    "significato": [
+      "what is he thinking",
+      "random thoughts",
+      "overthinking",
+      "suspicious girlfriend",
+      "insecurity",
+      "jealous",
+      "mind elsewhere",
+      "distracted",
+      "can't sleep",
+      "relationship",
+      "he's thinking about"
     ],
     "situazioni": [
       "one person worried while the other thinks something silly",
@@ -2614,6 +3288,24 @@
       "paint",
       "hair"
     ],
+    "scena": [
+      "a man puts on clown makeup step by step: white face, red nose, rainbow wig",
+      "four panels of a guy turning into a clown",
+      "man paints his face white, then adds a red nose and colorful hair"
+    ],
+    "significato": [
+      "clown",
+      "fooling myself",
+      "copium",
+      "delusional",
+      "self deception",
+      "gullible",
+      "i'm the joke",
+      "lying to myself",
+      "denial",
+      "making a fool of yourself",
+      "never learn"
+    ],
     "situazioni": [
       "fooling yourself step by step",
       "making one bad decision after another",
@@ -2683,6 +3375,24 @@
       "office",
       "notes",
       "mail"
+    ],
+    "scena": [
+      "a man points wildly at a wall covered in papers and red strings",
+      "guy in a tie explains a conspiracy board full of notes",
+      "frantic man stands in front of a wall of letters connected with string"
+    ],
+    "significato": [
+      "conspiracy",
+      "connecting the dots",
+      "it all makes sense",
+      "crazy theory",
+      "paranoia",
+      "obsessed",
+      "explaining",
+      "detective",
+      "rabbit hole",
+      "investigation",
+      "madness"
     ],
     "situazioni": [
       "explaining a wild theory",
@@ -2754,6 +3464,26 @@
       "cartoon",
       "road"
     ],
+    "scena": [
+      "two men sit on opposite sides of a bus, one sad and one happy",
+      "a depressed passenger stares down next to a dark rock wall",
+      "smiling guy in yellow looks out the window at the sunset and the mountains"
+    ],
+    "significato": [
+      "point of view",
+      "mindset",
+      "glass half full",
+      "positive thinking",
+      "bright side",
+      "negativity",
+      "contrast",
+      "outlook",
+      "gratitude",
+      "depressed",
+      "two sides",
+      "mood difference",
+      "cheerful"
+    ],
     "situazioni": [
       "same situation seen two ways",
       "optimist versus pessimist",
@@ -2823,6 +3553,24 @@
       "green",
       "dark",
       "cloak"
+    ],
+    "scena": [
+      "kermit the frog faces a dark version of himself in a black hood",
+      "green puppet talks to a hooded kermit in the shadows",
+      "two kermits face each other, one wearing a dark cloak"
+    ],
+    "significato": [
+      "dark side",
+      "inner demon",
+      "bad influence",
+      "do it",
+      "intrusive thoughts",
+      "devil on my shoulder",
+      "temptation",
+      "inner voice",
+      "give in",
+      "self control",
+      "bad idea"
     ],
     "situazioni": [
       "your bad side tempting you",
@@ -2902,6 +3650,27 @@
       "scale",
       "sky"
     ],
+    "scena": [
+      "two scary dragons look angry while the third one makes a stupid face",
+      "a golden monster with three heads, one is goofy with its tongue out",
+      "dragon on the right has silly crossed eyes next to two serious ones"
+    ],
+    "significato": [
+      "one idiot",
+      "dumbest one",
+      "black sheep",
+      "derp",
+      "goofy",
+      "weakest link",
+      "doesn't belong",
+      "misfit",
+      "stupid sibling",
+      "one is different",
+      "embarrassing one",
+      "friend group",
+      "worst of three",
+      "not like others"
+    ],
     "situazioni": [
       "two serious options and a dumb one",
       "the odd one out in a group",
@@ -2970,6 +3739,24 @@
       "stars",
       "smile"
     ],
+    "scena": [
+      "spongebob spreads his hands with a rainbow over his head",
+      "smiling spongebob makes a big gesture and the sky fills with stars",
+      "cartoon sponge with a huge rainbow arching behind him"
+    ],
+    "significato": [
+      "imagination",
+      "magic",
+      "wishful thinking",
+      "just imagine",
+      "dream",
+      "creative",
+      "fantasy",
+      "pretend",
+      "make believe",
+      "use your imagination",
+      "rainbow"
+    ],
     "situazioni": [
       "solving a problem with wishful thinking",
       "an answer that relies on fantasy",
@@ -3022,6 +3809,27 @@
       "face",
       "label",
       "red"
+    ],
+    "scena": [
+      "drawing of four heads from the side showing in red where it hurts",
+      "medical chart of a bald man's head with different painful areas colored red",
+      "the last head is completely red, the pain is all over it"
+    ],
+    "significato": [
+      "migraine",
+      "stress",
+      "pain in the",
+      "annoying",
+      "so irritating",
+      "can't stand",
+      "unbearable",
+      "biggest frustration",
+      "head hurts",
+      "drives me crazy",
+      "infuriating",
+      "last straw",
+      "nightmare",
+      "fed up"
     ],
     "situazioni": [
       "ranking the worst kind of pain",
@@ -3088,6 +3896,27 @@
       "hair",
       "freckles",
       "backdrop"
+    ],
+    "scena": [
+      "a teenage boy with braces smiles awkwardly in his school yearbook photo",
+      "ginger kid in a red plaid sweater vest grinning in front of a purple background",
+      "goofy looking student with a blue polo shirt and a big toothy smile"
+    ],
+    "significato": [
+      "unlucky",
+      "misfortune",
+      "murphy's law",
+      "loser",
+      "epic fail",
+      "just my luck",
+      "embarrassing",
+      "can't win",
+      "cursed",
+      "worst luck",
+      "poor guy",
+      "jinxed",
+      "humiliated",
+      "tragic"
     ],
     "situazioni": [
       "everything going wrong at the worst time",
@@ -3172,6 +4001,25 @@
       "black",
       "shirt"
     ],
+    "scena": [
+      "a man slaps black tape on a leaking water tank",
+      "guy in a black shirt in a tv commercial holds up a roll of tape",
+      "hand presses tape on a hole while water pours out"
+    ],
+    "significato": [
+      "quick fix",
+      "duct tape",
+      "band aid solution",
+      "patch",
+      "workaround",
+      "hack",
+      "hotfix",
+      "cover up",
+      "temporary solution",
+      "fix it",
+      "seal",
+      "infomercial"
+    ],
     "situazioni": [
       "patching a problem instead of fixing it",
       "a quick fix over a real fix",
@@ -3236,6 +4084,26 @@
       "sky",
       "red",
       "light"
+    ],
+    "scena": [
+      "a white bird bends its head down, takes a deep breath, then screams",
+      "bird yelling with its beak wide open and glowing red light all around",
+      "gull leans back and shouts at the top of its lungs, picture turns red"
+    ],
+    "significato": [
+      "yelling",
+      "screaming",
+      "deep breath",
+      "sing along",
+      "singing loudly",
+      "catchy song",
+      "loud",
+      "can't hold it",
+      "chorus",
+      "karaoke",
+      "all caps",
+      "shout it out",
+      "stuck in head"
     ],
     "situazioni": [
       "screaming a song lyric",
@@ -3331,6 +4199,24 @@
       "comic",
       "speech bubble"
     ],
+    "scena": [
+      "a boss at a meeting table asks for ideas from his team",
+      "two men give ideas, the third guy suggests something and gets thrown out the window",
+      "man in a suit throws an employee out of the office window"
+    ],
+    "significato": [
+      "fired",
+      "thrown out",
+      "good idea rejected",
+      "toxic boss",
+      "brainstorming",
+      "office politics",
+      "truth hurts",
+      "speaking up",
+      "corporate",
+      "suggestion box",
+      "kicked out"
+    ],
     "situazioni": [
       "the sensible idea gets rejected",
       "the only good suggestion gets thrown out",
@@ -3400,6 +4286,24 @@
       "wall",
       "flower"
     ],
+    "scena": [
+      "a man with a mustache laughs holding a glass at dinner",
+      "leonardo dicaprio in a fancy suit and white flower laughs out loud",
+      "guy with a drink throws his head back laughing"
+    ],
+    "significato": [
+      "lol",
+      "laughing",
+      "yeah right",
+      "good one",
+      "you're joking",
+      "hilarious",
+      "mockery",
+      "not believing it",
+      "lmao",
+      "ridiculous",
+      "funny lie"
+    ],
     "situazioni": [
       "laughing at something nobody believes",
       "not believing an obvious lie",
@@ -3463,6 +4367,27 @@
       "wall",
       "street",
       "hand"
+    ],
+    "scena": [
+      "two identical superheroes point at each other in front of a police van",
+      "two guys in the same red and blue spiderman costume accuse one another",
+      "cartoon heroes dressed the same stand face to face, pointing fingers"
+    ],
+    "significato": [
+      "same person",
+      "lookalike",
+      "twins",
+      "doppelganger",
+      "no you",
+      "it was you",
+      "imposter",
+      "hypocrisy",
+      "who did it",
+      "clone",
+      "pot kettle",
+      "coincidence",
+      "matching outfits",
+      "same thing"
     ],
     "situazioni": [
       "two identical things blaming each other",
@@ -3539,6 +4464,27 @@
       "statue",
       "man"
     ],
+    "scena": [
+      "a gray 3d head grabs its face in fear, then relaxes, then freaks out again",
+      "bald mannequin guy holds his head with both hands, scared",
+      "three pictures of a plastic looking man going from stressed to relaxed to stressed"
+    ],
+    "significato": [
+      "anxiety",
+      "oh no",
+      "oh wait",
+      "freaking out",
+      "anxiety attack",
+      "false alarm",
+      "short lived relief",
+      "stress",
+      "mood swing",
+      "terrified",
+      "worrying",
+      "from bad to",
+      "rollercoaster",
+      "false hope"
+    ],
     "situazioni": [
       "relief that turns back into fear",
       "realizing the problem is worse",
@@ -3609,6 +4555,24 @@
       "screen",
       "hand"
     ],
+    "scena": [
+      "an old woman adjusts her glasses and stares at a laptop screen",
+      "grandma with white curly hair looks at a computer, surprised",
+      "elderly lady leans close to the screen with her mouth open"
+    ],
+    "significato": [
+      "boomer",
+      "technology",
+      "internet",
+      "tech illiterate",
+      "first time online",
+      "old people",
+      "facebook",
+      "computer",
+      "surprised",
+      "discovering",
+      "what is this"
+    ],
     "situazioni": [
       "someone not getting technology",
       "an old person online",
@@ -3678,6 +4642,24 @@
       "behind",
       "shirt"
     ],
+    "scena": [
+      "a man smiles happily while a scary wrestler stands right behind him",
+      "aj styles laughing, the undertaker in a hat looming in the smoke",
+      "guy enjoying himself not knowing danger is behind him"
+    ],
+    "significato": [
+      "behind you",
+      "danger",
+      "unaware",
+      "look behind you",
+      "lurking",
+      "creepy",
+      "coming for you",
+      "karma",
+      "surprise",
+      "ambush",
+      "watch out"
+    ],
     "situazioni": [
       "something bad standing right behind you",
       "enjoying yourself before trouble arrives",
@@ -3745,6 +4727,24 @@
       "hair",
       "goosebumps",
       "face"
+    ],
+    "scena": [
+      "someone whispers into an ear, and below the skin gets goosebumps",
+      "close up of lips near an ear and an arm with hair standing up",
+      "two panels: a mouth whispering, then skin with goosebumps"
+    ],
+    "significato": [
+      "goosebumps",
+      "chills",
+      "shivers",
+      "say it again",
+      "music to my ears",
+      "sweet words",
+      "turn on",
+      "dirty talk",
+      "tingles",
+      "whisper",
+      "magic words"
     ],
     "situazioni": [
       "hearing exactly what you wanted",
@@ -3814,6 +4814,24 @@
       "cars",
       "city",
       "buildings"
+    ],
+    "scena": [
+      "a smiling man in a suit says he is something of a scientist himself",
+      "willem dafoe grins on a city street with buildings behind him",
+      "proud guy in a tie smirks with a park and cars behind"
+    ],
+    "significato": [
+      "scientist",
+      "expert",
+      "genius",
+      "smart",
+      "nerd",
+      "experiment",
+      "self proclaimed",
+      "amateur",
+      "know it all",
+      "clever",
+      "science"
     ],
     "situazioni": [
       "feeling smart about something basic",
@@ -3893,6 +4911,24 @@
       "cartoon",
       "cheeks"
     ],
+    "scena": [
+      "pikachu stares with its mouth wide open in shock",
+      "yellow cartoon pokemon with a small open mouth and big eyes",
+      "close up of a surprised pikachu face"
+    ],
+    "significato": [
+      "surprised",
+      "shocked",
+      "who could have seen it coming",
+      "obvious",
+      "consequences",
+      "gasp",
+      "no way",
+      "predictable",
+      "fake surprise",
+      "oh no",
+      "what a surprise"
+    ],
     "situazioni": [
       "being surprised by an obvious consequence",
       "acting shocked at a predictable result",
@@ -3960,6 +4996,25 @@
       "fireworks",
       "party",
       "smile"
+    ],
+    "scena": [
+      "a man in a tuxedo raises a glass of champagne toward you and smiles",
+      "smiling guy with a bowtie lifts his glass, fireworks behind him",
+      "leonardo dicaprio toasting at a fancy party"
+    ],
+    "significato": [
+      "cheers",
+      "toast",
+      "well played",
+      "here's to you",
+      "congrats",
+      "respect",
+      "good taste",
+      "great minds",
+      "salute",
+      "classy",
+      "nicely done",
+      "approval"
     ],
     "situazioni": [
       "raising a glass to someone",
@@ -4030,6 +5085,27 @@
       "school",
       "cap"
     ],
+    "scena": [
+      "kids in a classroom turn around and stare at one boy, smiling and waiting",
+      "the whole class cheers with their arms up while bart simpson sits looking down",
+      "yellow cartoon students and their teacher celebrate around a sad kid at his desk"
+    ],
+    "significato": [
+      "say it",
+      "same old",
+      "predictable",
+      "broken record",
+      "peer pressure",
+      "do the thing",
+      "performing",
+      "cheering",
+      "one trick pony",
+      "routine answer",
+      "here we go",
+      "running gag",
+      "fan service",
+      "on demand"
+    ],
     "situazioni": [
       "making someone repeat their catchphrase",
       "reluctantly saying the predictable thing",
@@ -4096,6 +5172,27 @@
       "jacket",
       "cartoon",
       "wall"
+    ],
+    "scena": [
+      "cartoon guy with orange hair squints his eyes, looking suspicious",
+      "redhead man in a red jacket narrows his eyes like he doesn't trust something",
+      "a ginger dude stares with half closed eyes, thinking hard and not convinced"
+    ],
+    "significato": [
+      "skeptical",
+      "skepticism",
+      "unsure",
+      "uncertain",
+      "hmm",
+      "is this real",
+      "narrow eyes",
+      "sarcasm or not",
+      "distrust",
+      "can't decide",
+      "something's off",
+      "mixed signals",
+      "really?",
+      "dubious"
     ],
     "situazioni": [
       "not sure if serious or joking",
@@ -4173,6 +5270,27 @@
       "globe",
       "stage",
       "tie"
+    ],
+    "scena": [
+      "a man shoots a guy sitting on a couch, then turns around acting confused",
+      "guy with an afro and a gray suit holds a gun on a talk show set",
+      "someone lies dead in an armchair while the shooter looks at the camera, puzzled"
+    ],
+    "significato": [
+      "hypocrisy",
+      "self inflicted",
+      "scapegoat",
+      "shifting blame",
+      "gaslighting",
+      "not my fault",
+      "feigned ignorance",
+      "why would they",
+      "own fault",
+      "shot myself",
+      "finger pointing",
+      "unaccountable",
+      "self sabotage",
+      "you did this"
     ],
     "situazioni": [
       "causing a problem then asking who did it",
@@ -4253,6 +5371,24 @@
       "jacket",
       "hands",
       "dark"
+    ],
+    "scena": [
+      "a bald man in glasses and a suit adjusts his tie and stares coldly",
+      "serious guy in a dark suit looks straight at you",
+      "man with glasses fixing his tie against a dark background"
+    ],
+    "significato": [
+      "not the same",
+      "different",
+      "superior",
+      "on another level",
+      "flex",
+      "humble brag",
+      "unlike you",
+      "class",
+      "better than you",
+      "respect",
+      "cold"
     ],
     "situazioni": [
       "comparing yourself to someone with a twist",
@@ -4336,6 +5472,24 @@
       "fork",
       "grass"
     ],
+    "scena": [
+      "a boy stands where the road splits, one path to a bright castle, one to a dark one",
+      "a kid at a crossroads with a signpost, sun on one side and lightning on the other",
+      "cartoon road forks toward a happy castle and a stormy castle"
+    ],
+    "significato": [
+      "crossroads",
+      "choice",
+      "two options",
+      "good vs evil",
+      "decision",
+      "dilemma",
+      "fork in the road",
+      "which way",
+      "path",
+      "right or wrong",
+      "life choices"
+    ],
     "situazioni": [
       "choosing between a good and a bad option",
       "standing at a crossroads",
@@ -4403,6 +5557,27 @@
       "window",
       "muppet"
     ],
+    "scena": [
+      "a green frog puppet sips a glass of tea by the window",
+      "kermit drinking tea from a clear cup and looking the other way",
+      "frog holding up a cup with a yellow tea bag label, minding himself"
+    ],
+    "significato": [
+      "shady",
+      "sipping tea",
+      "tea",
+      "just saying",
+      "not my problem",
+      "judgy",
+      "petty",
+      "snarky",
+      "side eye",
+      "subtle insult",
+      "passive aggressive",
+      "drama",
+      "i said nothing",
+      "calling out"
+    ],
     "situazioni": [
       "throwing shade at someone",
       "pointing out hypocrisy",
@@ -4461,6 +5636,24 @@
       "hat",
       "comic",
       "crystals"
+    ],
+    "scena": [
+      "a man finds a scroll in a treasure chest in a cave",
+      "he reads the scroll of truth and throws it away angrily",
+      "comic of an explorer with a hat who tosses a paper scroll"
+    ],
+    "significato": [
+      "truth",
+      "denial",
+      "ignorance",
+      "hard truth",
+      "facts",
+      "cognitive dissonance",
+      "reality check",
+      "uncomfortable truth",
+      "nyeh",
+      "throw away",
+      "won't accept"
     ],
     "situazioni": [
       "rejecting a truth you don't want to hear",
@@ -4528,6 +5721,24 @@
       "ears",
       "robe",
       "puppet"
+    ],
+    "scena": [
+      "little green yoda with big ears looks at you",
+      "wise old alien in a brown robe gives advice",
+      "jedi master puppet with wrinkles and pointy ears"
+    ],
+    "significato": [
+      "wisdom",
+      "advice",
+      "wise words",
+      "master",
+      "teacher",
+      "backwards",
+      "jedi",
+      "mentor",
+      "lesson",
+      "do or do not",
+      "the force"
     ],
     "situazioni": [
       "giving wise advice",
@@ -4639,6 +5850,27 @@
       "wall",
       "tattoo"
     ],
+    "scena": [
+      "two men scream at each other in an office and one throws a chair",
+      "angry dad with a white mustache and tattoos yells and points his finger",
+      "a younger guy in a black cap argues with an older biker in a sleeveless shirt"
+    ],
+    "significato": [
+      "heated argument",
+      "yelling",
+      "shouting match",
+      "furious",
+      "father son",
+      "rage",
+      "family fight",
+      "losing temper",
+      "fuming",
+      "disagreement",
+      "quarrel",
+      "code review fight",
+      "outburst",
+      "political debate"
+    ],
     "situazioni": [
       "an argument escalating into a fight",
       "going in circles in a debate",
@@ -4710,6 +5942,24 @@
       "sky",
       "dust"
     ],
+    "scena": [
+      "a man screams into the camera with a tornado behind him",
+      "guy taking a selfie yells while a huge dust storm comes closer",
+      "screaming face in front of a twister in a field"
+    ],
+    "significato": [
+      "here it comes",
+      "incoming",
+      "disaster",
+      "chaos",
+      "storm",
+      "brace yourself",
+      "oh no",
+      "doom",
+      "it's coming",
+      "scream",
+      "deadline"
+    ],
     "situazioni": [
       "trouble approaching fast",
       "screaming at what's coming",
@@ -4774,6 +6024,27 @@
       "chair",
       "eyes",
       "teen"
+    ],
+    "scena": [
+      "a young guy with half-closed eyes grins lazily at the camera",
+      "sleepy looking dude in a black tank top leaning back against a headboard",
+      "man with messy dark hair and red droopy eyes smiling like he's stoned"
+    ],
+    "significato": [
+      "stoned",
+      "baked",
+      "weed",
+      "dumb question",
+      "shower thoughts",
+      "forgetful",
+      "brain fog",
+      "dazed",
+      "duh",
+      "zoned out",
+      "clueless",
+      "brain fart",
+      "marijuana",
+      "slow thinker"
     ],
     "situazioni": [
       "saying something obvious while high",
@@ -4844,6 +6115,27 @@
       "window",
       "collar",
       "ceiling"
+    ],
+    "scena": [
+      "a man in a beige short sleeve shirt and striped tie looks down nervously",
+      "office guy with a short beard leaning forward with a worried, unsure face",
+      "big dude in a brown tie standing in an office, staring at someone off to the side"
+    ],
+    "significato": [
+      "clueless",
+      "no idea",
+      "too late now",
+      "out of loop",
+      "ashamed",
+      "embarrassment",
+      "shy",
+      "stupid question",
+      "don't get it",
+      "pretending to know",
+      "impostor syndrome",
+      "lost",
+      "ignorant",
+      "what is that"
     ],
     "situazioni": [
       "not understanding something everyone else gets",
@@ -4916,6 +6208,27 @@
       "field",
       "tongue"
     ],
+    "scena": [
+      "a woman with long dark hair winks with her mouth wide open",
+      "lady in a black sweater and big brooch necklace doing a huge exaggerated wink",
+      "she scrunches her face and closes one eye while standing outside next to a man"
+    ],
+    "significato": [
+      "wink",
+      "wink wink",
+      "sure i did",
+      "little white lie",
+      "sneaky",
+      "our little secret",
+      "totally",
+      "nudge nudge",
+      "sly",
+      "fibbing",
+      "terms of service",
+      "mischievous",
+      "insincere",
+      "cheeky"
+    ],
     "situazioni": [
       "lying with total confidence",
       "clicking agree without reading",
@@ -4971,6 +6284,27 @@
       "pixels",
       "screen",
       "helmet"
+    ],
+    "scena": [
+      "a pixel art villain with a metal half face stares straight ahead",
+      "cyborg man in a purple cape with a glowing red eye and tall green hair",
+      "old video game bad guy with a robot eye talking in front of an orange sky"
+    ],
+    "significato": [
+      "conquest",
+      "domination",
+      "we won",
+      "pwned",
+      "owned",
+      "broken english",
+      "retro gaming",
+      "world domination",
+      "you lose",
+      "surrender",
+      "invasion",
+      "engrish",
+      "conquered",
+      "classic meme"
     ],
     "situazioni": [
       "declaring total victory over someone",
@@ -5038,6 +6372,26 @@
       "mirror",
       "chest",
       "straw"
+    ],
+    "scena": [
+      "a shirtless guy with a long mullet leans on a red pickup truck",
+      "bearded man chewing on a piece of straw and looking off into the distance",
+      "country dude with no shirt resting his arm on the truck's side mirror"
+    ],
+    "significato": [
+      "tolerance",
+      "acceptance",
+      "lgbt",
+      "equality",
+      "unexpectedly kind",
+      "pleasant surprise",
+      "good intentions",
+      "not racist",
+      "live and let",
+      "backhanded support",
+      "wholesome redneck",
+      "don't judge",
+      "respect"
     ],
     "situazioni": [
       "a surprisingly progressive take from an unexpected person",
@@ -5107,6 +6461,27 @@
       "collar",
       "face",
       "shadow"
+    ],
+    "scena": [
+      "a military officer in a gray uniform and cap glances to the side",
+      "star wars imperial officer standing in a dark room with a serious face",
+      "older man in a gray hat with medals on his chest, looking away calmly"
+    ],
+    "significato": [
+      "outdated",
+      "still works",
+      "old school",
+      "old meme",
+      "nostalgia",
+      "obsolete",
+      "retro",
+      "repost",
+      "it's valid",
+      "good enough",
+      "approved",
+      "ancient",
+      "backwards compatible",
+      "blast from past"
     ],
     "situazioni": [
       "using an old but still working solution",
@@ -5211,6 +6586,27 @@
       "robe",
       "panels"
     ],
+    "scena": [
+      "a boy and girl talk in a grassy field, her smile slowly fades",
+      "she laughs happily, then looks worried while he just stares back at her in silence",
+      "young man with a thin braid smirking at a woman with a flower headband and hair buns"
+    ],
+    "significato": [
+      "right?",
+      "false hope",
+      "naive",
+      "oh no",
+      "worried",
+      "dread",
+      "say something",
+      "broken promise",
+      "ominous silence",
+      "technical debt",
+      "false assumption",
+      "red flag",
+      "misplaced trust",
+      "going to regret"
+    ],
     "situazioni": [
       "assuming someone will do the right thing",
       "realizing a promise will never be kept",
@@ -5280,6 +6676,27 @@
       "window",
       "office"
     ],
+    "scena": [
+      "a cartoon banker in a suit types on his computer behind a desk",
+      "south park man with a blue striped tie staring blankly with big round eyes",
+      "bank guy sitting in a brown chair with his hands on the keyboard, looking sorry"
+    ],
+    "significato": [
+      "broke",
+      "bankrupt",
+      "stock market crash",
+      "crypto crash",
+      "lost everything",
+      "payday",
+      "empty wallet",
+      "bank account",
+      "paycheck",
+      "poof",
+      "disappeared",
+      "gambling",
+      "short lived",
+      "scam"
+    ],
     "situazioni": [
       "money disappearing instantly",
       "losing an investment in seconds",
@@ -5345,6 +6762,27 @@
       "mirror",
       "laughing",
       "cane"
+    ],
+    "scena": [
+      "a group of old men in suits laughing hard with drinks in their hands",
+      "man with white hair and glasses bends over laughing while holding a glass of wine",
+      "politicians standing in a circle at a party, cracking up at a joke"
+    ],
+    "significato": [
+      "laughing",
+      "lol",
+      "hilarious",
+      "rich people laughing",
+      "elites",
+      "blatant lie",
+      "politicians",
+      "empty promises",
+      "good one",
+      "yeah right",
+      "cracking up",
+      "corporate greed",
+      "out of touch",
+      "deceit"
     ],
     "situazioni": [
       "telling a joke that lands perfectly",
@@ -5428,6 +6866,27 @@
       "panels",
       "room"
     ],
+    "scena": [
+      "a woman in an orange top asks two men a question, they answer differently",
+      "one guy says yes with a smile while the other says no with a straight face",
+      "two star trek officers in black and yellow uniforms standing side by side"
+    ],
+    "significato": [
+      "frenemies",
+      "yes and no",
+      "mixed feelings",
+      "friendzone",
+      "unrequited",
+      "denial",
+      "rejected",
+      "complicated relationship",
+      "not friends",
+      "disagreement",
+      "rivalry",
+      "love hate",
+      "hurt feelings",
+      "allies"
+    ],
     "situazioni": [
       "two people disagreeing about their bond",
       "one sided friendship",
@@ -5494,6 +6953,26 @@
       "ice",
       "animals"
     ],
+    "scena": [
+      "a white dog puts its paw on another dog's head in the snow",
+      "fluffy husky patting his friend on the head like he's comforting him",
+      "two wolf-looking dogs sitting on ice, one petting the other, who squints"
+    ],
+    "significato": [
+      "nice try",
+      "good effort",
+      "consolation",
+      "better luck next",
+      "close enough",
+      "e for effort",
+      "not good enough",
+      "fail",
+      "pity",
+      "gold star",
+      "mediocre",
+      "backhanded compliment",
+      "loser"
+    ],
     "situazioni": [
       "consoling someone after a failure",
       "giving a participation trophy",
@@ -5559,6 +7038,26 @@
       "nose",
       "fur"
     ],
+    "scena": [
+      "a gray seal with huge black eyes stares at the camera, looking uncomfortable",
+      "chubby seal pulling its head back, with neck rolls and a tight mouth",
+      "wide-eyed sea animal with long whiskers tilting its head and making an awkward face"
+    ],
+    "significato": [
+      "embarrassed",
+      "embarrassment",
+      "uncomfortable",
+      "awkward silence",
+      "tense",
+      "mortified",
+      "yikes",
+      "uh oh",
+      "speechless",
+      "social anxiety",
+      "caught in act",
+      "second hand embarrassment",
+      "want to disappear"
+    ],
     "situazioni": [
       "sitting through an uncomfortable moment",
       "hearing something you should not have heard",
@@ -5623,6 +7122,27 @@
       "ears",
       "fur",
       "meadow"
+    ],
+    "scena": [
+      "a tiny wolf pup howls at the sky in a field of pink flowers",
+      "cute fluffy cub sitting in the grass with its head up and mouth open",
+      "little gray puppy crying out loud among purple wildflowers"
+    ],
+    "significato": [
+      "rebel",
+      "badass",
+      "living dangerously",
+      "rule breaker",
+      "naughty",
+      "daredevil",
+      "not so tough",
+      "harmless",
+      "bad boy",
+      "thug life",
+      "mischief",
+      "minor crime",
+      "defiant",
+      "yolo"
     ],
     "situazioni": [
       "doing something mildly reckless",
@@ -5693,6 +7213,26 @@
       "plant",
       "shrimp"
     ],
+    "scena": [
+      "a man with a mustache holds up a leftover bone and stares at another guy",
+      "guy in a pink shirt and black jacket showing a chewed rib to a bald man",
+      "two men talking close at night, one waving a meat bone near his face"
+    ],
+    "significato": [
+      "now we're talking",
+      "good start",
+      "cooking",
+      "recipe",
+      "resourceful",
+      "making progress",
+      "looking good",
+      "promising",
+      "leftovers",
+      "from scratch",
+      "perfect combination",
+      "keep going",
+      "on to something"
+    ],
     "situazioni": [
       "something coming together nicely",
       "celebrating a small win in the kitchen",
@@ -5759,6 +7299,26 @@
       "line",
       "kitten",
       "sketch"
+    ],
+    "scena": [
+      "a white cartoon cat taps gently on a table with its little paws",
+      "cat with giant muscular arms smashes the table so hard that it cracks",
+      "simple drawing of a kitty drumming, first with huge buff arms, then softly"
+    ],
+    "significato": [
+      "drumming",
+      "drums",
+      "loud noise",
+      "banging",
+      "smashing keyboard",
+      "button mashing",
+      "annoying sound",
+      "alarm clock",
+      "rhythm",
+      "noisy neighbor",
+      "jamming",
+      "percussion",
+      "can't sleep"
     ],
     "situazioni": [
       "making noise loudly",
@@ -5827,6 +7387,27 @@
       "hills",
       "grass"
     ],
+    "scena": [
+      "an old farmer in denim overalls stands in front of his field, smiling",
+      "heavy man with a cap and plaid shirt squinting proudly in the sun",
+      "farm guy looking off to the side with green crops and hills behind him"
+    ],
+    "significato": [
+      "humble",
+      "modest",
+      "small achievement",
+      "hard work",
+      "small win",
+      "it's something",
+      "good enough",
+      "blue collar",
+      "simple life",
+      "minimum wage",
+      "making a living",
+      "little contribution",
+      "satisfied",
+      "barely productive"
+    ],
     "situazioni": [
       "doing humble unglamorous work",
       "being proud of a small job",
@@ -5889,6 +7470,27 @@
       "acne",
       "face",
       "background"
+    ],
+    "scena": [
+      "a chubby guy with a ponytail and glasses looks down at you smugly",
+      "man with acne and a neckbeard lifting his chin with a grumpy face",
+      "cut out head of a nerdy dude with greasy long hair on a colorful background"
+    ],
+    "significato": [
+      "neckbeard",
+      "incel",
+      "basement",
+      "loser",
+      "delusional",
+      "gamer",
+      "lazy",
+      "unwashed",
+      "internet troll",
+      "know it all",
+      "redditor",
+      "keyboard warrior",
+      "in denial",
+      "m'lady"
     ],
     "situazioni": [
       "bragging about something pathetic",
@@ -5956,6 +7558,24 @@
       "white background",
       "line",
       "poking"
+    ],
+    "scena": [
+      "a stick figure pokes something on the ground with a stick",
+      "simple drawing of a guy bent over poking at something",
+      "line drawing of a figure prodding with a long stick on white"
+    ],
+    "significato": [
+      "do something",
+      "come on",
+      "wake up",
+      "anything",
+      "poke",
+      "nudge",
+      "dead",
+      "still waiting",
+      "move",
+      "respond",
+      "hurry up"
     ],
     "situazioni": [
       "poking something to make it work",
@@ -6031,6 +7651,27 @@
       "tie",
       "shield"
     ],
+    "scena": [
+      "a superhero talks to a bald man with glasses in a crowded elevator",
+      "captain america gets grabbed and choked by a bunch of men in an elevator",
+      "guys in suits all jump on one man and start fighting him"
+    ],
+    "significato": [
+      "dad joke",
+      "corny",
+      "wordplay",
+      "groaner",
+      "cringe joke",
+      "not funny",
+      "outnumbered",
+      "cornered",
+      "ambush",
+      "tough crowd",
+      "beat up",
+      "cheesy",
+      "bad pun",
+      "surrounded"
+    ],
     "situazioni": [
       "telling a bad joke to a crowd",
       "setting up a pun",
@@ -6098,6 +7739,27 @@
       "truck",
       "shovel",
       "cartoon"
+    ],
+    "scena": [
+      "a cartoon superhero in a red cape points his finger up in the air",
+      "south park hero with a big eye on his chest stands with one hand on his hip",
+      "man in yellow and red costume talking while workers and firefighters stand behind him"
+    ],
+    "significato": [
+      "told you so",
+      "should have",
+      "too late",
+      "20/20",
+      "could have",
+      "captain obvious",
+      "know it all",
+      "thanks for nothing",
+      "armchair expert",
+      "lesson learned",
+      "no help",
+      "after the fact",
+      "monday morning quarterback",
+      "blaming"
     ],
     "situazioni": [
       "pointing out the obvious too late",
@@ -6176,6 +7838,24 @@
       "wall",
       "greentext"
     ],
+    "scena": [
+      "a cat stares straight into the camera with wide eyes",
+      "close up of a white and grey cat face looking at you",
+      "a cat peeks into the lens under three empty text lines"
+    ],
+    "significato": [
+      "peek inside",
+      "behind the scenes",
+      "under the hood",
+      "what's in there",
+      "looking closer",
+      "inspecting",
+      "nosy",
+      "curiosity",
+      "investigate",
+      "reveal",
+      "zoom in"
+    ],
     "situazioni": [
       "looking inside something and finding a mess",
       "discovering what's really under the surface",
@@ -6237,6 +7917,27 @@
       "ears",
       "snout",
       "white background"
+    ],
+    "scena": [
+      "a chubby shiba inu dog sits upright with a sad, tired face",
+      "orange dog sitting on its butt with its back legs stuck out",
+      "fat yellowish doggo looking to the side with half-closed eyes on a white background"
+    ],
+    "significato": [
+      "weakling",
+      "coward",
+      "crybaby",
+      "wimp",
+      "loser",
+      "sad dog",
+      "pitiful",
+      "lazy",
+      "scared",
+      "helpless",
+      "famous last words",
+      "insecure",
+      "unmotivated",
+      "feeling small"
     ],
     "situazioni": [
       "being weak and whiny about a task",
@@ -6304,6 +8005,27 @@
       "belly",
       "face"
     ],
+    "scena": [
+      "a fat cartoon man with a ponytail rolls his eyes and holds out his hand",
+      "simpsons character in a tight blue t-shirt looking annoyed and complaining",
+      "yellow guy with a jagged beard making a sarcastic face, palm up"
+    ],
+    "significato": [
+      "critic",
+      "bad review",
+      "hater",
+      "elitist",
+      "snob",
+      "terrible",
+      "worst episode",
+      "disappointed",
+      "purist",
+      "angry fan",
+      "this sucks",
+      "complaining",
+      "know it all",
+      "unimpressed"
+    ],
     "situazioni": [
       "declaring something the worst ever",
       "nitpicking a nerd topic",
@@ -6368,6 +8090,25 @@
       "cartoon",
       "field"
     ],
+    "scena": [
+      "a cartoon rabbit holds out both hands with a hammer and sickle behind him",
+      "bugs bunny gesturing with his arms next to a yellow soviet symbol",
+      "gray bunny standing in front of a red tinted background with a star"
+    ],
+    "significato": [
+      "ours now",
+      "communism",
+      "comrade",
+      "what's yours is mine",
+      "we not me",
+      "soviet",
+      "seize the means",
+      "marxism",
+      "stealing your stuff",
+      "redistribution",
+      "all for one",
+      "no private ownership"
+    ],
     "situazioni": [
       "claiming something as collective property",
       "taking credit for the group",
@@ -6431,6 +8172,26 @@
       "chin",
       "face"
     ],
+    "scena": [
+      "a man in a purple suit and top hat rests his head on his hand, smiling",
+      "willy wonka leaning on his fist and giving a fake interested smirk",
+      "curly haired guy with a big bow tie looking at someone like he's listening"
+    ],
+    "significato": [
+      "patronizing",
+      "oh really",
+      "tell me more",
+      "do go on",
+      "yeah right",
+      "mockery",
+      "smartass",
+      "not impressed",
+      "please enlighten me",
+      "humblebrag",
+      "expert suddenly",
+      "talking down",
+      "mansplaining"
+    ],
     "situazioni": [
       "mocking someone who thinks they're smart",
       "sarcastic fake interest",
@@ -6492,6 +8253,25 @@
       "ears",
       "wood",
       "rock"
+    ],
+    "scena": [
+      "a sad black bear leans on a log and stares at the camera",
+      "little bear with long claws resting its paws on a tree trunk, frowning",
+      "gloomy animal with a pale snout looking guilty, chin over a piece of wood"
+    ],
+    "significato": [
+      "i have to confess",
+      "dirty little secret",
+      "shame",
+      "coming clean",
+      "unpopular truth",
+      "guilty conscience",
+      "get off my chest",
+      "true story",
+      "dark secret",
+      "forgive me",
+      "i lied",
+      "i feel bad"
     ],
     "situazioni": [
       "admitting something shameful",
@@ -6559,6 +8339,26 @@
       "wall",
       "panels",
       "robe"
+    ],
+    "scena": [
+      "an old wizard with a long gray beard looks around in the dark, lost",
+      "gandalf in his pointy hat turning his head next to a glowing staff",
+      "confused bearded man standing in a dark cave trying to figure out where to go"
+    ],
+    "significato": [
+      "i'm lost",
+      "where am i",
+      "amnesia",
+      "can't remember",
+      "memory loss",
+      "old code",
+      "who wrote this",
+      "blackout",
+      "disoriented",
+      "never seen this",
+      "wait what",
+      "forgetful",
+      "blank mind"
     ],
     "situazioni": [
       "being completely lost in a conversation",
@@ -6629,6 +8429,24 @@
       "face",
       "hair"
     ],
+    "scena": [
+      "a woman looks confused while math formulas float around her",
+      "blonde lady thinking hard with triangles and equations over her face",
+      "woman squints while geometry and numbers fill the picture"
+    ],
+    "significato": [
+      "calculating",
+      "math",
+      "doesn't add up",
+      "thinking hard",
+      "trying to figure out",
+      "overthinking",
+      "puzzled",
+      "numbers",
+      "complicated",
+      "what",
+      "hmm"
+    ],
     "situazioni": [
       "trying to understand something complicated",
       "doing mental math",
@@ -6690,6 +8508,26 @@
       "face",
       "mouth",
       "trees"
+    ],
+    "scena": [
+      "a young man with messy brown hair stares with his mouth open, shocked",
+      "guy with shaggy hair looking stunned, like he just realized something",
+      "confused dude in a white shirt and dark vest, frozen with wide eyes"
+    ],
+    "significato": [
+      "mind blown",
+      "whoa",
+      "tinfoil hat",
+      "paranoia",
+      "shower thoughts",
+      "deep thoughts",
+      "epiphany",
+      "sudden realization",
+      "plot twist",
+      "existential question",
+      "high thoughts",
+      "dude what if",
+      "overthinking"
     ],
     "situazioni": [
       "proposing a wild theory",
@@ -6753,6 +8591,26 @@
       "drawing",
       "figure",
       "eye"
+    ],
+    "scena": [
+      "a little cartoon person lies on the floor in a puddle of their own tears",
+      "stick figure lying flat on its back crying, staring up at the ceiling",
+      "simple drawing of a bald white character weeping into a big blue pool"
+    ],
+    "significato": [
+      "heartbroken",
+      "meltdown",
+      "sobbing",
+      "i'm not okay",
+      "rock bottom",
+      "mental breakdown",
+      "devastated",
+      "heartbreak",
+      "can't cope",
+      "tears",
+      "breakup",
+      "leave me here",
+      "i can't anymore"
     ],
     "situazioni": [
       "breaking down over something small",
@@ -6819,6 +8677,26 @@
       "room",
       "shadow",
       "stare"
+    ],
+    "scena": [
+      "a guy with a big bushy beard stares straight at you from the dark",
+      "man in a plaid shirt looking into the camera with wide pale eyes, not smiling",
+      "half of his face is lit up red and the other half is in shadow"
+    ],
+    "significato": [
+      "serial killer",
+      "stalker",
+      "psycho",
+      "sinister",
+      "double meaning",
+      "red flag",
+      "pickup line",
+      "threat",
+      "dark humor",
+      "obsessed",
+      "predator",
+      "online dating",
+      "run away"
     ],
     "situazioni": [
       "saying something sweet that sounds threatening",
@@ -6903,6 +8781,24 @@
       "uniform",
       "factory"
     ],
+    "scena": [
+      "a man changes the number on a days without accidents sign",
+      "cartoon worker in a green uniform flips the counter back to zero",
+      "simpsons character holds a number card in front of a factory sign"
+    ],
+    "significato": [
+      "back to zero",
+      "streak broken",
+      "reset counter",
+      "relapse",
+      "here we go again",
+      "workplace safety",
+      "again",
+      "incident",
+      "record broken",
+      "it happened again",
+      "zero days"
+    ],
     "situazioni": [
       "resetting a streak to zero",
       "a record that just ended",
@@ -6980,6 +8876,26 @@
       "shops",
       "people"
     ],
+    "scena": [
+      "a girl walking with her boyfriend turns around to check out another guy",
+      "woman with long brown hair looking back at a man in a green polo shirt",
+      "the boyfriend in a gray t-shirt holds her and stares at her, annoyed"
+    ],
+    "significato": [
+      "temptation",
+      "unfaithful",
+      "infidelity",
+      "disloyal",
+      "wandering eye",
+      "jealousy",
+      "grass is greener",
+      "checking someone out",
+      "side piece",
+      "betrayal",
+      "better option",
+      "caught looking",
+      "moving on"
+    ],
     "situazioni": [
       "being tempted by something new",
       "abandoning the old thing for the shiny one",
@@ -7043,6 +8959,25 @@
       "anchor",
       "microphone",
       "stage"
+    ],
+    "scena": [
+      "a tv host in a suit yells angrily with his mouth wide open",
+      "news anchor in a dark jacket and blue tie screaming in the studio"
+    ],
+    "significato": [
+      "rage",
+      "screw it",
+      "f it",
+      "tantrum",
+      "meltdown",
+      "no rehearsal",
+      "yolo deploy",
+      "hotfix",
+      "losing it",
+      "just do it",
+      "no more waiting",
+      "wing it",
+      "friday deploy"
     ],
     "situazioni": [
       "losing your temper on camera",
@@ -7110,6 +9045,26 @@
       "ceiling",
       "eyes"
     ],
+    "scena": [
+      "a cartoon guy in a gray suit stares straight ahead with a serious face",
+      "animated man with slick black hair and blue eyes standing in an office",
+      "spy from a cartoon frowning slightly, wearing a white shirt and dark tie"
+    ],
+    "significato": [
+      "i warned you",
+      "told you so",
+      "scolding",
+      "lesson learned",
+      "don't do that",
+      "your own fault",
+      "that's how",
+      "asking for trouble",
+      "bad habits",
+      "nagging",
+      "what did you expect",
+      "careless",
+      "actions have consequences"
+    ],
     "situazioni": [
       "warning about the obvious consequence",
       "pointing out that a bad idea causes a known disaster",
@@ -7172,6 +9127,25 @@
       "wall",
       "face"
     ],
+    "scena": [
+      "a fluffy orange and white dog gives a side look with raised eyebrows",
+      "shiba inu sitting on a couch, glancing sideways at the camera with a little smirk"
+    ],
+    "significato": [
+      "much wow",
+      "very wow",
+      "so amaze",
+      "wow",
+      "good boy",
+      "broken english",
+      "cute",
+      "dogecoin",
+      "wholesome",
+      "impressed",
+      "bitcoin",
+      "goofy",
+      "such amaze"
+    ],
     "situazioni": [
       "being silly about something you barely understand",
       "praising something in broken excited words",
@@ -7228,6 +9202,25 @@
       "simpsons",
       "hat",
       "uniform"
+    ],
+    "scena": [
+      "a bus driver points at a sign with his finger",
+      "cartoon driver in a hat says don't make me tap the sign",
+      "a yellow hand taps a white blank sign"
+    ],
+    "significato": [
+      "tap the sign",
+      "rules",
+      "read the sign",
+      "warning",
+      "obvious",
+      "again",
+      "reminder",
+      "instructions",
+      "faq",
+      "rtfm",
+      "don't make me",
+      "told you"
     ],
     "situazioni": [
       "reminding people of a rule they keep ignoring",
@@ -7291,6 +9284,26 @@
       "stage",
       "flag",
       "podium"
+    ],
+    "scena": [
+      "a blond politician in a suit and red tie shouts into a microphone",
+      "man giving a speech with both hands up, pointing his fingers in the air",
+      "old guy with orange skin talking loudly at a debate, mouth wide open"
+    ],
+    "significato": [
+      "exaggeration",
+      "boasting",
+      "huge",
+      "the best ever",
+      "tremendous",
+      "narcissist",
+      "big ego",
+      "arrogance",
+      "hyperbole",
+      "fake news",
+      "believe me",
+      "nobody does it better",
+      "election"
     ],
     "situazioni": [
       "bragging in the biggest possible terms",
@@ -7356,6 +9369,26 @@
       "hood",
       "wall",
       "panels"
+    ],
+    "scena": [
+      "a guy in an orange puffer jacket turns away and holds his hand up to say no",
+      "then the same man smiles and points his finger, happy with the other one",
+      "bearded rapper in a red coat rejecting one thing and liking another, yellow background"
+    ],
+    "significato": [
+      "nope yep",
+      "this not that",
+      "prefer",
+      "better option",
+      "dislike like",
+      "good vs bad",
+      "rather this",
+      "upgrade",
+      "approve disapprove",
+      "do and don't",
+      "no thanks",
+      "that's better",
+      "hell yeah"
     ],
     "situazioni": [
       "rejecting one option and preferring another",
@@ -7431,6 +9464,27 @@
       "bubbles",
       "arm"
     ],
+    "scena": [
+      "someone is drowning in the sea and sticks a hand out of the water for help",
+      "another hand reaches down but just slaps it a high five",
+      "the person sinks underwater, only the fingertips and some bubbles are left"
+    ],
+    "significato": [
+      "no help",
+      "same here",
+      "same problem",
+      "not helpful",
+      "stack overflow",
+      "sinking",
+      "left to die",
+      "save me",
+      "empty support",
+      "solidarity",
+      "going under",
+      "overwhelmed",
+      "thanks for nothing",
+      "forum replies"
+    ],
     "situazioni": [
       "asking for help and getting nothing useful",
       "someone replying me too instead of helping",
@@ -7493,6 +9547,26 @@
       "houses",
       "garden",
       "woman"
+    ],
+    "scena": [
+      "a baby sits at a pub table next to a big glass of beer",
+      "little kid in a blue sweater with droopy eyes, looking wasted and wobbling",
+      "bald infant with eyes half closed leaning on a wooden table outside, one arm raised"
+    ],
+    "significato": [
+      "hammered",
+      "tipsy",
+      "hangover",
+      "too much alcohol",
+      "party hard",
+      "irresponsible",
+      "hold my beer",
+      "last call",
+      "sloppy",
+      "one more drink",
+      "saturday night",
+      "lightweight",
+      "go home"
     ],
     "situazioni": [
       "acting like a mess and owning it",
@@ -7588,6 +9662,26 @@
       "fruit",
       "wall"
     ],
+    "scena": [
+      "a red furry puppet looks at a pile of white powder next to some fruit",
+      "then he ignores the apples and banana and buries his face in the powder",
+      "red muppet from sesame street snorting a heap of cocaine off a black table"
+    ],
+    "significato": [
+      "addiction",
+      "self destructive",
+      "no self control",
+      "bad habits",
+      "temptation",
+      "relapse",
+      "guilty pleasure",
+      "binge",
+      "terrible choices",
+      "can't resist",
+      "self sabotage",
+      "unhealthy",
+      "drugs"
+    ],
     "situazioni": [
       "picking the harmful option over the healthy one",
       "choosing the worst possible thing on purpose",
@@ -7650,6 +9744,26 @@
       "door",
       "goosebumps",
       "backpack"
+    ],
+    "scena": [
+      "a girl with pigtails shows off three goosebumps books and makes a weird face",
+      "excited teenager with her mouth open and teeth out, holding up books like a fan",
+      "old photo of a nerdy kid in a vest with a colorful bag on her arm"
+    ],
+    "significato": [
+      "omg",
+      "oh my god",
+      "squeal",
+      "geeking out",
+      "hyped",
+      "freaking out",
+      "so excited",
+      "fan girl",
+      "dorky",
+      "overjoyed",
+      "can't contain myself",
+      "geek",
+      "starstruck"
     ],
     "situazioni": [
       "being way too excited about something nerdy",
@@ -7717,6 +9831,26 @@
       "savanna",
       "horizon"
     ],
+    "scena": [
+      "a big lion and his little cub sit on a rock watching the sunrise",
+      "father and son lions seen from behind, looking out over the land under an orange sky",
+      "cartoon dad lion showing his kid the savanna and the river from a cliff"
+    ],
+    "significato": [
+      "off limits",
+      "do not enter",
+      "danger zone",
+      "stay away",
+      "no go zone",
+      "forbidden",
+      "territory",
+      "one day yours",
+      "father son talk",
+      "inheritance",
+      "legacy code",
+      "dark side",
+      "never go there"
+    ],
     "situazioni": [
       "explaining what is in scope and what is not",
       "warning someone away from a forbidden area",
@@ -7779,6 +9913,26 @@
       "curtain",
       "shirt",
       "room"
+    ],
+    "scena": [
+      "a guy smiles big at first, then his smile drops and he looks let down",
+      "black man grinning happily, then staring with a worried and disappointed face",
+      "two pictures of the same person, happy on top and upset below"
+    ],
+    "significato": [
+      "letdown",
+      "false hope",
+      "too good",
+      "got my hopes up",
+      "dreams crushed",
+      "let down",
+      "bait and switch",
+      "catch",
+      "never mind",
+      "bummer",
+      "spoke too soon",
+      "misleading",
+      "fooled again"
     ],
     "situazioni": [
       "excitement turning into disappointment",
@@ -7845,6 +9999,27 @@
       "bald",
       "bridge",
       "wall"
+    ],
+    "scena": [
+      "a bald man in a red uniform covers his face with his hand",
+      "captain picard from star trek sitting in his chair with his head in his hand",
+      "guy holding his forehead with his eyes covered, looking fed up"
+    ],
+    "significato": [
+      "idiot",
+      "smh",
+      "dumb",
+      "seriously",
+      "oh no",
+      "cringe",
+      "why",
+      "stupidity",
+      "are you kidding",
+      "can't believe this",
+      "bruh",
+      "hopeless",
+      "fed up",
+      "unbelievable"
     ],
     "situazioni": [
       "reacting to something stupid",
@@ -7945,6 +10120,26 @@
       "jester",
       "table"
     ],
+    "scena": [
+      "a halloween costume in a plastic bag with an empty white space for the picture",
+      "orange store packaging with a grim reaper logo that says adult size, one size fits most",
+      "a packaged outfit on a hanger lying on a table, with no photo on it"
+    ],
+    "significato": [
+      "halloween",
+      "dress up as",
+      "starter pack",
+      "parody",
+      "satire",
+      "making fun of",
+      "insult",
+      "trick or treat",
+      "burn",
+      "caricature",
+      "deadbeat",
+      "coworker jokes",
+      "october"
+    ],
     "situazioni": [
       "inventing a joke costume for a person or type",
       "mocking someone with a fake product",
@@ -8009,6 +10204,25 @@
       "drawing",
       "head"
     ],
+    "scena": [
+      "a green cartoon frog looks down with big watery eyes, about to cry",
+      "sad frog face with thick brown lips and a blue shirt"
+    ],
+    "significato": [
+      "feels bad",
+      "bummed out",
+      "depressed",
+      "blue",
+      "melancholy",
+      "heartache",
+      "that hurts",
+      "unlucky",
+      "down",
+      "poor me",
+      "sucks",
+      "it is what it is",
+      "gloomy"
+    ],
     "situazioni": [
       "feeling sad about something small",
       "quietly accepting bad news",
@@ -8071,6 +10285,26 @@
       "drawing",
       "shoulder",
       "armpit"
+    ],
+    "scena": [
+      "a bald muscular guy touches his face with both hands and closes his eyes",
+      "line drawing of a shirtless man stroking his smooth cheeks, enjoying it",
+      "black and white cartoon of a buff dude feeling his jaw after a shave"
+    ],
+    "significato": [
+      "satisfaction",
+      "bliss",
+      "relief",
+      "content",
+      "that's the stuff",
+      "pure pleasure",
+      "good vibes",
+      "life is good",
+      "aah yes",
+      "satisfied",
+      "chill",
+      "no regrets",
+      "peaceful"
     ],
     "situazioni": [
       "savoring a small victory",
@@ -8136,6 +10370,26 @@
       "logo",
       "mask"
     ],
+    "scena": [
+      "lego batman stands next to a smiling lego astronaut in a blue space suit",
+      "batman toy gritting his teeth while a happy spaceman grins beside him",
+      "two lego figures side by side in a dark room, looking out"
+    ],
+    "significato": [
+      "nailed it",
+      "too easy",
+      "beginner's luck",
+      "no practice",
+      "flawless",
+      "piece of cake",
+      "success",
+      "got it",
+      "totally meant that",
+      "natural talent",
+      "one shot",
+      "it works",
+      "after many tries"
+    ],
     "situazioni": [
       "nailing something on the first attempt",
       "bragging about an easy success",
@@ -8198,6 +10452,26 @@
       "eyes",
       "forehead",
       "skin"
+    ],
+    "scena": [
+      "a woman cries with her eyes closed and a hand on her forehead",
+      "dark haired girl with tears running down her cheek, holding her head",
+      "close up of a sad lady sobbing in the sunlight"
+    ],
+    "significato": [
+      "spoiled",
+      "entitled",
+      "rich people problems",
+      "champagne problems",
+      "poor me",
+      "crybaby",
+      "drama queen",
+      "not a real problem",
+      "petty",
+      "woe is me",
+      "ungrateful",
+      "life is hard",
+      "self pity"
     ],
     "situazioni": [
       "complaining about something trivial",
@@ -8262,6 +10536,26 @@
       "rageface",
       "glow"
     ],
+    "scena": [
+      "an ugly white face shaped like a potato smiles with sad tired eyes",
+      "lumpy blob head drawn in black and white, grinning crookedly all by itself",
+      "a deformed cartoon guy with wrinkles glowing in the middle of a dark background"
+    ],
+    "significato": [
+      "lonely",
+      "no girlfriend",
+      "no friends",
+      "nobody loves me",
+      "loner",
+      "single life",
+      "unloved",
+      "friendzoned",
+      "left out",
+      "no date",
+      "isolation",
+      "third wheel",
+      "no one texts"
+    ],
     "situazioni": [
       "spending valentines day alone",
       "joking about never finding love",
@@ -8324,6 +10618,25 @@
       "head",
       "mouth",
       "toad"
+    ],
+    "scena": [
+      "a frog head with a wide closed mouth stares out from a green background",
+      "big bullfrog face with bulging eyes, cut out on slices of different greens"
+    ],
+    "significato": [
+      "lazy",
+      "gross",
+      "filthy",
+      "living alone",
+      "no hygiene",
+      "bachelor life",
+      "messy",
+      "dirty laundry",
+      "single guy",
+      "nobody will know",
+      "good enough",
+      "unwashed",
+      "life hack"
     ],
     "situazioni": [
       "admitting a gross lazy habit",
@@ -8388,6 +10701,26 @@
       "shirt",
       "girl",
       "hallway"
+    ],
+    "scena": [
+      "a chubby guy with curly hair laughs and throws his hand up at a party",
+      "young man at a house party shouting with his mouth open, shrugging it off",
+      "jonah hill in superbad standing by a bead curtain, girls with drinks behind him"
+    ],
+    "significato": [
+      "screw me",
+      "not fair",
+      "unfair",
+      "thanks a lot",
+      "just my luck",
+      "hypocrisy",
+      "my needs ignored",
+      "injustice",
+      "figures",
+      "gee thanks",
+      "rigged",
+      "i don't matter",
+      "unappreciated"
     ],
     "situazioni": [
       "getting screwed over and laughing about it",
@@ -8455,6 +10788,26 @@
       "muscles",
       "sky"
     ],
+    "scena": [
+      "a giant red genie flexes his muscles in space, huge and powerful",
+      "then he is squeezed inside a tiny gold lamp, looking cramped and uncomfortable",
+      "two hands hold a magic lamp with the blue genie from aladdin stuck inside"
+    ],
+    "significato": [
+      "underpaid",
+      "untapped potential",
+      "cramped",
+      "tiny space",
+      "low storage",
+      "small apartment",
+      "limitations",
+      "held back",
+      "powerful but limited",
+      "stuck",
+      "confined",
+      "big power small",
+      "bottleneck"
+    ],
     "situazioni": [
       "having huge power but no freedom",
       "being overqualified for a tiny job",
@@ -8511,6 +10864,25 @@
       "shirt",
       "cartoon",
       "grave"
+    ],
+    "scena": [
+      "a genie with a white turban tells a bald guy the three rules for wishes",
+      "the man in the green shirt asks for something and the genie adds a fourth rule",
+      "badly drawn cartoon of two people talking, one in a turban and purple vest"
+    ],
+    "significato": [
+      "three wishes",
+      "one more rule",
+      "workaround",
+      "make a wish",
+      "not allowed",
+      "exception",
+      "technically allowed",
+      "impossible wish",
+      "too clever",
+      "be careful wishing",
+      "cheating the system",
+      "new rule"
     ],
     "situazioni": [
       "finding a loophole in the rules",
@@ -8580,6 +10952,24 @@
       "suit",
       "classroom"
     ],
+    "scena": [
+      "a man in a suit whispers into the ear of george bush",
+      "president listens to bad news with a serious frozen face",
+      "two men in a classroom, one leaning in to whisper"
+    ],
+    "significato": [
+      "bad news",
+      "whisper",
+      "breaking news",
+      "oh no",
+      "it happened again",
+      "secret",
+      "disaster",
+      "serious news",
+      "update",
+      "heads up",
+      "telling the boss"
+    ],
     "situazioni": [
       "hearing that something bad happened again",
       "receiving bad news quietly",
@@ -8644,6 +11034,26 @@
       "speech",
       "wall"
     ],
+    "scena": [
+      "a crow does stand up comedy on a stool in front of a microphone",
+      "someone in the audience boos and heckles the bird while it is on stage",
+      "the black bird sweats nervously and looks through its note cards for another joke"
+    ],
+    "significato": [
+      "flop",
+      "tough crowd",
+      "not funny",
+      "boo",
+      "rejection",
+      "stand up comedy",
+      "harsh critics",
+      "criticism",
+      "nobody laughed",
+      "stage fright",
+      "you suck",
+      "bad reviews",
+      "embarrassed"
+    ],
     "situazioni": [
       "bombing with a joke nobody liked",
       "getting harsh feedback on your work",
@@ -8706,6 +11116,27 @@
       "wall",
       "ear",
       "smile"
+    ],
+    "scena": [
+      "a guy smiles at the camera with a joint hanging from his mouth",
+      "friendly stoner with short hair and stubble grinning, squinting, smoking a cigarette",
+      "man in a blue shirt tilting his head with a relaxed happy face"
+    ],
+    "significato": [
+      "kindness",
+      "thoughtful",
+      "nice guy",
+      "generosity",
+      "thank you",
+      "bro",
+      "true friend",
+      "faith in humanity",
+      "respect",
+      "what a legend",
+      "helpful",
+      "wholesome",
+      "class act",
+      "gratitude"
     ],
     "situazioni": [
       "praising someone unexpectedly decent",
@@ -8785,6 +11216,26 @@
       "crew",
       "cemetery",
       "peace"
+    ],
+    "scena": [
+      "a guy crouches next to a grave, smiling and making a peace sign",
+      "man in a black coat posing for a photo by a tombstone and fresh dirt",
+      "people at a funeral laugh while someone grins and shows two fingers at the headstone"
+    ],
+    "significato": [
+      "rip",
+      "good riddance",
+      "rest in peace",
+      "funeral",
+      "it's dead",
+      "killed it",
+      "outlived",
+      "goodbye",
+      "glad it's gone",
+      "dancing on grave",
+      "canceled",
+      "peace sign",
+      "finally over"
     ],
     "situazioni": [
       "posing cheerfully next to something dead",
@@ -8877,6 +11328,24 @@
       "skeleton",
       "cloak"
     ],
+    "scena": [
+      "the grim reaper knocks on doors in a hallway, blood on the floor",
+      "death with a scythe moves from one door to the next",
+      "skeleton in a black cloak knocking on the last door"
+    ],
+    "significato": [
+      "death",
+      "you're next",
+      "killing off",
+      "obsolete",
+      "extinction",
+      "replaced",
+      "the end",
+      "rip",
+      "doom",
+      "next victim",
+      "dead"
+    ],
     "situazioni": [
       "one thing killing off others in turn",
       "something that's next to go",
@@ -8940,6 +11409,27 @@
       "hand",
       "denim",
       "nose"
+    ],
+    "scena": [
+      "a cat with a permanent frown looks at you, angry and annoyed",
+      "white and brown kitty with blue eyes and a sad mouth, sitting on someone's lap",
+      "unhappy cat face staring at the camera like it hates everything"
+    ],
+    "significato": [
+      "nope",
+      "go away",
+      "hate everything",
+      "leave me alone",
+      "pessimism",
+      "bad mood",
+      "negative",
+      "i hate people",
+      "mondays",
+      "miserable",
+      "buzzkill",
+      "not amused",
+      "antisocial",
+      "good"
     ],
     "situazioni": [
       "shooting down someone's enthusiasm",
@@ -9020,6 +11510,26 @@
       "boots",
       "shore"
     ],
+    "scena": [
+      "an old man crouches on the beach hammering nails into the wet sand",
+      "guy with gray hair and glasses holding a hammer at the edge of the water",
+      "a row of nails sticks out of the shore while the waves come in"
+    ],
+    "significato": [
+      "futile",
+      "waste of time",
+      "useless",
+      "no progress",
+      "going nowhere",
+      "losing battle",
+      "won't work",
+      "ineffective",
+      "pointless effort",
+      "in vain",
+      "never holds",
+      "bad foundation",
+      "wrong tool"
+    ],
     "situazioni": [
       "doing something completely pointless",
       "working hard on a doomed task",
@@ -9084,6 +11594,26 @@
       "chalkboard",
       "shirt",
       "coffee"
+    ],
+    "scena": [
+      "a guy with glasses and a beard crosses his tattooed arms",
+      "young man in a black t-shirt and scarf staring at the camera, not smiling",
+      "bearded dude with colorful tattoos on his arm and chest looking unimpressed"
+    ],
+    "significato": [
+      "pretentious",
+      "elitist",
+      "too cool",
+      "coffee snob",
+      "eye roll",
+      "condescending",
+      "you wouldn't know it",
+      "trendy",
+      "bad service",
+      "judgmental",
+      "indie",
+      "holier than thou",
+      "brooklyn"
     ],
     "situazioni": [
       "being snobby about something mainstream",
@@ -9153,6 +11683,24 @@
       "hallway",
       "lockers"
     ],
+    "scena": [
+      "a grown man in a backwards red cap carries a skateboard in a school hallway",
+      "middle aged guy in a music band shirt and red hoodie pretending to be a teen",
+      "man with a skateboard on his shoulder walks past lockers"
+    ],
+    "significato": [
+      "trying too hard",
+      "cringe",
+      "poser",
+      "undercover",
+      "out of touch",
+      "how do you do",
+      "boomer",
+      "fake cool",
+      "marketing",
+      "pretending to be young",
+      "doesn't fit in"
+    ],
     "situazioni": [
       "trying too hard to look young",
       "a brand pretending to be cool",
@@ -9215,6 +11763,26 @@
       "fur",
       "wall",
       "paws"
+    ],
+    "scena": [
+      "a chubby gray cat opens its mouth and looks up like it's asking for something",
+      "fat grey kitty with orange eyes smiling with its mouth open",
+      "fluffy cat sitting in front of a flowery background, meowing happily"
+    ],
+    "significato": [
+      "can i have",
+      "please",
+      "gimme",
+      "hungry",
+      "i want that",
+      "lolcat",
+      "pretty please",
+      "cute",
+      "may i",
+      "craving",
+      "feed me",
+      "snack time",
+      "lolspeak"
     ],
     "situazioni": [
       "asking for something cutely",
@@ -9279,6 +11847,26 @@
       "sign",
       "stage"
     ],
+    "scena": [
+      "a guy with curly white hair and a goatee yells angrily",
+      "will ferrell shouting with his teeth showing and a yellow ribbon around his neck",
+      "angry man with puffy blond hair and a black jacket with red decorations screaming"
+    ],
+    "significato": [
+      "am i crazy",
+      "losing my mind",
+      "gaslighting",
+      "nobody listens",
+      "makes no sense",
+      "insane",
+      "going crazy",
+      "everyone's wrong",
+      "is it just me",
+      "why is nobody",
+      "infuriating",
+      "can't you see",
+      "madness"
+    ],
     "situazioni": [
       "being the only sane person in the room",
       "nobody else sees the obvious problem",
@@ -9340,6 +11928,25 @@
       "window",
       "smile",
       "eyes"
+    ],
+    "scena": [
+      "an older man with a gray beard smiles while talking to you",
+      "close-up of a grey-haired guy in a dark suit speaking calmly",
+      "old bearded businessman sitting by a window, looking friendly and confident"
+    ],
+    "significato": [
+      "trust me",
+      "satisfaction guaranteed",
+      "you'll love it",
+      "my word",
+      "money back",
+      "mark my words",
+      "no doubt",
+      "salesman",
+      "100 percent",
+      "you have my word",
+      "sales pitch",
+      "assurance"
     ],
     "situazioni": [
       "promising something confidently",
@@ -9405,6 +12012,27 @@
       "printer",
       "collar"
     ],
+    "scena": [
+      "a dog wearing a tie sits at a desk and types on a laptop",
+      "golden retriever with its paws on the keyboard, looking at the computer screen",
+      "happy dog working at an office computer with its tongue out"
+    ],
+    "significato": [
+      "clueless",
+      "impostor syndrome",
+      "fake it",
+      "new job",
+      "winging it",
+      "unqualified",
+      "out of depth",
+      "beginner",
+      "incompetent",
+      "first day",
+      "no clue",
+      "amateur",
+      "just guessing",
+      "newbie"
+    ],
     "situazioni": [
       "faking competence at work",
       "doing a job you were never trained for",
@@ -9467,6 +12095,26 @@
       "face",
       "hands",
       "jacket"
+    ],
+    "scena": [
+      "a man with a mustache in a dark red suit looks shocked",
+      "will ferrell in a burgundy jacket and striped tie, staring sideways with his mouth open",
+      "tv anchorman with a moustache leaning on his arms, looking worried and panicked"
+    ],
+    "significato": [
+      "oops",
+      "big mistake",
+      "bad idea",
+      "what have i done",
+      "oh no",
+      "take it back",
+      "buyer's remorse",
+      "too late",
+      "terrible choice",
+      "impulsive",
+      "why did i",
+      "second thoughts",
+      "changed my mind"
     ],
     "situazioni": [
       "instantly regretting a choice",
@@ -9565,6 +12213,26 @@
       "toy",
       "hands"
     ],
+    "scena": [
+      "a stick figure hands a little round robot ball to another one, who keeps it",
+      "cartoon character in a cap shows a ball with antennas to a bald friend",
+      "simple black and white comic where a little guy holds someone else's thing and frowns"
+    ],
+    "significato": [
+      "plagiarism",
+      "copycat",
+      "stolen work",
+      "repost",
+      "thief",
+      "art theft",
+      "ripoff",
+      "no credit",
+      "copyright",
+      "intellectual property",
+      "ai art",
+      "copy paste",
+      "not yours"
+    ],
     "situazioni": [
       "someone taking credit for your work",
       "a company reposting a creator's content",
@@ -9628,6 +12296,26 @@
       "window",
       "suit",
       "coffee"
+    ],
+    "scena": [
+      "a cat in a suit sits at the table reading the newspaper",
+      "cat dressed like a businessman looking away from his paper, with a coffee cup in front",
+      "serious kitty in a blue jacket having breakfast by the window, thinking"
+    ],
+    "significato": [
+      "treat yourself",
+      "suddenly rich",
+      "feeling fancy",
+      "payday",
+      "big ideas",
+      "splurge",
+      "midlife crisis",
+      "sophisticated",
+      "tax refund",
+      "wealthy",
+      "random thought",
+      "investing",
+      "spend money"
     ],
     "situazioni": [
       "impulse buying after seeing an ad",
@@ -9693,6 +12381,26 @@
       "eyes",
       "light",
       "giant"
+    ],
+    "scena": [
+      "a big man with a huge bushy beard and long messy hair stares ahead, worried",
+      "close-up of the hairy giant from harry potter looking like he said too much",
+      "guy with wild dark curly hair and a thick beard freezing with a blank face"
+    ],
+    "significato": [
+      "oops",
+      "big mouth",
+      "slip of tongue",
+      "tmi",
+      "spoiler",
+      "my bad",
+      "blabbing",
+      "spilled the beans",
+      "forget i said",
+      "leaked",
+      "shut up me",
+      "foot in mouth",
+      "can't keep secrets"
     ],
     "situazioni": [
       "letting a secret slip",
@@ -9761,6 +12469,25 @@
       "card",
       "cartoon"
     ],
+    "scena": [
+      "a cartoon kid in a blue hat looks up hopefully while holding a red book",
+      "south park boy with a yellow pompom hat talking and gazing up at someone",
+      "blond boy looks sideways at his friend, who is begging in the school hallway"
+    ],
+    "significato": [
+      "if only",
+      "just once",
+      "please just",
+      "daydream",
+      "one wish",
+      "yearning",
+      "is that too much",
+      "longing",
+      "make my day",
+      "simple pleasures",
+      "begging",
+      "fingers crossed"
+    ],
     "situazioni": [
       "wishing for something small and specific",
       "dreaming about a modest win",
@@ -9823,6 +12550,26 @@
       "hand",
       "face",
       "shirt"
+    ],
+    "scena": [
+      "a skinny man points two fingers at his own eyes",
+      "thin black guy on a ship making the look at me sign with his hand",
+      "somali pirate staring hard at someone and gesturing at his face"
+    ],
+    "significato": [
+      "i'm the boss",
+      "new boss",
+      "power grab",
+      "promotion",
+      "hijack",
+      "coup",
+      "under new management",
+      "mutiny",
+      "dominance",
+      "my turn",
+      "obey me",
+      "i run this",
+      "home alone"
     ],
     "situazioni": [
       "taking over something",
@@ -9890,6 +12637,25 @@
       "teeth",
       "eyes"
     ],
+    "scena": [
+      "a gray cartoon robot holds a cigar and looks annoyed",
+      "metal robot with big teeth and an antenna smoking a cigar",
+      "robot glancing sideways with half-closed eyes, a lit cigar in his hand"
+    ],
+    "significato": [
+      "screw you guys",
+      "i'll make my own",
+      "don't need you",
+      "fine then",
+      "spite",
+      "i'm out",
+      "kicked out",
+      "rage quit",
+      "forking a project",
+      "better version",
+      "do it myself",
+      "starting over"
+    ],
     "situazioni": [
       "storming off to do it yourself",
       "rejecting a group and going solo",
@@ -9951,6 +12717,26 @@
       "face",
       "sword"
     ],
+    "scena": [
+      "a man with long curly dark hair and a mustache looks at someone with a slight smile",
+      "spanish swordsman from the princess bride tilting his head while talking",
+      "long-haired guy with a thin moustache and brown vest, eyebrows raised, looking doubtful"
+    ],
+    "significato": [
+      "wrong word",
+      "that's not right",
+      "misunderstanding",
+      "incorrect",
+      "misuse",
+      "literally",
+      "vocabulary",
+      "grammar police",
+      "wrong meaning",
+      "you're wrong",
+      "actually",
+      "semantics",
+      "dictionary"
+    ],
     "situazioni": [
       "correcting someone's word choice",
       "pointing out a misused term",
@@ -10011,6 +12797,27 @@
       "eyes",
       "night",
       "animal"
+    ],
+    "scena": [
+      "a black wolf with red eyes opens its mouth wide and shows its fangs",
+      "angry wolf head growling and roaring at the camera",
+      "furious dark wolf baring its sharp teeth on a black and gray background"
+    ],
+    "significato": [
+      "crazy",
+      "psycho",
+      "madman",
+      "unhinged",
+      "yolo",
+      "savage",
+      "maniac",
+      "dangerous",
+      "violent",
+      "ruthless",
+      "no mercy",
+      "aggressive",
+      "go hard",
+      "hold my beer"
     ],
     "situazioni": [
       "doing something reckless on purpose",
@@ -10077,6 +12884,27 @@
       "creature",
       "collar"
     ],
+    "scena": [
+      "an alien with a fish head and huge yellow eyes turns to look sideways",
+      "star wars commander that looks like a squid, wearing a white uniform",
+      "brown and orange fish-faced creature with bulging eyes sitting in a white vest"
+    ],
+    "significato": [
+      "don't do it",
+      "ambush",
+      "suspicious",
+      "watch out",
+      "beware",
+      "red flag",
+      "clickbait",
+      "phishing",
+      "don't click",
+      "trick question",
+      "something's wrong",
+      "fishy",
+      "run",
+      "loaded question"
+    ],
     "situazioni": [
       "warning about an obvious trap",
       "spotting a scam",
@@ -10140,6 +12968,26 @@
       "lasers",
       "lights"
     ],
+    "scena": [
+      "an old man in a suit throws his arms up and shouts with joy",
+      "excited grandpa waving his hands in the air with green laser lights behind him",
+      "white-haired politician with a red striped tie cheering, mouth wide open"
+    ],
+    "significato": [
+      "finally",
+      "omg",
+      "here we go",
+      "it's time",
+      "the day has come",
+      "big news",
+      "freaking out",
+      "can't wait",
+      "oh boy",
+      "this is it",
+      "breaking news",
+      "dream come true",
+      "long wait over"
+    ],
     "situazioni": [
       "hyping something long awaited",
       "the moment finally arriving",
@@ -10201,6 +13049,25 @@
       "scars",
       "face",
       "room"
+    ],
+    "scena": [
+      "a man with white clown makeup and smeared red lipstick gives a dark look",
+      "villain with greenish hair and a purple coat staring from under his eyebrows",
+      "creepy clown with black painted eyes and scars sitting there, frowning"
+    ],
+    "significato": [
+      "easy fix",
+      "just do it",
+      "villain",
+      "mastermind",
+      "ruthless",
+      "drastic measures",
+      "blunt advice",
+      "eliminate the problem",
+      "obvious answer",
+      "no big deal",
+      "world domination",
+      "scheming"
     ],
     "situazioni": [
       "proposing an absurdly simple solution",
@@ -10268,6 +13135,26 @@
       "blinds",
       "easel"
     ],
+    "scena": [
+      "a guy points at a blank whiteboard with a marker, then smiles at the camera",
+      "office worker in a light blue shirt and tie explaining something on a white board",
+      "man showing an empty board, then sitting next to it with a smug little grin"
+    ],
+    "significato": [
+      "unpopular opinion",
+      "psa",
+      "friendly reminder",
+      "change my mind",
+      "life lesson",
+      "words of wisdom",
+      "let me explain",
+      "facts",
+      "listen up",
+      "just saying",
+      "presentation",
+      "wholesome advice",
+      "common sense"
+    ],
     "situazioni": [
       "stating an opinion you stand by",
       "explaining an obvious truth",
@@ -10328,6 +13215,26 @@
       "background",
       "beard",
       "head"
+    ],
+    "scena": [
+      "a bald man in a gray t-shirt talks and gestures with his hands",
+      "guy with a shaved head and stubble tilting his head while explaining something",
+      "apple designer speaking seriously and looking off to the side, white background"
+    ],
+    "significato": [
+      "corporate speak",
+      "buzzwords",
+      "pretentious",
+      "keynote",
+      "overhyped",
+      "new update",
+      "rebranding",
+      "planned obsolescence",
+      "pr spin",
+      "nobody asked",
+      "overpriced",
+      "apple fanboy",
+      "ui change"
     ],
     "situazioni": [
       "announcing a pointless redesign",
@@ -10394,6 +13301,26 @@
       "finger",
       "portrait"
     ],
+    "scena": [
+      "an old painting of a man in a big black hat pointing at you and grinning",
+      "gentleman with a white wig leaning on a cane, pointing his finger at the viewer",
+      "smirking guy in an old-time portrait with a brown coat and lace collar"
+    ],
+    "significato": [
+      "old timey",
+      "archaic",
+      "fancy talk",
+      "shakespearean",
+      "eloquent",
+      "classy insult",
+      "sophisticated",
+      "ye olde",
+      "gentleman",
+      "posh",
+      "paraphrase",
+      "lyrics",
+      "old english"
+    ],
     "situazioni": [
       "saying something modern in fancy old words",
       "translating slang into formal english",
@@ -10455,6 +13382,26 @@
       "portrait",
       "face",
       "photo"
+    ],
+    "scena": [
+      "a skinny teenager with big glasses does a karate pose in a red uniform",
+      "nerdy boy with an orange belt holding up his fists, ready to fight",
+      "old school photo of a kid in martial arts clothes with his giant face behind him"
+    ],
+    "significato": [
+      "wannabe badass",
+      "edgy teen",
+      "rage",
+      "don't mess with me",
+      "payback",
+      "get even",
+      "tough talk",
+      "violent",
+      "short temper",
+      "bully",
+      "hold me back",
+      "edgelord",
+      "anger issues"
     ],
     "situazioni": [
       "overreacting to a small offense",
@@ -10520,6 +13467,26 @@
       "face",
       "palms"
     ],
+    "scena": [
+      "a guy looks at the camera deadpan, then opens his hands like it's obvious",
+      "young black man in a blue italy soccer jacket shrugging with palms up",
+      "tiktok guy with a bored face holding out both hands without saying a word"
+    ],
+    "significato": [
+      "duh",
+      "that easy",
+      "common sense",
+      "no need",
+      "why complicate it",
+      "unimpressed",
+      "speechless",
+      "there you go",
+      "seriously",
+      "overengineered",
+      "unnecessary",
+      "simple fix",
+      "voila"
+    ],
     "situazioni": [
       "pointing out the obvious simple solution",
       "silently judging overcomplicated things",
@@ -10579,6 +13546,26 @@
       "ceiling",
       "room",
       "wall"
+    ],
+    "scena": [
+      "a girl makes a disgusted face, then looks like she might actually like it",
+      "blonde woman tasting something, frowning first and then raising her eyebrows",
+      "lady with her hair tied back grimacing, then turning her head and thinking again"
+    ],
+    "significato": [
+      "mixed feelings",
+      "on the fence",
+      "ew wait",
+      "not bad actually",
+      "indecisive",
+      "conflicted",
+      "second thoughts",
+      "maybe",
+      "love hate",
+      "undecided",
+      "gross then good",
+      "unsure",
+      "ambivalent"
     ],
     "situazioni": [
       "hating something then liking it",
@@ -10644,6 +13631,25 @@
       "apartment",
       "face"
     ],
+    "scena": [
+      "two men talk at a door in a bright red light",
+      "jerry seinfeld squints and makes a face at his neighbor, everything glowing red",
+      "guy lit up in red stands in his apartment, looking stressed and explaining something"
+    ],
+    "significato": [
+      "wtf is that",
+      "what's happening",
+      "nosy",
+      "roommate",
+      "suspicious sounds",
+      "what are you doing",
+      "bright light",
+      "can't sleep",
+      "explain yourself",
+      "concerned",
+      "strange behavior",
+      "seinfeld"
+    ],
     "situazioni": [
       "asking what the noise next door is",
       "walking in on something weird",
@@ -10706,6 +13712,26 @@
       "spikes",
       "head",
       "desert"
+    ],
+    "scena": [
+      "a lizard with its mouth open looks like it's laughing",
+      "spiky orange and white lizard smiling with its tongue showing",
+      "close-up of a horned reptile chuckling with its head up"
+    ],
+    "significato": [
+      "lol",
+      "lmao",
+      "schadenfreude",
+      "hehe",
+      "giggle",
+      "snicker",
+      "cracking up",
+      "dying laughing",
+      "dad joke",
+      "pun",
+      "amused",
+      "haha",
+      "chuckle"
     ],
     "situazioni": [
       "laughing at someone else's misfortune",
@@ -10775,6 +13801,26 @@
       "pipe",
       "glasses"
     ],
+    "scena": [
+      "a guy in a horned viking hat rows a plastic tub through a flooded basement",
+      "man sitting in a laundry basket paddling in dirty water next to the washing machine",
+      "dude with glasses and a blue t-shirt using a broom as an oar, looking fierce"
+    ],
+    "significato": [
+      "expectation vs reality",
+      "worst day ever",
+      "bad advice",
+      "never listening again",
+      "epic fail",
+      "adulting",
+      "flood",
+      "unprepared",
+      "regret this",
+      "not what i expected",
+      "broken promises",
+      "everything went wrong",
+      "ironic"
+    ],
     "situazioni": [
       "a chore going horribly wrong",
       "making the best of a disaster",
@@ -10838,6 +13884,26 @@
       "shoes",
       "hand",
       "sunglasses"
+    ],
+    "scena": [
+      "leonardo dicaprio walks down the street smiling, with one arm swinging in front of him",
+      "happy guy in a green jacket and blue shirt strolling along like he owns the place",
+      "man strutting cheerfully with his head tilted while people stand around behind him"
+    ],
+    "significato": [
+      "impostor syndrome",
+      "fake it",
+      "winging it",
+      "confident idiot",
+      "no clue",
+      "new job",
+      "lost",
+      "swagger",
+      "improvising",
+      "unqualified",
+      "carefree",
+      "first day",
+      "pretending"
     ],
     "situazioni": [
       "walking away confidently while clueless",
@@ -10906,6 +13972,26 @@
       "curls",
       "chest"
     ],
+    "scena": [
+      "a man in a black leather jacket and dark glasses talks seriously in a lab",
+      "jeff goldblum with curly black hair looking up at someone while speaking",
+      "guy dressed all in black sitting under a lamp, scientists in white coats behind him"
+    ],
+    "significato": [
+      "inevitable",
+      "against all odds",
+      "murphy's law",
+      "can't be stopped",
+      "never say never",
+      "evolution",
+      "persistence",
+      "told you so",
+      "resilience",
+      "unexpected survivor",
+      "bound to happen",
+      "adapting",
+      "out of control"
+    ],
     "situazioni": [
       "something happening despite all precautions",
       "nature beating the plan",
@@ -10966,6 +14052,26 @@
       "head",
       "face",
       "street"
+    ],
+    "scena": [
+      "a bald man in small round sunglasses looks down at you",
+      "close-up of a black guy with mirrored glasses and a leather coat, talking seriously",
+      "two people reflected in the dark shades of a man with a shaved head"
+    ],
+    "significato": [
+      "mind blown",
+      "red pill",
+      "wake up",
+      "open your eyes",
+      "you've been lied to",
+      "myth busting",
+      "fun fact",
+      "enlightenment",
+      "conspiracy",
+      "eye opener",
+      "actually",
+      "truth bomb",
+      "believe it or not"
     ],
     "situazioni": [
       "revealing a surprising truth",
@@ -11031,6 +14137,26 @@
       "table",
       "door",
       "wall"
+    ],
+    "scena": [
+      "a bunch of purple grapes with little faces, one of them laughing",
+      "talking cartoon berries hanging together, most look sleepy and one has its mouth open",
+      "south park grapes with wrinkled old faces smiling in a classroom"
+    ],
+    "significato": [
+      "good old days",
+      "throwback",
+      "childhood",
+      "reboot",
+      "sequel",
+      "fan service",
+      "those were days",
+      "back then",
+      "boomer",
+      "reference overload",
+      "rose tinted",
+      "longing",
+      "90s kid"
     ],
     "situazioni": [
       "being nostalgic about the past",
@@ -11098,6 +14224,25 @@
       "mustache",
       "billboard"
     ],
+    "scena": [
+      "will smith in a black suit yelling in front of an old circus billboard",
+      "guy with a mustache shouts at someone, then turns away and mutters something",
+      "angry man in a suit and tie ranting outdoors by a carnival sign"
+    ],
+    "significato": [
+      "stereotype",
+      "racism",
+      "profiling",
+      "don't assume",
+      "judging by appearance",
+      "bias",
+      "hypocrisy",
+      "assumptions",
+      "bad example",
+      "discrimination",
+      "guilty",
+      "race joke"
+    ],
     "situazioni": [
       "making a fair point then undercutting it",
       "calling out a prejudice",
@@ -11163,6 +14308,26 @@
       "certificates",
       "calendar",
       "wall"
+    ],
+    "scena": [
+      "man in a suit screaming with his mouth wide open in an office",
+      "boss guy looks horrified and yells at someone off to the side",
+      "dark haired man in a striped shirt and tie shouting in shock"
+    ],
+    "significato": [
+      "screaming",
+      "worst news ever",
+      "please no",
+      "nightmare",
+      "horrified",
+      "he's back",
+      "freaking out",
+      "make it stop",
+      "anything but that",
+      "hate this",
+      "meltdown",
+      "monday again",
+      "dread"
     ],
     "situazioni": [
       "reacting to terrible news",
@@ -11243,6 +14408,26 @@
       "percentages",
       "face"
     ],
+    "scena": [
+      "crying guy with glasses gritting his teeth on top of a blue bell curve",
+      "dumb smiling face on the left, hooded monk on the right of a graph",
+      "three cartoon heads sitting along an iq score chart, the middle one in tears"
+    ],
+    "significato": [
+      "bell curve",
+      "iq",
+      "keep it simple",
+      "pseudo intellectual",
+      "horseshoe theory",
+      "overcomplicating",
+      "full circle",
+      "dumb vs genius",
+      "know it all",
+      "overengineering",
+      "wisdom",
+      "gatekeeping",
+      "dunning kruger"
+    ],
     "situazioni": [
       "the simple answer being the right one",
       "overthinking what experts and idiots agree on",
@@ -11310,6 +14495,26 @@
       "hand",
       "sweat"
     ],
+    "scena": [
+      "bearded guy drinking milk from a carton with drops all over his beard",
+      "will ferrell squinting in disgust while holding a red and white milk carton",
+      "sweaty messy haired man outside in the sun regrets a sip of milk"
+    ],
+    "significato": [
+      "big mistake",
+      "my bad",
+      "poor decision",
+      "shouldn't have",
+      "instant regret",
+      "heatwave",
+      "sweating",
+      "hindsight",
+      "bad idea",
+      "dehydrated",
+      "what was i thinking",
+      "never again",
+      "lesson learned"
+    ],
     "situazioni": [
       "regretting a decision immediately",
       "admitting you picked wrong",
@@ -11372,6 +14577,26 @@
       "shirt",
       "smoke",
       "lights"
+    ],
+    "scena": [
+      "tiny short man with long black hair and a beard standing on a stage",
+      "shrunken guy in a dark suit stands with his legs apart and arms out",
+      "famous actor squashed to look like a little person, staring straight ahead"
+    ],
+    "significato": [
+      "shy",
+      "out of place",
+      "left hanging",
+      "are we done",
+      "little kid",
+      "patient",
+      "childhood memory",
+      "hurry up",
+      "feeling tiny",
+      "socially awkward",
+      "lurking",
+      "standing alone",
+      "insignificant"
     ],
     "situazioni": [
       "waiting impatiently for your turn to talk",
@@ -11437,6 +14662,26 @@
       "backpack",
       "sign",
       "printer"
+    ],
+    "scena": [
+      "little boy stands next to a microwave with burnt food inside",
+      "kid in a gray polo staring blankly after ruining a cup of noodles",
+      "boy with a red sweater around his waist looking guilty by an open microwave"
+    ],
+    "significato": [
+      "oops",
+      "absent minded",
+      "brain fart",
+      "clumsy",
+      "forgetful",
+      "careless",
+      "my bad",
+      "whoops",
+      "daily annoyance",
+      "little fail",
+      "autopilot",
+      "wrong place",
+      "oversight"
     ],
     "situazioni": [
       "making a small dumb mistake",
@@ -11504,6 +14749,26 @@
       "cups",
       "shelf",
       "cooks"
+    ],
+    "scena": [
+      "angry cook with a mustache raises one finger behind the counter",
+      "chef in a white uniform and neck scarf scolding a customer",
+      "strict man in a restaurant kitchen glaring and pointing his finger up"
+    ],
+    "significato": [
+      "denied",
+      "rejected",
+      "banned",
+      "you're out",
+      "access denied",
+      "none for you",
+      "get out",
+      "next",
+      "no exceptions",
+      "forbidden",
+      "punishment",
+      "gatekeeping",
+      "go away"
     ],
     "situazioni": [
       "denying someone what they want",
@@ -11581,6 +14846,26 @@
       "comic",
       "ears"
     ],
+    "scena": [
+      "dog holding a frisbee in its mouth and refusing to let go",
+      "a hand reaches for the toy and the puppy gets an angry look",
+      "black and white comic of a dog with a disc, three panels, getting closer"
+    ],
+    "significato": [
+      "contradiction",
+      "have it both ways",
+      "mixed signals",
+      "unreasonable",
+      "stubborn",
+      "won't share",
+      "make up mind",
+      "no compromise",
+      "play fetch",
+      "difficult client",
+      "selfish",
+      "can't please",
+      "hypocrisy"
+    ],
     "situazioni": [
       "wanting something but refusing to give it up",
       "asking for a favor with impossible terms",
@@ -11643,6 +14928,26 @@
       "man",
       "rocket",
       "face"
+    ],
+    "scena": [
+      "stick figure flying away with a jetpack on his back",
+      "drawing of a round headed guy with a flat face blasting off, flames behind him",
+      "stickman leaves the place in the air, trailing little puffs of smoke"
+    ],
+    "significato": [
+      "bye",
+      "i'm out",
+      "gtfo",
+      "see ya",
+      "exit",
+      "nope",
+      "leaving work",
+      "peace out",
+      "not my problem",
+      "gotta go",
+      "run away",
+      "quick getaway",
+      "abandon ship"
     ],
     "situazioni": [
       "leaving a conversation abruptly",
@@ -11712,6 +15017,24 @@
       "flag",
       "ceremony"
     ],
+    "scena": [
+      "obama puts a medal around the neck of another obama",
+      "a smiling president receives a medal from himself",
+      "man in a suit places a medal ribbon on a man who looks just like him"
+    ],
+    "significato": [
+      "self congratulation",
+      "pat on the back",
+      "award",
+      "rewarding myself",
+      "well done me",
+      "narcissism",
+      "proud of myself",
+      "self appreciation",
+      "honor",
+      "achievement",
+      "praising yourself"
+    ],
     "situazioni": [
       "rewarding yourself for nothing",
       "being proud of a tiny achievement",
@@ -11780,6 +15103,26 @@
       "shirt",
       "pens"
     ],
+    "scena": [
+      "office worker with thick glasses sitting at his desk, hand on a red stapler",
+      "chubby guy with a mustache staring blankly in a cubicle full of papers",
+      "man in a short sleeve shirt and tie with pens in his pocket looking upset"
+    ],
+    "significato": [
+      "lied to",
+      "where's mine",
+      "let down",
+      "empty promise",
+      "bait and switch",
+      "overlooked",
+      "left out",
+      "passive aggressive",
+      "false advertising",
+      "bad office job",
+      "missing out",
+      "got nothing",
+      "expected more"
+    ],
     "situazioni": [
       "being promised something that never arrived",
       "feeling ignored at work",
@@ -11846,6 +15189,26 @@
       "underwear",
       "snow",
       "badge"
+    ],
+    "scena": [
+      "beaten up man in his underwear getting arrested by the police",
+      "south park dad with a bloody face and pants down stands next to a cop car",
+      "cartoon guy with a black eye held by officers while people watch"
+    ],
+    "significato": [
+      "free country",
+      "my rights",
+      "arrested",
+      "entitled",
+      "murica",
+      "freedom of speech",
+      "tyranny",
+      "drunk dad",
+      "indignant",
+      "land of free",
+      "let me live",
+      "what's illegal",
+      "unfair rules"
     ],
     "situazioni": [
       "mocking someone who claims their freedom is under attack",
@@ -11916,6 +15279,26 @@
       "jars",
       "dishes"
     ],
+    "scena": [
+      "bald man in a dark red shirt talking and holding out his hand",
+      "annoyed dad sitting at the kitchen table arguing with someone",
+      "older guy gestures with an open palm, looking fed up, shelves of dishes behind"
+    ],
+    "significato": [
+      "bring it on",
+      "try me",
+      "game on",
+      "fed up",
+      "come at me",
+      "had enough",
+      "confrontation",
+      "really",
+      "oh it's on",
+      "test me",
+      "pissed off",
+      "want war",
+      "start drama"
+    ],
     "situazioni": [
       "accepting a challenge you did not want",
       "reacting to someone escalating an argument",
@@ -11979,6 +15362,26 @@
       "sweater",
       "poster",
       "bedroom"
+    ],
+    "scena": [
+      "girl with huge wide open eyes smiling creepily at the webcam",
+      "young woman with long brown hair and a blue t-shirt staring without blinking",
+      "crazy looking girlfriend grinning at the camera, photos pinned on the wall behind"
+    ],
+    "significato": [
+      "psycho girlfriend",
+      "crazy ex",
+      "possessive",
+      "stalker",
+      "red flag",
+      "needy",
+      "controlling",
+      "yandere",
+      "creepy stare",
+      "toxic relationship",
+      "watching you",
+      "never let go",
+      "snooping"
     ],
     "situazioni": [
       "being creepily obsessive about someone",
@@ -12116,6 +15519,27 @@
       "villain",
       "rocks"
     ],
+    "scena": [
+      "pink starfish from spongebob being shown his own id card",
+      "masked blue villain in a cave tries to give a wallet back to the starfish",
+      "cartoon bad guy holds out a wallet and the pink one won't take it"
+    ],
+    "significato": [
+      "denial",
+      "stubborn",
+      "cognitive dissonance",
+      "contradiction",
+      "hypocrisy",
+      "facepalm",
+      "so close",
+      "can't reason with",
+      "mental gymnastics",
+      "willful ignorance",
+      "talking to wall",
+      "stupid argument",
+      "gotcha",
+      "moving goalposts"
+    ],
     "situazioni": [
       "refusing to accept obvious logic",
       "arguing in bad faith",
@@ -12182,6 +15606,26 @@
       "field",
       "television",
       "trees"
+    ],
+    "scena": [
+      "old man in a straw hat driving a horse cart and holding a bag of cookies",
+      "cartoon grandpa with small glasses talking on tv with the reins in his hand",
+      "sleepy eyed old guy on a wagon showing off a packet of biscuits"
+    ],
+    "significato": [
+      "back in my day",
+      "good old days",
+      "throwback",
+      "never forget",
+      "those were days",
+      "childhood",
+      "simpler times",
+      "forgotten promise",
+      "receipts",
+      "old school",
+      "long memory",
+      "i remember",
+      "retro"
     ],
     "situazioni": [
       "reminiscing about an old internet thing",
@@ -12293,6 +15737,26 @@
       "panels",
       "shadow"
     ],
+    "scena": [
+      "man in a black turtleneck standing in a dark room by a window",
+      "serious guy staring at something, the camera getting closer in three shots",
+      "michael fassbender looks intensely ahead, his face half in shadow"
+    ],
+    "significato": [
+      "flawless",
+      "chef's kiss",
+      "the best one",
+      "masterpiece",
+      "magneto",
+      "picky",
+      "superior",
+      "favorite",
+      "nothing beats it",
+      "peak",
+      "ideal",
+      "high standards",
+      "the one"
+    ],
     "situazioni": [
       "rejecting options until the right one appears",
       "escalating standards",
@@ -12356,6 +15820,26 @@
       "box",
       "toy",
       "backdrop"
+    ],
+    "scena": [
+      "white furry cat creature sitting on a box with its arms spread out",
+      "weird fluffy doll with human hands and blue eyes looking confused",
+      "hairy white monster with a grumpy cat face shrugging, tail in the air"
+    ],
+    "significato": [
+      "what did i do",
+      "huh",
+      "just woke up",
+      "disoriented",
+      "bewildered",
+      "mom yelling",
+      "groggy",
+      "wait what",
+      "innocent",
+      "shocked",
+      "wrongly accused",
+      "half asleep",
+      "dumbfounded"
     ],
     "situazioni": [
       "reacting to being yelled at out of nowhere",
@@ -12426,6 +15910,26 @@
       "hands",
       "face"
     ],
+    "scena": [
+      "shirtless guy takes off his glasses, then puts them on to see better",
+      "tobey maguire without a shirt holding a pair of black glasses in his bedroom",
+      "young man looking at something with and without his glasses on"
+    ],
+    "significato": [
+      "seeing clearly",
+      "true meaning",
+      "reality check",
+      "euphemism",
+      "what they mean",
+      "read between lines",
+      "subtext",
+      "double standards",
+      "cope",
+      "lying to yourself",
+      "hypocrisy",
+      "clarity",
+      "brutal honesty"
+    ],
     "situazioni": [
       "revealing the real reason behind a noble claim",
       "before and after a reframe",
@@ -12489,6 +15993,26 @@
       "eye",
       "teeth",
       "head"
+    ],
+    "scena": [
+      "green dinosaur thinking with a claw under its chin",
+      "velociraptor head from the side, scratching its jaw and wondering",
+      "drawing of a raptor in deep thought on a green background"
+    ],
+    "significato": [
+      "what if",
+      "makes you think",
+      "paradox",
+      "wordplay",
+      "riddle",
+      "philosophy",
+      "hmm",
+      "wondering",
+      "ponder",
+      "existential",
+      "mind blown",
+      "thought experiment",
+      "random thought"
     ],
     "situazioni": [
       "asking a fake deep question",
@@ -12621,6 +16145,26 @@
       "panels",
       "hair"
     ],
+    "scena": [
+      "blonde woman teaches a guy to repeat words, one piece at a time",
+      "man at the kitchen table listens confused, then smiles proudly at the end",
+      "two friends from friends talking face to face, she explains and he repeats"
+    ],
+    "significato": [
+      "not listening",
+      "so close",
+      "hopeless student",
+      "repeat after me",
+      "can't follow directions",
+      "misunderstanding",
+      "slow learner",
+      "losing patience",
+      "explaining to parents",
+      "facepalm",
+      "miscommunication",
+      "missing the point",
+      "give up"
+    ],
     "situazioni": [
       "someone repeating instructions wrong",
       "teaching that goes nowhere",
@@ -12690,6 +16234,27 @@
       "city",
       "fireescape"
     ],
+    "scena": [
+      "simpsons school principal in a suit thinking with his hand on his chin",
+      "yellow cartoon man wonders for a second, then looks up",
+      "gray haired guy with a pink tie standing outside alone, asking himself something"
+    ],
+    "significato": [
+      "denial",
+      "it's them not me",
+      "self awareness",
+      "ego",
+      "arrogance",
+      "getting old",
+      "kids these days",
+      "generation gap",
+      "delusional",
+      "stubborn boss",
+      "can't be wrong",
+      "blame shifting",
+      "boomer",
+      "no accountability"
+    ],
     "situazioni": [
       "blaming everyone else instead of yourself",
       "refusing to admit you are outdated",
@@ -12753,6 +16318,26 @@
       "corridor",
       "light",
       "face"
+    ],
+    "scena": [
+      "chris pratt looking worried off to the side in a dark room",
+      "guy with a stubble beard frowns while a redhead woman stands behind him",
+      "woman in white with a red bob by the window, serious man up close"
+    ],
+    "significato": [
+      "bad idea",
+      "told you so",
+      "don't do it",
+      "warning",
+      "doubtful",
+      "are you sure",
+      "red flag",
+      "think again",
+      "unwise",
+      "here we go again",
+      "foreshadowing",
+      "what could happen",
+      "history repeating"
     ],
     "situazioni": [
       "reacting to an obviously bad decision",
@@ -12822,6 +16407,26 @@
       "mouth",
       "arm"
     ],
+    "scena": [
+      "pink starfish pushing something away with both hands in front of a crowd",
+      "starfish from spongebob shouts and moves his arms from one side to the other",
+      "cartoon fish people watch shocked while the pink guy explains his plan"
+    ],
+    "significato": [
+      "not my problem",
+      "relocate",
+      "brainstorming",
+      "dumb idea",
+      "genius idea",
+      "nimby",
+      "quick fix",
+      "pass the buck",
+      "sweep under rug",
+      "naive",
+      "just move it",
+      "why don't we",
+      "outsourcing"
+    ],
     "situazioni": [
       "suggesting a useless solution",
       "moving a problem instead of fixing it",
@@ -12884,6 +16489,25 @@
       "pin",
       "president",
       "podium"
+    ],
+    "scena": [
+      "president looking down with his eyes closed and lips pressed together",
+      "black man in a dark suit bows his head in front of an american flag",
+      "politician with short gray hair about to cry, flag pin on his jacket"
+    ],
+    "significato": [
+      "heartbroken",
+      "not angry just disappointed",
+      "tears",
+      "crying",
+      "grief",
+      "letdown",
+      "hurt",
+      "sorrow",
+      "you failed me",
+      "election loss",
+      "lost hope",
+      "dejected"
     ],
     "situazioni": [
       "being disappointed in someone",
@@ -12948,6 +16572,25 @@
       "hair",
       "president"
     ],
+    "scena": [
+      "gray haired president looking down and biting his lips at the microphones",
+      "man in a suit lowers his eyes, ashamed, during a white house speech",
+      "close up of a politician with a sad frown and his eyes almost closed"
+    ],
+    "significato": [
+      "guilty",
+      "ashamed",
+      "busted",
+      "remorse",
+      "apology",
+      "heartbroken",
+      "biting lip",
+      "scandal",
+      "dejected",
+      "crocodile tears",
+      "sorry",
+      "election loss"
+    ],
     "situazioni": [
       "being caught out",
       "regretting a decision",
@@ -13009,6 +16652,25 @@
       "curtain",
       "president",
       "podium"
+    ],
+    "scena": [
+      "president with gray hair pouting and looking down to the side",
+      "older man in a blue tie making a sad face with his mouth turned down",
+      "disappointed politician with a wrinkled forehead, american flag behind him"
+    ],
+    "significato": [
+      "let down",
+      "heartbroken",
+      "dejected",
+      "failure",
+      "my mistake",
+      "sorrow",
+      "upset",
+      "losing",
+      "gloomy",
+      "election loss",
+      "unloved",
+      "feeling down"
     ],
     "situazioni": [
       "reacting to bad news",
@@ -13073,6 +16735,26 @@
       "frame",
       "president"
     ],
+    "scena": [
+      "old man with white hair staring sadly out of a window",
+      "president in a suit and light blue tie looks outside through the glass",
+      "elderly politician standing behind a white door, lonely and serious"
+    ],
+    "significato": [
+      "lonely",
+      "fomo",
+      "excluded",
+      "nostalgia",
+      "staring out window",
+      "melancholy",
+      "missing someone",
+      "abandoned",
+      "miss you",
+      "rainy day",
+      "ignored",
+      "gloomy",
+      "wistful"
+    ],
     "situazioni": [
       "being left out of something",
       "watching from the outside",
@@ -13134,6 +16816,25 @@
       "stars",
       "podium",
       "microphone"
+    ],
+    "scena": [
+      "politician in a gray suit frowning and looking down, about to cry",
+      "man with a pale green tie pouting in front of two american flags",
+      "tanned older guy sticks out his chin and lowers his eyes sadly"
+    ],
+    "significato": [
+      "crying",
+      "tearing up",
+      "emotional",
+      "heartbroken",
+      "weeping",
+      "crybaby",
+      "election loss",
+      "sobbing",
+      "upset",
+      "choked up",
+      "trying not cry",
+      "dejected"
     ],
     "situazioni": [
       "being disappointed by a vote",
@@ -13200,6 +16901,27 @@
       "wall",
       "knife"
     ],
+    "scena": [
+      "chef in sunglasses sprinkling salt from up high with his arm bent",
+      "guy in a tight white t-shirt drops salt down his forearm",
+      "man with slicked back hair and round shades seasoning food with a fancy gesture"
+    ],
+    "significato": [
+      "flair",
+      "flex",
+      "chef's kiss",
+      "cherry on top",
+      "garnish",
+      "salty",
+      "fancy",
+      "stylish",
+      "showoff",
+      "just a pinch",
+      "seasoning",
+      "swag",
+      "nailed it",
+      "perfectionist"
+    ],
     "situazioni": [
       "adding a finishing touch",
       "showing off a small flourish",
@@ -13263,6 +16985,26 @@
       "forest",
       "teeth",
       "paw"
+    ],
+    "scena": [
+      "a brown bear sits up behind a rock with its mouth wide open",
+      "big furry animal looking up at the sky like it's yelling or yawning",
+      "grizzly sitting on the grass between rocks, tongue showing, head tilted back"
+    ],
+    "significato": [
+      "just google it",
+      "sorry not sorry",
+      "as if",
+      "oh really",
+      "snarky",
+      "eye roll",
+      "condescending",
+      "excuse me",
+      "duh",
+      "know it all",
+      "sassy",
+      "not my fault",
+      "passive aggressive"
     ],
     "situazioni": [
       "mocking a dumb question",
@@ -13329,6 +17071,26 @@
       "printer",
       "hair",
       "tie"
+    ],
+    "scena": [
+      "a guy with glasses stares straight at the camera with a dead serious face",
+      "office worker with a middle part and a pale green shirt, not smiling at all",
+      "dwight from the office looking at you with a blank stern look"
+    ],
+    "significato": [
+      "wrong",
+      "incorrect",
+      "actually",
+      "fact check",
+      "know it all",
+      "nitpicking",
+      "well technically",
+      "literal",
+      "debunk",
+      "myth",
+      "mansplaining",
+      "nerd",
+      "no nonsense"
     ],
     "situazioni": [
       "correcting someone confidently",
@@ -13417,6 +17179,27 @@
       "mask",
       "hand"
     ],
+    "scena": [
+      "a blond guy with an orange scarf pulls the ghost mask off a tied up man",
+      "cartoon villain wrapped in ropes gets unmasked and looks angry",
+      "fred from scooby doo holding a white sheet hood, showing who was under it"
+    ],
+    "significato": [
+      "mask off",
+      "busted",
+      "plot twist",
+      "in disguise",
+      "hidden identity",
+      "mystery solved",
+      "caught you",
+      "true colors",
+      "root cause",
+      "impostor",
+      "secretly the same",
+      "knew it",
+      "hypocrisy",
+      "rebranded"
+    ],
     "situazioni": [
       "unmasking the real culprit",
       "revealing the true cause of a bug",
@@ -13477,6 +17260,27 @@
       "model",
       "white",
       "background"
+    ],
+    "scena": [
+      "a pink human brain floating on a plain white background",
+      "close up of a shiny plastic looking brain seen from the side",
+      "just a brain with all its folds, no head and no body"
+    ],
+    "significato": [
+      "insomnia",
+      "can't sleep",
+      "brain fart",
+      "bad memory",
+      "forgetful",
+      "anxiety",
+      "intrusive thoughts",
+      "song stuck",
+      "cringe memories",
+      "exam blank",
+      "self sabotage",
+      "overthinker",
+      "adhd",
+      "useless brain"
     ],
     "situazioni": [
       "forgetting something important",
@@ -13541,6 +17345,27 @@
       "shirt",
       "wall"
     ],
+    "scena": [
+      "a young guy with a sideways brown cap stands in a doorway",
+      "dude in a big fur collar coat and orange shirt looking at the camera",
+      "man with red cheeks, a gold chain and a backwards hat leaning in at the door"
+    ],
+    "significato": [
+      "jerk",
+      "asshole",
+      "douchebag",
+      "mooch",
+      "selfish",
+      "leech",
+      "deadbeat",
+      "bad roommate",
+      "thief",
+      "inconsiderate",
+      "trashy",
+      "fake friend",
+      "owes me money",
+      "user"
+    ],
     "situazioni": [
       "being a bad friend",
       "taking advantage of hospitality",
@@ -13603,6 +17428,27 @@
       "snow",
       "eyes",
       "face"
+    ],
+    "scena": [
+      "a seal smiles with its eyes closed, looking happy and pleased",
+      "close up of a chubby grey animal face with long whiskers and a content grin",
+      "cute seal lifting its chin and squinting like it's really satisfied"
+    ],
+    "significato": [
+      "nice",
+      "satisfied",
+      "well done",
+      "thumbs up",
+      "good job",
+      "success",
+      "awesome",
+      "pleased",
+      "that feeling when",
+      "simple pleasures",
+      "feels good",
+      "perfect",
+      "approved",
+      "relief"
     ],
     "situazioni": [
       "approving of something",
@@ -13669,6 +17515,26 @@
       "whiskers",
       "pup",
       "face"
+    ],
+    "scena": [
+      "a baby seal peeks out of a wicker basket with big sad eyes",
+      "cute spotted animal hiding in a picnic basket, looking worried",
+      "little seal resting its chin on the edge of a basket under the half open lid"
+    ],
+    "significato": [
+      "i'm dead",
+      "screwed",
+      "busted",
+      "doomed",
+      "oh no",
+      "mom's mad",
+      "grounded",
+      "guilty",
+      "it's over",
+      "about to die",
+      "nervous",
+      "no escape",
+      "accidental slip"
     ],
     "situazioni": [
       "knowing you are in trouble",
@@ -13740,6 +17606,26 @@
       "chair",
       "roof"
     ],
+    "scena": [
+      "a big guy in a flowery hawaiian shirt shouts and points behind him",
+      "two men at an outdoor restaurant table, one yelling, the other in a straw hat and sunglasses",
+      "man with glasses waving his arm and making a scene while his friend in red sits stiff"
+    ],
+    "significato": [
+      "who cares",
+      "so what",
+      "don't care",
+      "big deal",
+      "indifference",
+      "irrelevant",
+      "unimportant",
+      "apathy",
+      "not special",
+      "overrated secret",
+      "no one asked",
+      "paranoid",
+      "get over it"
+    ],
     "situazioni": [
       "pointing out that nobody is paying attention",
       "blowing someone's cover loudly",
@@ -13807,6 +17693,27 @@
       "cartoon",
       "hair"
     ],
+    "scena": [
+      "an angry cartoon guy with orange hair holds out a fistful of cash",
+      "fry from futurama yelling and shoving dollar bills at someone",
+      "man in a red jacket waving a wad of green banknotes with his mouth open"
+    ],
+    "significato": [
+      "impulse buy",
+      "must have",
+      "take my cash",
+      "need this",
+      "shopping",
+      "preorder",
+      "instant buy",
+      "worth it",
+      "sale",
+      "want it now",
+      "consumerism",
+      "great idea",
+      "broke but buying",
+      "black friday"
+    ],
     "situazioni": [
       "wanting to buy something immediately",
       "reacting to a product announcement",
@@ -13869,6 +17776,25 @@
       "scales",
       "ground",
       "dirt"
+    ],
+    "scena": [
+      "a thin green snake stares straight at the camera with narrowed eyes",
+      "snake lifting its head up and squinting like it doesn't believe you",
+      "bright green reptile with a long neck and a grumpy, unimpressed face"
+    ],
+    "significato": [
+      "skeptical",
+      "yeah right",
+      "i don't believe you",
+      "sounds fake",
+      "distrust",
+      "press x to doubt",
+      "sus",
+      "hmm really",
+      "are you sure",
+      "unconvinced",
+      "wary",
+      "fishy"
     ],
     "situazioni": [
       "doubting what someone just said",
@@ -13935,6 +17861,26 @@
       "hair",
       "yard"
     ],
+    "scena": [
+      "a little african boy gives a woman a doubtful side look",
+      "small kid in a striped shirt holding his hands together, one eyebrow raised",
+      "lady with sunglasses on her head crouches and looks at a child who isn't convinced"
+    ],
+    "significato": [
+      "so you're telling me",
+      "disbelief",
+      "skeptical",
+      "first world problems",
+      "check your privilege",
+      "entitled",
+      "ungrateful",
+      "out of touch",
+      "you have it easy",
+      "wasteful",
+      "rich people problems",
+      "poverty",
+      "let me get this straight"
+    ],
     "situazioni": [
       "hearing a first world problem",
       "reacting to someone complaining about nothing",
@@ -14000,6 +17946,25 @@
       "blonde",
       "hair"
     ],
+    "scena": [
+      "a man with curly bleached hair holds a white poodle and talks with his mouth open",
+      "woman in red leather with black bangs pouting next to a guy with a little dog",
+      "flashy couple in shiny red outfits sitting in the front row at a fashion show"
+    ],
+    "significato": [
+      "trendy",
+      "popular",
+      "hype",
+      "viral",
+      "all the rage",
+      "fashionable",
+      "in style",
+      "everyone's doing it",
+      "bandwagon",
+      "latest craze",
+      "buzzword",
+      "flavor of the month"
+    ],
     "situazioni": [
       "saying something is trendy right now",
       "hyping a fad",
@@ -14061,6 +18026,25 @@
       "porch",
       "grass",
       "face"
+    ],
+    "scena": [
+      "a guy in a camouflage bucket hat talks with a sweaty, tired face",
+      "man with stubble and a camo fishing hat looking off to the side while speaking",
+      "scruffy dude in a grey t-shirt standing outside near a door and some trees"
+    ],
+    "significato": [
+      "at least",
+      "look on bright side",
+      "could be worse",
+      "small wins",
+      "optimism",
+      "count your blessings",
+      "humble brag",
+      "i'll take it",
+      "better than nothing",
+      "minor perk",
+      "content",
+      "grateful"
     ],
     "situazioni": [
       "finding one small upside in a bad situation",
@@ -14133,6 +18117,26 @@
       "fans",
       "counter"
     ],
+    "scena": [
+      "a packed bar full of people watching a giant green screen on the wall",
+      "huge crowd of football fans standing in a pub, looking up at the big tv",
+      "lots of people crammed by the counter while bartenders work under england flags"
+    ],
+    "significato": [
+      "we did it",
+      "victory",
+      "goal",
+      "hell yeah",
+      "hooray",
+      "let's go",
+      "euphoria",
+      "we won",
+      "ecstatic",
+      "party",
+      "triumph",
+      "crowd goes wild",
+      "finally works"
+    ],
     "situazioni": [
       "celebrating a win together",
       "the whole team cheering at once",
@@ -14195,6 +18199,25 @@
       "beak",
       "split"
     ],
+    "scena": [
+      "a penguin cut in half, red background on top and blue on the bottom",
+      "top half of the penguin faces right, the legs walk to the left",
+      "black and white bird walking, split between a red half and a blue half"
+    ],
+    "significato": [
+      "spoke too soon",
+      "blew it",
+      "so close",
+      "epic fail",
+      "smooth then not",
+      "ruined it",
+      "downhill fast",
+      "humiliation",
+      "fumbled",
+      "good then bad",
+      "choked",
+      "killed the vibe"
+    ],
     "situazioni": [
       "starting great and then ruining it",
       "a win that turns into embarrassment",
@@ -14254,6 +18277,25 @@
       "wings",
       "beak",
       "rays"
+    ],
+    "scena": [
+      "a penguin walks to the right on a bright red background",
+      "black and white bird strutting with one wing stretched out behind it",
+      "single penguin taking a step, with red triangles all around it"
+    ],
+    "significato": [
+      "nailed it",
+      "social win",
+      "smooth",
+      "like a boss",
+      "confidence",
+      "charming",
+      "life of the party",
+      "popular",
+      "made them laugh",
+      "socially skilled",
+      "good impression",
+      "played it cool"
     ],
     "situazioni": [
       "nailing a social moment",
@@ -14316,6 +18358,25 @@
       "beak",
       "split"
     ],
+    "scena": [
+      "a penguin cut in half, blue background on top and red on the bottom",
+      "upper half of the penguin looks left, the feet walk to the right",
+      "black and white bird walking, split between a blue half and a red half"
+    ],
+    "significato": [
+      "nice save",
+      "lucky accident",
+      "saved it",
+      "happy accident",
+      "blessing in disguise",
+      "unexpected win",
+      "bad then good",
+      "turned out fine",
+      "phew",
+      "worked out anyway",
+      "recovered",
+      "dumb luck"
+    ],
     "situazioni": [
       "an embarrassing move that turns out great",
       "accidentally doing the right thing",
@@ -14376,6 +18437,26 @@
       "beak",
       "rays"
     ],
+    "scena": [
+      "a penguin walks to the left on a plain blue background",
+      "black and white bird taking a clumsy step with one wing sticking out behind",
+      "lone penguin seen from the side, with blue triangles all around it"
+    ],
+    "significato": [
+      "introvert",
+      "shy",
+      "cringe",
+      "embarrassed",
+      "social fail",
+      "said something dumb",
+      "you too waiter",
+      "no social skills",
+      "humiliated",
+      "foot in mouth",
+      "uncomfortable silence",
+      "mortified",
+      "nervous around people"
+    ],
     "situazioni": [
       "embarrassing yourself in public",
       "failing at basic small talk",
@@ -14430,6 +18511,24 @@
       "page",
       "cartoon",
       "hand"
+    ],
+    "scena": [
+      "spongebob reads a piece of paper and then sets it on fire",
+      "spongebob holds a sheet of paper while it burns with flames",
+      "four panels: a hand gives spongebob a paper, he reads it, he burns it"
+    ],
+    "significato": [
+      "burn it",
+      "nope",
+      "hard pass",
+      "rejected",
+      "denied",
+      "trash",
+      "destroy evidence",
+      "not reading that",
+      "throw away",
+      "refuse",
+      "delete"
     ],
     "situazioni": [
       "reading something and destroying it",
@@ -14497,6 +18596,24 @@
       "fun",
       "outside"
     ],
+    "scena": [
+      "squidward looks sadly through the blinds of a window",
+      "spongebob and patrick play outside while squidward watches",
+      "a cartoon squid peeks out the window at his friends having fun"
+    ],
+    "significato": [
+      "fomo",
+      "jealous",
+      "left out",
+      "stuck at work",
+      "watching others",
+      "lonely",
+      "envy",
+      "wish i was there",
+      "outside",
+      "grounded",
+      "spying"
+    ],
     "situazioni": [
       "watching others have fun while you work",
       "stuck inside while everyone plays",
@@ -14560,6 +18677,26 @@
       "head",
       "mannequin",
       "board"
+    ],
+    "scena": [
+      "a bald mannequin head in a suit stands with arms crossed in front of a stock chart",
+      "fake 3d businessman with a blue tie next to a big orange arrow going up",
+      "grey faced dummy man posing in front of blue market numbers"
+    ],
+    "significato": [
+      "stocks",
+      "making money",
+      "investing",
+      "crypto",
+      "get rich",
+      "big brain",
+      "easy money",
+      "bad investment",
+      "stock market",
+      "line goes up",
+      "gains",
+      "finance",
+      "economics"
     ],
     "situazioni": [
       "celebrating a dumb financial decision",
@@ -14673,6 +18810,25 @@
       "hands",
       "sponge"
     ],
+    "scena": [
+      "a pink starfish raises his arms and scares squidward, who looks down annoyed",
+      "spongebob screams and throws his hands in the air in the last panel",
+      "three cartoon characters talking in front of a blue curtain, six panels"
+    ],
+    "significato": [
+      "not helping",
+      "you're making it worse",
+      "that's not true",
+      "wrong definition",
+      "misunderstanding",
+      "phobia",
+      "fake facts",
+      "knock it off",
+      "please stop talking",
+      "dumb friend",
+      "clueless",
+      "nonsense explanation"
+    ],
     "situazioni": [
       "someone explaining something completely wrong",
       "confidently spreading misinformation",
@@ -14737,6 +18893,25 @@
       "studio",
       "collar",
       "interview"
+    ],
+    "scena": [
+      "a man in a beige suit and red tie looks straight at the camera, very serious",
+      "black guy with short hair giving a stern look in an old blurry tv ad",
+      "man sitting for a portrait in front of a cloudy grey blue backdrop"
+    ],
+    "significato": [
+      "seek help",
+      "you need therapy",
+      "you have a problem",
+      "just stop",
+      "intervention",
+      "knock it off",
+      "that's not healthy",
+      "rehab",
+      "unhinged",
+      "touch grass",
+      "get a life",
+      "what's wrong with you"
     ],
     "situazioni": [
       "telling someone to quit a bad habit",
@@ -14803,6 +18978,25 @@
       "blonde",
       "pompom"
     ],
+    "scena": [
+      "a blonde girl in a santa hat talks with an annoyed look",
+      "regina george from mean girls in a red christmas hat, staring someone down",
+      "young woman with long straight hair and hoop earrings, someone's hand on her shoulder"
+    ],
+    "significato": [
+      "not gonna happen",
+      "nobody says that",
+      "give it up",
+      "forced meme",
+      "lost cause",
+      "mean girls",
+      "trying too hard",
+      "no one cares",
+      "let it go",
+      "never gonna work",
+      "flop",
+      "forced slang"
+    ],
     "situazioni": [
       "telling someone their idea will never catch on",
       "shutting down a bad trend",
@@ -14866,6 +19060,26 @@
       "face",
       "hand",
       "background"
+    ],
+    "scena": [
+      "a baby clenches his fist and makes a tough, determined face",
+      "toddler in a green and white shirt holding up a handful of sand",
+      "little kid pressing his lips together and pumping his fist like he won"
+    ],
+    "significato": [
+      "nailed it",
+      "victory",
+      "hell yeah",
+      "yes",
+      "score",
+      "i did it",
+      "lucky",
+      "triumph",
+      "winning",
+      "good news",
+      "fist pump",
+      "achievement",
+      "got away with it"
     ],
     "situazioni": [
       "small unexpected win",
@@ -14932,6 +19146,25 @@
       "girl",
       "eyes"
     ],
+    "scena": [
+      "a guy in the middle of a packed party freezes with wide open eyes",
+      "young man with messy hair staring into space, shocked, while everyone around him dances",
+      "sweaty dude in a white t-shirt looks stunned in a crowd at a club"
+    ],
+    "significato": [
+      "wait a minute",
+      "mind blown",
+      "realization",
+      "oh no",
+      "it all makes sense",
+      "just realized",
+      "shower thought",
+      "holy shit",
+      "revelation",
+      "deep thoughts",
+      "eureka",
+      "enlightenment"
+    ],
     "situazioni": [
       "realizing something terrible mid-activity",
       "sudden uncomfortable realization",
@@ -14997,6 +19230,25 @@
       "jacket",
       "child",
       "slope"
+    ],
+    "scena": [
+      "a cartoon man in a red instructor jacket stands on the snow holding ski poles",
+      "south park guy with a blue headband and brown hair talking on a ski slope",
+      "ski teacher looking straight ahead, with kids and an alien skiing behind him"
+    ],
+    "significato": [
+      "bad time",
+      "don't do it",
+      "bad idea",
+      "i warned you",
+      "big mistake",
+      "you'll regret it",
+      "rookie mistake",
+      "told you so",
+      "warning",
+      "consequences",
+      "beginner advice",
+      "good luck with that"
     ],
     "situazioni": [
       "warning someone about consequences",
@@ -15067,6 +19319,24 @@
       "flowers",
       "cardigan"
     ],
+    "scena": [
+      "a young woman helps an old lady with a walker in the garden",
+      "smiling grandma in a pink cardigan being walked away by a girl in blue",
+      "girl gently guides an elderly woman holding a walker"
+    ],
+    "significato": [
+      "ok boomer",
+      "outdated",
+      "old fashioned",
+      "back in my day",
+      "out of touch",
+      "confused elder",
+      "patronizing",
+      "humoring",
+      "senile",
+      "old news",
+      "boomer take"
+    ],
     "situazioni": [
       "dismissing an outdated opinion",
       "humoring someone who talks about the old days",
@@ -15134,6 +19404,26 @@
       "sidewalk",
       "face"
     ],
+    "scena": [
+      "a woman with a headscarf talks to the tv news with a pained face",
+      "black lady in a colorful tank top being interviewed on the street",
+      "woman wearing a bandana grimaces and shows her teeth in front of a brick wall"
+    ],
+    "significato": [
+      "no time",
+      "busy",
+      "not my problem",
+      "can't be bothered",
+      "skip",
+      "hard pass",
+      "too long",
+      "waste of time",
+      "hell no",
+      "don't care",
+      "in a hurry",
+      "impatient",
+      "nope"
+    ],
     "situazioni": [
       "refusing to deal with nonsense",
       "being too busy for drama",
@@ -15199,6 +19489,26 @@
       "shirt",
       "ceiling",
       "desk"
+    ],
+    "scena": [
+      "a boss with glasses and suspenders stands in the office holding a coffee mug",
+      "man in a blue shirt and yellow tie talking with one hand on his hip",
+      "office manager leaning by the cubicles with a cup, speaking to an employee"
+    ],
+    "significato": [
+      "annoying boss",
+      "work on saturday",
+      "office life",
+      "coworker",
+      "overtime",
+      "please and thanks",
+      "tps reports",
+      "hate my job",
+      "weekend work",
+      "manager",
+      "if you could",
+      "email etiquette",
+      "deadline"
     ],
     "situazioni": [
       "passive aggressive request at work",
@@ -15266,6 +19576,25 @@
       "chair",
       "wall"
     ],
+    "scena": [
+      "an older man with a grey beard sits at a table next to a green beer bottle",
+      "classy bearded guy in a dark jacket leaning on his elbow with a slight smile",
+      "silver haired gentleman looking at the camera with confidence, beer in front of him"
+    ],
+    "significato": [
+      "i don't always",
+      "humble brag",
+      "classy",
+      "sophisticated",
+      "suave",
+      "badass",
+      "show off",
+      "when i do",
+      "manly",
+      "legend",
+      "drinking",
+      "like a boss"
+    ],
     "situazioni": [
       "bragging with false modesty",
       "rare but memorable behavior",
@@ -15331,6 +19660,26 @@
       "tie",
       "curtain",
       "stage"
+    ],
+    "scena": [
+      "a man with a big white beard and black gloves raises his fist while shouting",
+      "old black guy with glasses and a wild mustache giving an angry speech",
+      "man in a dark suit holding one hand up in front of a blue curtain"
+    ],
+    "significato": [
+      "too expensive",
+      "housing crisis",
+      "inflation",
+      "cost of living",
+      "can't afford it",
+      "landlord",
+      "broke",
+      "overpriced",
+      "bills",
+      "outrage",
+      "ripoff",
+      "politics",
+      "moving out"
     ],
     "situazioni": [
       "complaining about prices",
@@ -15400,6 +19749,24 @@
       "seat",
       "speech bubble"
     ],
+    "scena": [
+      "the rock drives a car and asks the girl next to him a question",
+      "a girl in the passenger seat answers and he turns to look at her shocked",
+      "three panels of a man driving with a worried face"
+    ],
+    "significato": [
+      "red flag",
+      "wait what",
+      "concerning answer",
+      "awkward silence",
+      "creepy answer",
+      "unexpected reply",
+      "alarming",
+      "shocked",
+      "side eye",
+      "uh oh",
+      "conversation"
+    ],
     "situazioni": [
       "hearing an alarming answer",
       "a reply that makes you worried",
@@ -15463,6 +19830,25 @@
       "grass",
       "finger",
       "shirt"
+    ],
+    "scena": [
+      "homer simpson kneels down and points his finger while talking to bart",
+      "sad cartoon boy looks down at the ground, then his dad cheers him up",
+      "father with a hand on his son's shoulder on the sidewalk under a pink sky"
+    ],
+    "significato": [
+      "could be worse",
+      "worse to come",
+      "pessimism",
+      "buckle up",
+      "just wait",
+      "only the beginning",
+      "brutal honesty",
+      "not comforting",
+      "reality check",
+      "hard truth",
+      "growing up",
+      "harsh"
     ],
     "situazioni": [
       "telling someone it gets worse",
@@ -15530,6 +19916,25 @@
       "sky",
       "water"
     ],
+    "scena": [
+      "a hand holds up a small shark on the beach like a trophy",
+      "little grey fish with a pointy nose and annoyed green eyes giving a side look",
+      "someone grabbing a baby shark by the body with ocean waves behind"
+    ],
+    "significato": [
+      "bullshit",
+      "liar",
+      "i call bs",
+      "not true",
+      "lies",
+      "bad pun",
+      "wordplay",
+      "busted",
+      "that's crap",
+      "dad joke",
+      "fake news",
+      "yeah right"
+    ],
     "situazioni": [
       "calling out an obvious lie",
       "reacting to nonsense",
@@ -15596,6 +20001,26 @@
       "mouth",
       "armor"
     ],
+    "scena": [
+      "a bearded warrior in a red cape screams with his mouth wide open",
+      "angry shirtless soldier yelling and swinging a sword on a battlefield",
+      "man shouting in rage with dead bodies and arrows all over the ground behind him"
+    ],
+    "significato": [
+      "madness",
+      "battle cry",
+      "epic",
+      "rage",
+      "war",
+      "insane",
+      "yelling",
+      "fight me",
+      "300",
+      "defiance",
+      "no mercy",
+      "go to war",
+      "get out"
+    ],
     "situazioni": [
       "declaring something dramatically",
       "shouting an announcement",
@@ -15656,6 +20081,25 @@
       "cars",
       "manhole",
       "buildings"
+    ],
+    "scena": [
+      "two old men in red shirts hold up a big banner on the sidewalk",
+      "a couple of guys with caps and sunglasses standing on a street corner with a huge sign",
+      "people showing a mostly blank white poster with a black strip at the bottom"
+    ],
+    "significato": [
+      "change is scary",
+      "too hard",
+      "i don't understand",
+      "fear mongering",
+      "simple solution rejected",
+      "reactionary",
+      "stubborn",
+      "politics",
+      "too much effort",
+      "afraid of change",
+      "conservative",
+      "scare tactics"
     ],
     "situazioni": [
       "calling something needlessly complicated",
@@ -15725,6 +20169,24 @@
       "crash",
       "desert"
     ],
+    "scena": [
+      "a train speeds toward a yellow school bus on the tracks",
+      "the train smashes into the bus and breaks it apart",
+      "two pictures: a school bus stopped on the rails, then the crash"
+    ],
+    "significato": [
+      "crash",
+      "destroyed",
+      "wrecked",
+      "collision",
+      "obliterated",
+      "unstoppable",
+      "impact",
+      "unstoppable force",
+      "smash",
+      "total destruction",
+      "hit"
+    ],
     "situazioni": [
       "a small thing destroying something big",
       "something unstoppable hitting you",
@@ -15787,6 +20249,25 @@
       "smile",
       "headband",
       "clouds"
+    ],
+    "scena": [
+      "a fat red cartoon creature with crossed eyes stands next to a spear",
+      "badly drawn round red character with a brown headband and white gloves, arms out",
+      "chubby little guy with googly eyes looking in different directions and smiling under a blue sky"
+    ],
+    "significato": [
+      "show me the way",
+      "lost",
+      "follow me",
+      "trolling",
+      "shitpost",
+      "vrchat",
+      "are you queen",
+      "directions",
+      "stupid humor",
+      "dead meme",
+      "following the leader",
+      "clicking noises"
     ],
     "situazioni": [
       "asking a nonsense question",
@@ -15851,6 +20332,25 @@
       "feathers",
       "wing",
       "foot"
+    ],
+    "scena": [
+      "a black and white bird with an orange beak walks on the grass",
+      "chubby little bird lifting one orange foot to take a big step",
+      "small seabird looking down at the ground while it marches along"
+    ],
+    "significato": [
+      "controversial",
+      "hot take",
+      "unpopular view",
+      "disagree",
+      "against the grain",
+      "downvote me",
+      "i said it",
+      "overrated",
+      "don't hate me",
+      "am i the only one",
+      "minority view",
+      "honest opinion"
     ],
     "situazioni": [
       "sharing an unpopular opinion",
@@ -15926,6 +20426,25 @@
       "crowd",
       "audience"
     ],
+    "scena": [
+      "a man in a suit gets more and more excited in three pictures",
+      "older guy sitting in a black chair, first smiling, then amazed, then mouth wide open",
+      "grey haired wrestling boss leaning back in his seat with his jaw dropped"
+    ],
+    "significato": [
+      "mind blown",
+      "it gets better",
+      "ecstasy",
+      "even better",
+      "oh my god yes",
+      "orgasmic",
+      "overjoyed",
+      "turned on",
+      "best thing ever",
+      "blown away",
+      "falling off chair",
+      "thrilled"
+    ],
     "situazioni": [
       "getting more and more excited",
       "escalating hype over options",
@@ -15992,6 +20511,26 @@
       "suit",
       "city",
       "ring"
+    ],
+    "scena": [
+      "a man holds up his open hand to stop the guy in front of him",
+      "bearded black guy in a dark embroidered vest politely saying no with his palm",
+      "king of wakanda gesturing no to someone in a suit seen from behind"
+    ],
+    "significato": [
+      "not allowed",
+      "no thanks",
+      "against the rules",
+      "not here",
+      "forbidden",
+      "our culture",
+      "house rules",
+      "stop that",
+      "frowned upon",
+      "taboo",
+      "inappropriate",
+      "company culture",
+      "black panther"
     ],
     "situazioni": [
       "shutting down bad behavior politely",
@@ -16068,6 +20607,26 @@
       "onion",
       "plate"
     ],
+    "scena": [
+      "a whole banana sits in a pan of red sauce on the stove",
+      "disgusting looking dinner with an unpeeled banana cooking in tomato sauce and little pasta rings",
+      "small photo of a gross meal in a dirty frying pan on a white background"
+    ],
+    "significato": [
+      "knockoff",
+      "ripoff",
+      "bootleg",
+      "wish version",
+      "disappointing",
+      "mom said no",
+      "low budget",
+      "bad alternative",
+      "poor quality",
+      "store brand",
+      "cheapskate",
+      "not the same",
+      "ordered vs got"
+    ],
     "situazioni": [
       "getting a terrible substitute",
       "cheap version of what you wanted",
@@ -16134,6 +20693,26 @@
       "tail",
       "wall"
     ],
+    "scena": [
+      "a hairy cartoon monster with a bent yellow horn shrugs with one hand out",
+      "ugly creature with big lips closing one eye and talking with his palm up",
+      "skinny furry beast with a whistle around his neck winking and shrugging"
+    ],
+    "significato": [
+      "oh well",
+      "it is what it is",
+      "whatever",
+      "that's life",
+      "c'est la vie",
+      "helpless",
+      "can't change it",
+      "shit happens",
+      "apathy",
+      "indifferent",
+      "so it goes",
+      "life goes on",
+      "who cares"
+    ],
     "situazioni": [
       "shrugging off a problem",
       "accepting a bad outcome",
@@ -16188,6 +20767,26 @@
       "speech",
       "list",
       "child"
+    ],
+    "scena": [
+      "a little girl sits with santa and tells him what she wants for christmas",
+      "santa tells a kid to be realistic, then she asks for something else",
+      "four panel comic where the girl cries while santa writes on a scroll with a feather pen"
+    ],
+    "significato": [
+      "not gonna happen",
+      "in your dreams",
+      "keep dreaming",
+      "wishful thinking",
+      "fantasy",
+      "be realistic",
+      "christmas wish",
+      "single forever",
+      "unattainable",
+      "too good to exist",
+      "hopeless",
+      "dear santa",
+      "never happening"
     ],
     "situazioni": [
       "asking for something impossible",
@@ -16280,6 +20879,24 @@
       "face",
       "sky"
     ],
+    "scena": [
+      "a little girl in orange asks thanos what it cost",
+      "thanos looks down and says everything",
+      "four panels: a girl and a giant purple man in red light"
+    ],
+    "significato": [
+      "what did it cost",
+      "everything",
+      "sacrifice",
+      "price",
+      "worth it",
+      "pyrrhic victory",
+      "lost everything",
+      "cost",
+      "heavy price",
+      "tragic",
+      "at what cost"
+    ],
     "situazioni": [
       "getting what you wanted at a huge price",
       "a victory that cost too much",
@@ -16334,6 +20951,24 @@
       "drawing",
       "text",
       "white background"
+    ],
+    "scena": [
+      "a hand drawn bar chart titled what gives people feelings of power",
+      "chart with money and status as small bars and one giant bar",
+      "simple graph with labels and bars on a white background"
+    ],
+    "significato": [
+      "power",
+      "chart",
+      "graph",
+      "statistics",
+      "priorities",
+      "petty",
+      "control",
+      "authority",
+      "what matters",
+      "ranking",
+      "comparison"
     ],
     "situazioni": [
       "a silly thing that makes you feel powerful",
@@ -16396,6 +21031,26 @@
       "leaves",
       "clothes",
       "forest"
+    ],
+    "scena": [
+      "a man with long messy hair and a huge beard looks around confused",
+      "robin williams dressed like a wild man of the jungle, staring with wide eyes",
+      "shaggy guy in ragged clothes made of leaves asking something with a shocked face"
+    ],
+    "significato": [
+      "time traveler",
+      "jumanji",
+      "long nap",
+      "overslept",
+      "outdated",
+      "old news",
+      "out of touch",
+      "been gone forever",
+      "behind the times",
+      "lost in time",
+      "living under rock",
+      "feeling old",
+      "deja vu"
     ],
     "situazioni": [
       "coming back after a long absence",
@@ -16464,6 +21119,26 @@
       "building",
       "tie"
     ],
+    "scena": [
+      "a cartoon doctor in a burnt, torn white coat spreads his arms and looks up",
+      "two firefighters spray water with a hose next to a guy with ripped clothes",
+      "yellow man with messy black hair standing by an exploded gas tank and a fire truck"
+    ],
+    "significato": [
+      "english is weird",
+      "irony",
+      "america",
+      "only in america",
+      "culture shock",
+      "immigrant",
+      "wordplay",
+      "same meaning",
+      "amazed",
+      "naive",
+      "misunderstanding",
+      "dr nick",
+      "fun fact"
+    ],
     "situazioni": [
       "discovering a ridiculous contradiction",
       "being amazed by dumb rules",
@@ -16526,6 +21201,25 @@
       "hair",
       "tie",
       "room"
+    ],
+    "scena": [
+      "a man in a shiny silver suit stands next to a tiny model of a building",
+      "ben stiller with spiky hair looking confused and annoyed beside a miniature school",
+      "guy touching a small architecture model on a table and frowning at someone"
+    ],
+    "significato": [
+      "too small",
+      "tiny",
+      "miniature",
+      "unreadable text",
+      "can't read this",
+      "not big enough",
+      "outrage",
+      "zoolander",
+      "small font",
+      "undersized",
+      "low resolution",
+      "how is this useful"
     ],
     "situazioni": [
       "something is way too small",
@@ -16616,6 +21310,26 @@
       "wood",
       "hybrid"
     ],
+    "scena": [
+      "an old man with a white beard points at a penguin with an elephant head",
+      "angry guy in a brown robe asking about a weird baby animal, half elephant half penguin",
+      "a big elephant and a penguin stand together looking guilty inside a wooden ship"
+    ],
+    "significato": [
+      "wtf",
+      "abomination",
+      "weird hybrid",
+      "monstrosity",
+      "unholy",
+      "wrong",
+      "what is that",
+      "crossover",
+      "doesn't belong",
+      "freak of nature",
+      "baffled",
+      "bad combination",
+      "crossbreed"
+    ],
     "situazioni": [
       "seeing a bizarre mashup",
       "reacting to a weird combination",
@@ -16682,6 +21396,27 @@
       "eyes",
       "field"
     ],
+    "scena": [
+      "brad pitt almost crying, with bandages on his nose and forehead",
+      "a desperate man with a goatee looks down and asks something with a pained face",
+      "close up of a hurt guy in a suit about to break down under a yellow sky"
+    ],
+    "significato": [
+      "suspense",
+      "mystery",
+      "anxiety",
+      "tell me",
+      "unboxing",
+      "package arrived",
+      "curiosity",
+      "plot twist",
+      "surprise",
+      "need to know",
+      "anguish",
+      "waiting for results",
+      "begging",
+      "se7en"
+    ],
     "situazioni": [
       "dreading an unknown answer",
       "asking what is inside",
@@ -16747,6 +21482,24 @@
       "text",
       "white background"
     ],
+    "scena": [
+      "two pictures side by side under the words who would win",
+      "a big thing on one side and a small thing on the other",
+      "versus layout with text on top of each picture"
+    ],
+    "significato": [
+      "who would win",
+      "versus",
+      "vs",
+      "battle",
+      "fight",
+      "matchup",
+      "david vs goliath",
+      "underdog",
+      "comparison",
+      "showdown",
+      "contest"
+    ],
     "situazioni": [
       "a big thing against a tiny thing",
       "an unfair fight",
@@ -16808,6 +21561,26 @@
       "cactus",
       "shelf",
       "face"
+    ],
+    "scena": [
+      "a little girl with a black bob haircut and bangs talks and looks to the side",
+      "cute kid in a pink flowery top raising a good point in a kitchen",
+      "small dark haired child from a taco commercial speaking with a clever look"
+    ],
+    "significato": [
+      "both is good",
+      "can't decide",
+      "best of both worlds",
+      "win win",
+      "problem solved",
+      "indecisive",
+      "genius idea",
+      "have it all",
+      "obvious solution",
+      "party time",
+      "hooray",
+      "great idea",
+      "either or"
     ],
     "situazioni": [
       "refusing to choose between options",
@@ -16876,6 +21649,26 @@
       "door",
       "scarf"
     ],
+    "scena": [
+      "an old man with curly grey hair looks down at a gold ring in his fingers",
+      "elderly hobbit playing with a ring, first smiling at it, then frowning",
+      "two pictures of a grandpa staring at something small in his hands and thinking it over"
+    ],
+    "significato": [
+      "temptation",
+      "greedy",
+      "mine",
+      "my precious",
+      "selfish",
+      "finders keepers",
+      "excuses",
+      "treat yourself",
+      "addicted",
+      "can't resist",
+      "hoarding",
+      "impulse buy",
+      "why not"
+    ],
     "situazioni": [
       "justifying a bad decision",
       "being tempted to keep something",
@@ -16940,6 +21733,27 @@
       "suit",
       "microphone",
       "audience"
+    ],
+    "scena": [
+      "a man in a black tuxedo slaps another man in the face on stage",
+      "will smith hits a comedian at the oscars and his head turns away",
+      "guy in a blue velvet jacket and bow tie getting smacked, eyes closed"
+    ],
+    "significato": [
+      "smack",
+      "violence",
+      "fight",
+      "keep her name out",
+      "oscars",
+      "shut up",
+      "overreaction",
+      "attacked",
+      "reality check",
+      "punch",
+      "offended",
+      "took it personally",
+      "brutal",
+      "joke gone wrong"
     ],
     "situazioni": [
       "something ruins your good mood",
@@ -17010,6 +21824,25 @@
       "cloak",
       "hair",
       "armor"
+    ],
+    "scena": [
+      "a bearded man in a thick fur cloak leans on his sword with both hands",
+      "serious medieval lord with long hair staring into the distance",
+      "ned stark holding the handle of a sword, looking worried, white background"
+    ],
+    "significato": [
+      "brace yourselves",
+      "get ready",
+      "ominous",
+      "it's coming",
+      "cold weather",
+      "here it comes",
+      "impending doom",
+      "foreshadowing",
+      "incoming",
+      "freezing",
+      "christmas season",
+      "looming threat"
     ],
     "situazioni": [
       "warning about something coming",
@@ -17090,6 +21923,27 @@
       "phone",
       "candle"
     ],
+    "scena": [
+      "a woman at a restaurant holds her dog's mouth shut while looking at her phone",
+      "white dog with an orange bandana sitting quietly under the table with a hand on its snout",
+      "three girls chat over wine while one of them keeps the golden retriever from barking"
+    ],
+    "significato": [
+      "shut up",
+      "shhh",
+      "don't say it",
+      "secret",
+      "cover up",
+      "hush",
+      "censorship",
+      "quiet",
+      "not a word",
+      "keep it down",
+      "nda",
+      "lying to client",
+      "muzzled",
+      "hide the truth"
+    ],
     "situazioni": [
       "stopping someone from telling the truth",
       "keeping quiet during a demo",
@@ -17156,6 +22010,27 @@
       "fork",
       "napkin"
     ],
+    "scena": [
+      "a blonde woman cries, screams and points her finger while her friend holds her back",
+      "white cat sitting at the dinner table behind a plate of salad, looking disgusted",
+      "angry lady shouting at a confused kitty sitting on a chair"
+    ],
+    "significato": [
+      "yelling",
+      "fight",
+      "couple fighting",
+      "false accusation",
+      "innocent",
+      "not my fault",
+      "crazy ex",
+      "screaming",
+      "disagreement",
+      "misunderstanding",
+      "denial",
+      "unfazed",
+      "drama",
+      "nagging"
+    ],
     "situazioni": [
       "arguing with someone who does not care",
       "being accused of something",
@@ -17220,6 +22095,26 @@
       "arm",
       "stick"
     ],
+    "scena": [
+      "a badly drawn stick figure screams and raises one fist in the air",
+      "cartoon girl in a pink dress holding a broom, mouth wide open, yellow burst behind her",
+      "excited doodle character with big round eyes yelling with an arm up"
+    ],
+    "significato": [
+      "let's do this",
+      "motivation",
+      "hyped",
+      "ambitious",
+      "clean everything",
+      "energy",
+      "fired up",
+      "determined",
+      "productive",
+      "enthusiastic",
+      "new year resolutions",
+      "to do list",
+      "gotta catch em"
+    ],
     "situazioni": [
       "doing everything at once with no plan",
       "wild overenthusiasm",
@@ -17283,6 +22178,26 @@
       "smile",
       "face"
     ],
+    "scena": [
+      "a rapper with braids laughs and squints at the camera",
+      "smiling black guy with cornrows, a black t-shirt and silver chains around his neck",
+      "man with a big white grin and one eye almost closed, leaning his head"
+    ],
+    "significato": [
+      "inception",
+      "recursion",
+      "redundant",
+      "thing within thing",
+      "so i put a",
+      "pimp my ride",
+      "loop",
+      "self reference",
+      "feature creep",
+      "upgrade",
+      "double",
+      "bloat",
+      "wrapper"
+    ],
     "situazioni": [
       "putting a thing inside the same thing",
       "nesting something recursively",
@@ -17345,6 +22260,26 @@
       "mouth",
       "rage"
     ],
+    "scena": [
+      "an angry stick figure with a big round head holds out his hands in frustration",
+      "white cartoon face with bulging eyes and gritted teeth, begging and complaining",
+      "furious drawn guy with a wrinkled face and tiny claw hands on a blue background"
+    ],
+    "significato": [
+      "why you no",
+      "why won't you",
+      "just do it",
+      "come on",
+      "exasperated",
+      "text me back",
+      "why not working",
+      "fed up",
+      "rage",
+      "answer me",
+      "unresponsive",
+      "demanding",
+      "ugh why"
+    ],
     "situazioni": [
       "begging someone to just do the thing",
       "frustration with a stubborn person",
@@ -17406,6 +22341,27 @@
       "neck",
       "street",
       "face"
+    ],
+    "scena": [
+      "a drug addict in a red beanie scratches his neck and asks for something",
+      "dave chappelle with white dry lips and a dirty jacket, begging at night",
+      "homeless looking man with a wool hat and chapped mouth, itching and looking desperate"
+    ],
+    "significato": [
+      "addiction",
+      "addict",
+      "fiend",
+      "withdrawal",
+      "i need more",
+      "fix",
+      "junkie",
+      "craving",
+      "begging",
+      "can't get enough",
+      "running low",
+      "just one more",
+      "obsessed",
+      "sold out"
     ],
     "situazioni": [
       "craving more of something addictive",
@@ -17473,6 +22429,26 @@
       "cogs",
       "news",
       "anchor"
+    ],
+    "scena": [
+      "a fat cartoon man in a suit and glasses complains angrily at a news desk",
+      "peter griffin on tv ranting with his hands up and his teeth clenched",
+      "chubby news anchor with a red tie next to a yellow sign with two cogs"
+    ],
+    "significato": [
+      "pisses me off",
+      "i hate when",
+      "irritated",
+      "annoying things",
+      "rant",
+      "pet peeves",
+      "gets on nerves",
+      "bothers me",
+      "complain",
+      "triggered",
+      "venting",
+      "fed up",
+      "frustration"
     ],
     "situazioni": [
       "ranting about a pet peeve",
@@ -17542,6 +22518,26 @@
       "glasses",
       "man"
     ],
+    "scena": [
+      "a red lobster alien in a tuxedo boos from the audience with hands around his mouth",
+      "cartoon crab man with tentacles on his face shouting from his theater seat",
+      "bald old professor adjusts his glasses beside a red creature who is heckling the show"
+    ],
+    "significato": [
+      "shame",
+      "you suck",
+      "that's terrible",
+      "boo",
+      "insult",
+      "harsh criticism",
+      "zoidberg",
+      "bad joke",
+      "roast",
+      "ashamed",
+      "your fault",
+      "poor quality",
+      "this is awful"
+    ],
     "situazioni": [
       "shaming someone for a bad take",
       "reacting to terrible work",
@@ -17606,6 +22602,26 @@
       "decorations",
       "collar",
       "face"
+    ],
+    "scena": [
+      "will ferrell in a green elf costume stares straight ahead with a serious face",
+      "grown man in a pointy green and yellow hat, frozen and glaring at someone",
+      "curly haired guy with a white fur collar looking angry in front of christmas decorations"
+    ],
+    "significato": [
+      "liar",
+      "you lied",
+      "fraud",
+      "fake santa",
+      "betrayed",
+      "impostor",
+      "bullshit",
+      "dishonest",
+      "christmas",
+      "busted",
+      "deceived",
+      "phony",
+      "not the real one"
     ],
     "situazioni": [
       "calling out an obvious lie",
@@ -17674,6 +22690,26 @@
       "face",
       "smoke",
       "rock"
+    ],
+    "scena": [
+      "a bearded man in a robe screams and cries with lava burning behind him",
+      "obi-wan yelling in pain and disappointment, sweaty hair falling on his face",
+      "heartbroken jedi leaning forward and shouting at someone in the red glow of fire"
+    ],
+    "significato": [
+      "betrayal",
+      "let me down",
+      "i trusted you",
+      "heartbroken",
+      "backstabbed",
+      "traitor",
+      "how could you",
+      "wasted potential",
+      "high hopes",
+      "lost faith",
+      "turned evil",
+      "fallen hero",
+      "you failed me"
     ],
     "situazioni": [
       "betrayed by someone you believed in",

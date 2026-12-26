@@ -18,8 +18,10 @@
   const desk = $("desk");
   const wrap = $("term-wrap");
   const scaler = $("term-scale");
+  const win = $("window");
   const title = $("title");
   const tip = $("tip");
+  const play = $("play");
 
   // ------------------------------------------------------------ layout
 
@@ -164,6 +166,7 @@
 
   term.onData((data) => {
     if (tour.running) tour.stop();
+    if (counting) dismissPlay();
     if (mode === "shell" && data === "\r" && line.trim() === "meme") ranMeme = true;
     if (mode === "meme" && /^[\x20-\x7e]+$/.test(data)) searched = true;
     send(data);
@@ -246,11 +249,35 @@
     },
   };
 
-  // Start the tour when the terminal is on screen, once.
-  let ready = false, seen = false;
+  // The tour doesn't start by itself: once the program is ready and the
+  // terminal is on screen, a Play button fills up in five seconds and then
+  // starts it. A click starts it at once; a key pressed in the terminal
+  // takes the button away and leaves the keyboard to you.
+  let ready = false, seen = false, offered = false, counting = false;
   function maybeStart() {
-    if (ready && seen && !tour.running && tour.i === 0) tour.start();
+    if (!ready || !seen || offered) return;
+    offered = true;
+    counting = true;
+    play.hidden = false;
+    play.classList.add("is-counting");
+    updateTip();
   }
+  // In the project page the keyboard moves to the demo only on a click: the
+  // five seconds running out must not take it from the page.
+  function startTour(e) {
+    if (!counting) return;
+    dismissPlay();
+    tour.start();
+    if (!embedded || e.type === "click") focusTerm();
+  }
+  function dismissPlay() {
+    counting = false;
+    play.hidden = true;
+    play.classList.remove("is-counting");
+    updateTip();
+  }
+  play.addEventListener("click", startTour);
+  $("play-fill").addEventListener("animationend", startTour);
   new IntersectionObserver((entries) => {
     if (entries.some((e) => e.isIntersecting)) {
       seen = true;
@@ -282,28 +309,43 @@
       const at = find(SEARCH);
       if (at) return { side: "below", x: at.x, y: at.y, text: "Type here: a scene, a mood or a name" };
     }
-    if (mode === "shell" && line === "" && !tour.running && !ranMeme) {
+    if (mode === "shell" && line === "" && !tour.running && !counting && !ranMeme) {
       const b = term.buffer.active;
       return { side: "right", x: b.cursorX, y: b.cursorY, text: "Type meme, then press enter" };
     }
     return null;
   }
 
-  // key is what the tip was scheduled for: if the screen changed meanwhile,
-  // the tip stays hidden, even when the change lands in the same frame.
+  // The tip lives outside the window, in page coordinates, so it can sit on
+  // the desk: left of the search field, pointing at it, when the desk has
+  // room for it; otherwise under the field. In the project page the window
+  // fills the frame, so there it is always under. key is what the tip was
+  // scheduled for: if the screen changed meanwhile, the tip stays hidden,
+  // even when the change lands in the same frame.
   function placeTip(t, key) {
     const screen = wrap.querySelector(".xterm-screen");
     if (!screen || key !== tipKey) return;
-    const cw = screen.offsetWidth / term.cols;
-    const ch = screen.offsetHeight / term.rows;
+    const r = screen.getBoundingClientRect();
+    const cw = r.width / term.cols;
+    const ch = r.height / term.rows;
+    const x0 = r.left + scrollX, y0 = r.top + scrollY;
     tip.textContent = t.text;
-    tip.className = `tip tip-${t.side}`;
-    if (t.side === "below") {
-      tip.style.left = `${screen.offsetLeft + t.x * cw - 8}px`;
-      tip.style.top = `${screen.offsetTop + (t.y + 1) * ch + 8}px`;
+    let side = t.side;
+    if (side === "below" && !embedded) {
+      tip.className = "tip tip-left";
+      const room = win.getBoundingClientRect().left - 14;
+      if (room >= tip.offsetWidth + 6) side = "left";
+    }
+    tip.className = `tip tip-${side}`;
+    if (side === "left") {
+      tip.style.left = `${win.getBoundingClientRect().left + scrollX - 14 - tip.offsetWidth}px`;
+      tip.style.top = `${y0 + (t.y + 0.5) * ch}px`;
+    } else if (side === "below") {
+      tip.style.left = `${x0 + t.x * cw - 8}px`;
+      tip.style.top = `${y0 + (t.y + 1) * ch + 8}px`;
     } else {
-      tip.style.left = `${screen.offsetLeft + t.x * cw + 12}px`;
-      tip.style.top = `${screen.offsetTop + (t.y + 0.5) * ch}px`;
+      tip.style.left = `${x0 + t.x * cw + 12}px`;
+      tip.style.top = `${y0 + (t.y + 0.5) * ch}px`;
     }
     requestAnimationFrame(() => {
       if (key === tipKey) tip.classList.add("is-on");

@@ -78,6 +78,7 @@ body {
 }
 
 .term-wrap {
+  position: relative;
   padding: 10px 14px;
   overflow: hidden;
 }
@@ -89,6 +90,42 @@ body {
 }
 #terminal { cursor: text; }
 .xterm .xterm-viewport { overflow-y: hidden !important; background: var(--term) !important; }
+
+/* ===== Play: fills up in five seconds, then the tour starts ===== */
+.play-wrap {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+}
+.play {
+  position: relative;
+  overflow: hidden;
+  padding: 12px 24px;
+  border: 1px solid rgba(180, 140, 242, 0.55);
+  border-radius: 999px;
+  background: rgba(13, 11, 20, 0.9);
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: border-color 0.15s ease;
+}
+.play:hover { border-color: var(--accent); }
+.play[hidden] { display: none; }
+.play .fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  background: rgba(180, 140, 242, 0.3);
+}
+.play.is-counting .fill { animation: play-fill 5s linear forwards; }
+@keyframes play-fill { to { width: 100%; } }
+.play .label { position: relative; }
 
 /* ===== Where to type ===== */
 .tip {
@@ -116,6 +153,9 @@ body {
 }
 /* Under the search field, pointing up at it. */
 .tip-below::before { left: 14px; bottom: 100%; border-bottom-color: var(--accent); }
+/* Left of the search field, outside the window, pointing right. */
+.tip-left { transform: translateY(-50%); }
+.tip-left::before { left: 100%; top: 50%; margin-top: -6px; border-left-color: var(--accent); }
 /* Right of the cursor at the prompt, pointing left. */
 .tip-right { transform: translateY(-50%); }
 .tip-right::before { right: 100%; top: 50%; margin-top: -6px; border-right-color: var(--accent); }

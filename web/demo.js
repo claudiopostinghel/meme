@@ -1,8 +1,8 @@
-// The page around meme.wasm: an xterm.js terminal, a tiny shell that runs
-// `meme`, a guided tour that types for you until you press a key, and the two
-// side panels. The program itself is the Go code of the repository, compiled
-// with web/build.sh; it calls the functions of window.memeWeb below and gives
-// the page window.memeGo.
+// The page around meme.wasm: a terminal window with xterm.js inside, a tiny
+// shell that runs `meme`, and a guided tour that types for you until you press
+// a key. The program itself is the Go code of the repository, compiled with
+// web/build.sh; it calls the functions of window.memeWeb below and gives the
+// page window.memeGo.
 (() => {
   "use strict";
 
@@ -11,39 +11,48 @@
   const MAX_COLS = 120;
   const FONT = 'Menlo, Monaco, Consolas, "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace';
   const RECENT_KEY = "meme-demo-recent";
+  const SEARCH = "Describe it: scene, mood, name"; // the placeholder of the search field
+  const embedded = document.documentElement.classList.contains("embedded");
 
   const $ = (id) => document.getElementById(id);
+  const desk = $("desk");
   const wrap = $("term-wrap");
   const scaler = $("term-scale");
-  const caption = $("caption");
-  const why = $("why");
-  const png = $("png");
-  const replay = $("replay");
+  const title = $("title");
+  const tip = $("tip");
 
   // ------------------------------------------------------------ layout
 
-  // The width of a cell as the DOM renderer of xterm.js lays it out: the
-  // advance of the font. (The WebGL renderer would be faster, but on high
-  // density screens it can draw the terminal at the wrong scale.)
-  function cellWidth(size) {
-    const c = document.createElement("canvas").getContext("2d");
-    c.font = `${size}px ${FONT}`;
-    return c.measureText("W").width;
+  // The cell of the terminal as the DOM renderer of xterm.js lays it out: the
+  // advance and the line height of the font. (The WebGL renderer would be
+  // faster, but on high density screens it can draw at the wrong scale.)
+  function cell(size) {
+    const s = document.createElement("span");
+    s.style.cssText = "position:absolute;visibility:hidden;white-space:pre;line-height:normal";
+    s.style.fontFamily = FONT;
+    s.style.fontSize = `${size}px`;
+    s.textContent = "W".repeat(40);
+    document.body.appendChild(s);
+    const r = s.getBoundingClientRect();
+    s.remove();
+    return { w: r.width / 40, h: Math.ceil(r.height) };
   }
 
-  // Pick a font size so the terminal fills its column with a sensible number
-  // of columns. On a phone that is impossible: the terminal keeps a desktop
-  // width and the whole thing is scaled down to fit.
+  // Pick a font size so the terminal fills the window with a sensible number
+  // of columns and its 33 rows fit the screen. On a phone that is impossible:
+  // the terminal keeps a desktop width and the whole thing is scaled down.
   function layout() {
-    const avail = wrap.clientWidth - 28;
+    const availW = desk.clientWidth - (embedded ? 28 : 30);
+    const availH = innerHeight - (embedded ? 0 : 48) - (desk.offsetHeight - scaler.offsetHeight) - 4;
     let size = 15;
-    while (size > 11 && Math.floor(avail / cellWidth(size)) < 90) size--;
-    let cols = Math.floor(avail / cellWidth(size));
+    let c = cell(size);
+    while (size > 11 && (Math.floor(availW / c.w) < 90 || c.h * ROWS > availH)) c = cell(--size);
+    let cols = Math.floor(availW / c.w);
     let scale = 1;
     if (cols < MIN_COLS) {
       size = 12;
       cols = 92;
-      scale = avail / (cols * cellWidth(size));
+      scale = availW / (cols * cell(size).w);
     }
     return { size, cols: Math.min(cols, MAX_COLS), scale };
   }
@@ -89,18 +98,16 @@
       }
       dims = next;
       applyScale();
+      setTitle();
+      tipKey = null;
+      updateTip();
     }, 120);
   });
 
-  // ------------------------------------------------------------ captions
-
-  function say(html) {
-    caption.classList.add("is-fading");
-    setTimeout(() => {
-      caption.innerHTML = html;
-      caption.classList.remove("is-fading");
-    }, 220);
-  }
+  // The keyboard goes to the terminal: on its own page from the start, in the
+  // project page whenever that page hands the focus to this frame.
+  const focusTerm = () => term.textarea && term.textarea.focus({ preventScroll: true });
+  window.addEventListener("focus", focusTerm);
 
   // ------------------------------------------------------------ the shell
 
@@ -108,10 +115,15 @@
   let mode = "loading"; // loading, shell, meme
   let line = "";
 
+  function setTitle() {
+    title.textContent = `memes · ${mode === "meme" ? "meme" : "zsh"} · ${term.cols}×${term.rows}`;
+  }
+
   function prompt() {
     mode = "shell";
     line = "";
     term.write(PROMPT);
+    setTitle();
   }
 
   function shellKey(data) {
@@ -141,6 +153,7 @@
 
   function runMeme() {
     mode = "meme";
+    setTitle();
     memeGo.avvia();
   }
 
@@ -150,7 +163,9 @@
   }
 
   term.onData((data) => {
-    if (tour.running) tour.stop(true);
+    if (tour.running) tour.stop();
+    if (mode === "shell" && data === "\r" && line.trim() === "meme") ranMeme = true;
+    if (mode === "meme" && /^[\x20-\x7e]+$/.test(data)) searched = true;
     send(data);
   });
 
@@ -160,27 +175,24 @@
 
   const STEPS = [
     { wait: 500 },
-    { say: "<b>meme</b> is a terminal app. It opens inline, under your prompt." },
     { type: "meme" },
     { wait: 350 },
     { key: ENTER },
-    { wait: 1600 },
-    { say: "Search by feeling: <b>despair</b> hits a mood tag, the strongest moods first." },
+    { wait: 1800 },
+    // A mood: the strongest moods first.
     { type: "despair" },
     { wait: 2300 },
-    { say: "Templates outside the binary download on first use, then stay cached." },
+    // Templates outside the binary download on first use, then stay cached.
     { key: DOWN },
     { wait: 1900 },
-    { say: "Every preview is drawn with ▀ half blocks: two pixels per character." },
     { key: DOWN },
     { wait: 1900 },
     { key: ESC },
     { wait: 400 },
-    { say: "No need to remember names: describe what you see, in your own words." },
+    // The scene, as you remember it.
     { type: "guy stares at girl in red dress" },
     { wait: 2300 },
     { key: ENTER },
-    { say: "Each caption gets its box from the template's config. The one you are writing breathes." },
     { wait: 1700 },
     { type: "a new framework" },
     { wait: 500 },
@@ -191,9 +203,6 @@
     { type: "the one that works" },
     { wait: 900 },
     { key: ENTER },
-    { say: "The PNG comes from the same Go code: outline, and a font that shrinks until the text fits." },
-    { wait: 3200 },
-    { say: "Your turn. Click the terminal: <b>esc</b> goes back to the captions, <b>n</b> starts over." },
     { end: true },
   ];
 
@@ -204,25 +213,17 @@
     start() {
       this.running = true;
       this.i = 0;
-      replay.hidden = false;
       this.next();
     },
-    stop(byUser) {
+    stop() {
       this.running = false;
       clearTimeout(this.timer);
-      if (byUser) say("You have the keyboard. <b>↑ ↓</b> move, type to search, <b>enter</b> picks.");
+      updateTip();
     },
     next() {
       if (!this.running) return;
       const s = STEPS[this.i++];
-      if (!s || s.end) {
-        this.running = false;
-        return;
-      }
-      if (s.say) {
-        say(s.say);
-        return this.next();
-      }
+      if (!s || s.end) return this.stop();
       if (s.wait) {
         this.timer = setTimeout(() => this.next(), s.wait);
         return;
@@ -245,22 +246,6 @@
     },
   };
 
-  replay.addEventListener("click", () => {
-    tour.stop(false);
-    const restart = () => {
-      term.reset();
-      clearPanels();
-      prompt();
-      tour.start();
-    };
-    if (mode === "meme") {
-      afterExit = restart;
-      memeGo.ferma();
-    } else {
-      restart();
-    }
-  });
-
   // Start the tour when the terminal is on screen, once.
   let ready = false, seen = false;
   function maybeStart() {
@@ -273,100 +258,93 @@
     }
   }, { threshold: 0.35 }).observe(wrap);
 
-  // ------------------------------------------------------------ panels
+  // ------------------------------------------------------------ where to type
 
-  const FIELD = {
-    name: "name", mood: "mood", synonym: "synonym", keyword: "keyword", meaning: "meaning",
-    situation: "situation", object: "object", scene: "scene", example: "example caption",
-  };
-  const KIND = {
-    related: "related word", start: "start of a word", piece: "part of a word",
-    typo: "typo", letters: "letters in order", joined: "two words as one",
-  };
+  // A tip points at the place that takes your words: the search field while
+  // it is empty, until you have typed in it, and the prompt while it waits
+  // for `meme`. It shows after a moment, so it doesn't flicker during the tour.
+  const TIP_DELAY = 600;
+  let searched = false, ranMeme = false;
+  let tipKey = null, tipTimer = 0, tipFrame = 0;
 
-  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
-
-  function renderWhy(data) {
-    if (!data.words.length) {
-      why.innerHTML = '<p class="mute">Type in the search field: a name, a feeling, or what happens in the picture. Every template carries six kinds of tags: what is in the picture, who does what, when people post it, what it means, its mood with a strength, and its other names.</p>';
-      return;
+  function find(text) {
+    const b = term.buffer.active;
+    for (let y = 0; y < term.rows; y++) {
+      const l = b.getLine(b.viewportY + y);
+      const x = l ? l.translateToString(true).indexOf(text) : -1;
+      if (x >= 0) return { x, y };
     }
-    const words = data.words.map((w) =>
-      `<li><b>${esc(w.word)}</b> · in ${w.matches} ${w.matches === 1 ? "template" : "templates"} · weight ${w.weight.toFixed(2)}</li>`).join("");
-    const head = `<ul class="words">${words}</ul>`;
-    if (!data.results.length) {
-      why.innerHTML = head + '<p class="mute">No template matches these words.</p>';
-      return;
-    }
-    const items = data.results.map((r) => {
-      const hits = r.words.map((w) => {
-        if (!w.found) return `<li>${esc(w.word)} <span class="miss">no match</span></li>`;
-        const what = w.value && w.value !== w.word ? ` <q>${esc(w.value)}</q>` : "";
-        const kind = KIND[w.kind] ? ` · ${KIND[w.kind]}` : "";
-        const strength = w.field === "mood" ? ` · strength ${w.strength.toFixed(2)}` : "";
-        return `<li>${esc(w.word)} → <span class="field">${FIELD[w.field] || w.field}</span>${what}${kind}${strength} · +${w.points.toFixed(2)}</li>`;
-      }).join("");
-      const bonus = r.nameBonus ? `<li><span class="field">name</span> written out · ×${r.nameBonus}</li>` : "";
-      return `<li class="result"><div class="result-head"><span class="name">${esc(r.name)}</span><span class="cost">${r.score.toFixed(2)}</span></div><ul class="hits">${hits}${bonus}</ul></li>`;
-    }).join("");
-    why.innerHTML = `${head}<ul class="results">${items}</ul><p class="summary">${data.matches} of ${data.total} templates in the list</p>`;
+    return null;
   }
 
-  let image = null; // { blob, url, name }
-
-  function renderPng() {
-    if (!image) {
-      png.innerHTML = '<p class="mute">The PNG appears here. In the terminal it lands in <code>~/Downloads</code>, and one key puts the image itself on the clipboard. Here the captions use Anton, a free look-alike of Impact: a browser can\'t open the fonts on your computer.</p>';
-      return;
+  function tipTarget() {
+    if (mode === "meme" && !searched) {
+      const at = find(SEARCH);
+      if (at) return { side: "below", x: at.x, y: at.y, text: "Type here: a scene, a mood or a name" };
     }
-    png.innerHTML = `<img src="${image.url}" alt="The meme you just made"><p class="png-name">${esc(image.name)}</p><div class="png-actions"><button type="button" data-a="copia">Copy</button><button type="button" data-a="scarica">Download</button><span class="done" id="png-done"></span></div>`;
-    png.querySelectorAll("button").forEach((b) => {
-      b.addEventListener("click", async () => {
-        try {
-          await memeWeb[b.dataset.a]();
-          $("png-done").textContent = b.dataset.a === "copia" ? "copied" : "downloaded";
-        } catch (_) {
-          $("png-done").textContent = "not allowed here";
-        }
-      });
-    });
+    if (mode === "shell" && line === "" && !tour.running && !ranMeme) {
+      const b = term.buffer.active;
+      return { side: "right", x: b.cursorX, y: b.cursorY, text: "Type meme, then press enter" };
+    }
+    return null;
   }
 
-  function clearPanels() {
-    if (image) URL.revokeObjectURL(image.url);
-    image = null;
-    renderPng();
-    renderWhy({ words: [], results: [] });
+  function placeTip(t) {
+    const screen = wrap.querySelector(".xterm-screen");
+    if (!screen) return;
+    const cw = screen.offsetWidth / term.cols;
+    const ch = screen.offsetHeight / term.rows;
+    tip.textContent = t.text;
+    tip.className = `tip tip-${t.side}`;
+    if (t.side === "below") {
+      tip.style.left = `${screen.offsetLeft + t.x * cw - 8}px`;
+      tip.style.top = `${screen.offsetTop + (t.y + 1) * ch + 8}px`;
+    } else {
+      tip.style.left = `${screen.offsetLeft + t.x * cw + 12}px`;
+      tip.style.top = `${screen.offsetTop + (t.y + 0.5) * ch}px`;
+    }
+    requestAnimationFrame(() => tip.classList.add("is-on"));
   }
+
+  function updateTip() {
+    const t = mode === "loading" ? null : tipTarget();
+    const key = t ? `${t.side}:${t.x}:${t.y}` : null;
+    if (key === tipKey) return;
+    tipKey = key;
+    clearTimeout(tipTimer);
+    tip.classList.remove("is-on");
+    if (t) tipTimer = setTimeout(() => placeTip(t), TIP_DELAY);
+  }
+
+  term.onRender(() => {
+    cancelAnimationFrame(tipFrame);
+    tipFrame = requestAnimationFrame(updateTip);
+  });
 
   // ------------------------------------------------------------ the bridge
 
-  let afterExit = null;
+  let image = null; // { blob, url, name }: the last PNG, for the actions
 
   window.memeWeb = {
     pronto() {
       ready = true;
-      say("Ready. The real Go program, compiled to WebAssembly.");
+      term.write("\r\x1b[2K");
       prompt();
+      if (!embedded) focusTerm();
       maybeStart();
     },
     scrivi(u8) { term.write(u8); },
     dimensioni() { return [term.cols, term.rows]; },
     uscito() {
-      if (afterExit) {
-        const f = afterExit;
-        afterExit = null;
-        return f();
-      }
       term.write("\r\n");
       prompt();
     },
-    ricerca(json) { renderWhy(JSON.parse(json)); },
+    // The search explains its ranking here; this page has no room for it.
+    ricerca() {},
     mostra(u8, name) {
       if (image) URL.revokeObjectURL(image.url);
       const blob = new Blob([u8.slice()], { type: "image/png" });
       image = { blob, url: URL.createObjectURL(blob), name };
-      renderPng();
     },
     copia() {
       if (!image || !navigator.clipboard || !window.ClipboardItem) return Promise.reject(new Error("no clipboard"));
@@ -397,7 +375,11 @@
   // are not in img/: they come from memegen, as in the terminal.
   ["db", "cryingfloor"].forEach((s) => fetch(`img/${s}.jpg`).catch(() => {}));
 
+  const DIM = "\x1b[38;2;110;110;128m";
+
   async function boot() {
+    setTitle();
+    term.write(`${DIM}Loading meme…\x1b[0m`);
     const go = new Go();
     const res = await fetch("meme.wasm");
     if (!res.ok) throw new Error(`meme.wasm: ${res.status}`);
@@ -413,7 +395,7 @@
       got += value.length;
       if (got - last > 400000) {
         last = got;
-        caption.textContent = `Loading the Go program… ${(got / 1e6).toFixed(1)} MB`;
+        term.write(`\r\x1b[2K${DIM}Loading meme… ${(got / 1e6).toFixed(1)} MB\x1b[0m`);
       }
     }
     const bytes = new Uint8Array(got);
@@ -427,8 +409,7 @@
   }
 
   boot().catch((err) => {
-    caption.textContent = "The demo could not start in this browser.";
-    term.write(`\x1b[38;2;242;102;110m${String(err)}\x1b[0m\r\n`);
+    term.write(`\r\x1b[2K\x1b[38;2;242;102;110mThe demo could not start in this browser: ${String(err)}\x1b[0m\r\n`);
   });
 
   // ------------------------------------------------------------ hot reload

@@ -16,43 +16,27 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="vendor/xterm.css">
   <link rel="stylesheet" href="demo.css">
+  <script>
+    // In the iframe of the project page the window fills the frame, and the
+    // way out is the page itself.
+    if (window.self !== window.top) document.documentElement.classList.add("embedded");
+  </script>
 </head>
 <body>
-  <header class="bar">
-    <span class="badge">live</span>
-    <p class="caption" id="caption">Loading the Go program…</p>
-    <nav class="links">
-      <button type="button" id="replay" hidden>Replay</button>
-      <a href="https://claudiopostinghel.com/resources/meme/" target="_top">About meme</a>
-    </nav>
-  </header>
-
-  <main class="stage">
-    <section class="term-wrap" id="term-wrap" aria-label="Terminal running meme">
-      <div class="term-scale" id="term-scale">
-        <div id="terminal"></div>
+  <main class="desk" id="desk">
+    <div class="window">
+      <div class="titlebar">
+        <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="title" id="title">memes · zsh</span>
       </div>
-      <p class="hint" id="hint">Click the terminal to type. The demo hands you the keyboard as soon as you press a key.</p>
-    </section>
-
-    <aside class="side">
-      <div class="side-inner">
-        <section class="panel" aria-labelledby="png-title">
-          <h2 id="png-title">Your meme</h2>
-          <div id="png">
-            <p class="mute">The PNG appears here. In the terminal it lands in <code>~/Downloads</code>, and one key puts the image itself on the clipboard. Here the captions use Anton, a free look-alike of Impact: a browser can't open the fonts on your computer.</p>
-          </div>
-        </section>
-
-        <section class="panel" aria-labelledby="why-title">
-          <h2 id="why-title">Why these memes</h2>
-          <div id="why">
-            <p class="mute">Type in the search field: a name, a feeling, or what happens in the picture. Every template carries six kinds of tags: what is in the picture, who does what, when people post it, what it means, its mood with a strength, and its other names.</p>
-          </div>
-          <p class="costs">Higher score ranks higher. Words are matched whole, by their root: <i>crying</i> finds <i>cries</i>, <i>car</i> doesn't find <i>cartoon</i>. Each word scores the weight of the field it lands in, <b>1</b> in the name, <b>0.85</b> in a synonym, <b>0.75</b> in a keyword, <b>0.7</b> in a meaning or a situation, <b>0.65</b> in an object or a scene, <b>0.45</b> in an example caption, <b>0.45-0.9</b> in a mood by its strength, times its own weight: the rarer the word in the catalog, the more it decides. With more words, whatever scores under <b>40%</b> of the first drops out.</p>
-        </section>
-      </div>
-    </aside>
+      <section class="term-wrap" id="term-wrap" aria-label="Terminal running meme">
+        <div class="term-scale" id="term-scale">
+          <div id="terminal"></div>
+          <p class="tip" id="tip" aria-hidden="true"></p>
+        </div>
+      </section>
+    </div>
+    <a class="exit" href="https://claudiopostinghel.com/resources/meme/" target="_top">← Exit the demo</a>
   </main>
 
   <script src="vendor/xterm.js"></script>

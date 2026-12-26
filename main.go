@@ -145,15 +145,7 @@ func (m *model) aggiornaVis() {
 	if m.cur < 0 {
 		m.cur = 0
 	}
-	if dopoRicerca != nil {
-		dopoRicerca(a, m.vis)
-	}
 }
-
-// dopoRicerca, se c'e', viene chiamata a ogni ricerca con i suoi conti (nil se
-// non c'e' scritto niente) e i risultati in ordine. Nel terminale non serve;
-// nel browser la demo la usa per mostrare accanto perche' ogni meme e' in lista.
-var dopoRicerca func(a *analisi, vis []int)
 
 // Il riquadro dove sta andando il testo respira: un battito ogni tanto,
 // abbastanza lento da restare in fondo all'occhio mentre si scrive.

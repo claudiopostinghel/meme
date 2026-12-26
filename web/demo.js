@@ -99,7 +99,7 @@
       dims = next;
       applyScale();
       setTitle();
-      tipKey = null;
+      tipKey = undefined; // the cells moved: place the tip again
       updateTip();
     }, 120);
   });
@@ -289,9 +289,11 @@
     return null;
   }
 
-  function placeTip(t) {
+  // key is what the tip was scheduled for: if the screen changed meanwhile,
+  // the tip stays hidden, even when the change lands in the same frame.
+  function placeTip(t, key) {
     const screen = wrap.querySelector(".xterm-screen");
-    if (!screen) return;
+    if (!screen || key !== tipKey) return;
     const cw = screen.offsetWidth / term.cols;
     const ch = screen.offsetHeight / term.rows;
     tip.textContent = t.text;
@@ -303,7 +305,9 @@
       tip.style.left = `${screen.offsetLeft + t.x * cw + 12}px`;
       tip.style.top = `${screen.offsetTop + (t.y + 0.5) * ch}px`;
     }
-    requestAnimationFrame(() => tip.classList.add("is-on"));
+    requestAnimationFrame(() => {
+      if (key === tipKey) tip.classList.add("is-on");
+    });
   }
 
   function updateTip() {
@@ -313,7 +317,7 @@
     tipKey = key;
     clearTimeout(tipTimer);
     tip.classList.remove("is-on");
-    if (t) tipTimer = setTimeout(() => placeTip(t), TIP_DELAY);
+    if (t) tipTimer = setTimeout(() => placeTip(t, key), TIP_DELAY);
   }
 
   term.onRender(() => {

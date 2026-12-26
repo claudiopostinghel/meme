@@ -78,7 +78,6 @@ body {
 }
 
 .term-wrap {
-  position: relative;
   padding: 10px 14px;
   overflow: hidden;
 }
@@ -91,46 +90,16 @@ body {
 #terminal { cursor: text; }
 .xterm .xterm-viewport { overflow-y: hidden !important; background: var(--term) !important; }
 
-/* ===== Play: fills up in five seconds, then the tour starts ===== */
-.play-wrap {
-  position: absolute;
-  inset: 0;
-  z-index: 4;
-  display: grid;
-  place-items: center;
-  pointer-events: none;
-}
-.play {
-  position: relative;
-  overflow: hidden;
-  padding: 12px 24px;
-  border: 1px solid rgba(180, 140, 242, 0.55);
-  border-radius: 999px;
-  background: rgba(13, 11, 20, 0.9);
-  color: var(--fg);
-  font-family: var(--mono);
-  font-size: 14px;
-  font-weight: 500;
-  cursor: pointer;
-  pointer-events: auto;
-  transition: border-color 0.15s ease;
-}
-.play:hover { border-color: var(--accent); }
-.play[hidden] { display: none; }
-.play .fill {
-  position: absolute;
-  inset: 0 auto 0 0;
-  width: 0;
-  background: rgba(180, 140, 242, 0.3);
-}
-.play.is-counting .fill { animation: play-fill 5s linear forwards; }
-@keyframes play-fill { to { width: 100%; } }
-.play .label { position: relative; }
-
 /* ===== Where to type ===== */
 .tip {
   position: absolute;
+  top: 0;
+  left: 0;
   z-index: 5;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
   margin: 0;
   padding: 6px 10px;
   border-radius: 6px;
@@ -146,6 +115,41 @@ body {
   transition: opacity 0.2s ease;
 }
 .tip.is-on { opacity: 1; }
+.tip-more { display: none; }
+
+/* After the intro the tip carries the offer: or Play, which fills up in
+   five seconds and then plays the rest of the tour. */
+.tip-offer { padding: 10px 14px 12px; pointer-events: none; }
+.tip-offer.is-on { pointer-events: auto; }
+.tip-offer .tip-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+.tip-or { font-size: 11px; font-weight: 400; color: rgba(20, 11, 36, 0.7); }
+.play {
+  position: relative;
+  overflow: hidden;
+  padding: 8px 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #140b24;
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.play .fill {
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 0;
+  background: rgba(180, 140, 242, 0.45);
+}
+.play.is-counting .fill { animation: play-fill 5s linear forwards; }
+@keyframes play-fill { to { width: 100%; } }
+.play .label { position: relative; }
 .tip::before {
   content: "";
   position: absolute;
@@ -171,12 +175,5 @@ body {
 .exit:hover { color: var(--fg); }
 
 /* ===== In the iframe of the project page ===== */
-.embedded body { display: block; padding: 0; background: var(--term); }
-.embedded .desk { width: 100%; display: block; }
-.embedded .window {
-  width: 100%;
-  border: 0;
-  border-radius: 0;
-  box-shadow: none;
-}
+.embedded body { background: transparent; }
 .embedded .exit { display: none; }

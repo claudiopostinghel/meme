@@ -14,11 +14,11 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#0b0a10">
   <link rel="icon" href="icon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="vendor/xterm.css?v=3cd622e27c">
-  <link rel="stylesheet" href="demo.css?v=3cd622e27c">
+  <link rel="stylesheet" href="vendor/xterm.css?v=7977683efb">
+  <link rel="stylesheet" href="demo.css?v=7977683efb">
   <script>
-    // In the iframe of the project page the window fills the frame, and the
-    // way out is the page itself.
+    // In the iframe of the project page the desk is see-through, on the band
+    // of the page, and the way out is the page itself.
     if (window.self !== window.top) document.documentElement.classList.add("embedded");
   </script>
 </head>
@@ -33,17 +33,20 @@
         <div class="term-scale" id="term-scale">
           <div id="terminal"></div>
         </div>
-        <div class="play-wrap">
-          <button type="button" class="play" id="play" hidden><span class="fill" id="play-fill"></span><span class="label">▶ Play the demo</span></button>
-        </div>
       </section>
     </div>
     <a class="exit" href="https://claudiopostinghel.com/resources/meme/" target="_top">← Exit the demo</a>
   </main>
-  <p class="tip" id="tip" aria-hidden="true"></p>
+  <div class="tip" id="tip">
+    <span class="tip-text" id="tip-text"></span>
+    <span class="tip-more">
+      <span class="tip-or">or</span>
+      <button type="button" class="play" id="play"><span class="fill" id="play-fill"></span><span class="label">▶ Play the demo</span></button>
+    </span>
+  </div>
 
-  <script src="vendor/xterm.js?v=3cd622e27c"></script>
-  <script src="wasm_exec.js?v=3cd622e27c"></script>
-  <script src="demo.js?v=3cd622e27c"></script>
+  <script src="vendor/xterm.js?v=7977683efb"></script>
+  <script src="wasm_exec.js?v=7977683efb"></script>
+  <script src="demo.js?v=7977683efb"></script>
 </body>
 </html>

@@ -1,6 +1,8 @@
 // The page around meme.wasm: a terminal window with xterm.js inside, a tiny
-// shell that runs `meme`, and a guided tour that types for you until you press
-// a key. The program itself is the Go code of the repository, compiled with
+// shell that runs `meme`, and a tour that types for you. On its own the demo
+// opens meme and searches for a scene; then a tip points at the search field
+// and offers the rest of the tour, which plays after five seconds. The
+// program itself is the Go code of the repository, compiled with
 // web/build.sh; it calls the functions of window.memeWeb below and gives the
 // page window.memeGo.
 (() => {
@@ -12,6 +14,7 @@
   const FONT = 'Menlo, Monaco, Consolas, "DejaVu Sans Mono", "Liberation Mono", "Courier New", monospace';
   const RECENT_KEY = "meme-demo-recent";
   const SEARCH = "Describe it: scene, mood, name"; // the placeholder of the search field
+  const SCENE = "guy stares at girl in red dress"; // what the demo searches first
   const embedded = document.documentElement.classList.contains("embedded");
 
   const $ = (id) => document.getElementById(id);
@@ -21,6 +24,7 @@
   const win = $("window");
   const title = $("title");
   const tip = $("tip");
+  const tipText = $("tip-text");
   const play = $("play");
 
   // ------------------------------------------------------------ layout
@@ -44,8 +48,8 @@
   // of columns and its 33 rows fit the screen. On a phone that is impossible:
   // the terminal keeps a desktop width and the whole thing is scaled down.
   function layout() {
-    const availW = desk.clientWidth - (embedded ? 28 : 30);
-    const availH = innerHeight - (embedded ? 0 : 48) - (desk.offsetHeight - scaler.offsetHeight) - 4;
+    const availW = desk.clientWidth - 30;
+    const availH = innerHeight - 48 - (desk.offsetHeight - scaler.offsetHeight) - 4;
     let size = 15;
     let c = cell(size);
     while (size > 11 && (Math.floor(availW / c.w) < 90 || c.h * ROWS > availH)) c = cell(--size);
@@ -164,9 +168,10 @@
     else if (mode === "meme") memeGo.tasti(data);
   }
 
+  // A key of yours stops whatever the demo is doing and takes the offer away.
   term.onData((data) => {
     if (tour.running) tour.stop();
-    if (counting) dismissPlay();
+    if (offering) endOffer();
     if (mode === "shell" && data === "\r" && line.trim() === "meme") ranMeme = true;
     if (mode === "meme" && /^[\x20-\x7e]+$/.test(data)) searched = true;
     send(data);
@@ -176,12 +181,21 @@
 
   const DOWN = "\x1b[B", ESC = "\x1b", ENTER = "\r", TAB = "\t";
 
-  const STEPS = [
+  // What the demo does on its own: open meme and search for a scene.
+  const INTRO = [
     { wait: 500 },
     { type: "meme" },
     { wait: 350 },
     { key: ENTER },
     { wait: 1800 },
+    { type: SCENE },
+    { wait: 900 },
+  ];
+
+  // The rest, behind Play.
+  const REST = [
+    { key: ESC },
+    { wait: 400 },
     // A mood: the strongest moods first.
     { type: "despair" },
     { wait: 2300 },
@@ -193,7 +207,7 @@
     { key: ESC },
     { wait: 400 },
     // The scene, as you remember it.
-    { type: "guy stares at girl in red dress" },
+    { type: SCENE },
     { wait: 2300 },
     { key: ENTER },
     { wait: 1700 },
@@ -206,16 +220,19 @@
     { type: "the one that works" },
     { wait: 900 },
     { key: ENTER },
-    { end: true },
   ];
 
   const tour = {
     running: false,
     timer: 0,
+    steps: [],
     i: 0,
-    start() {
+    done: null,
+    start(steps, done) {
       this.running = true;
+      this.steps = steps;
       this.i = 0;
+      this.done = done || null;
       this.next();
     },
     stop() {
@@ -225,8 +242,12 @@
     },
     next() {
       if (!this.running) return;
-      const s = STEPS[this.i++];
-      if (!s || s.end) return this.stop();
+      const s = this.steps[this.i++];
+      if (!s) {
+        this.stop();
+        if (this.done) this.done();
+        return;
+      }
       if (s.wait) {
         this.timer = setTimeout(() => this.next(), s.wait);
         return;
@@ -249,35 +270,33 @@
     },
   };
 
-  // The tour doesn't start by itself: once the program is ready and the
-  // terminal is on screen, a Play button fills up in five seconds and then
-  // starts it. A click starts it at once; a key pressed in the terminal
-  // takes the button away and leaves the keyboard to you.
-  let ready = false, seen = false, offered = false, counting = false;
+  // The intro starts once the program is ready and the terminal is on
+  // screen. When it ends, the offer: the tip with Play, which fills up in
+  // five seconds and then plays the rest. A click plays it at once.
+  let ready = false, seen = false, started = false, offering = false;
   function maybeStart() {
-    if (!ready || !seen || offered) return;
-    offered = true;
-    counting = true;
-    play.hidden = false;
-    play.classList.add("is-counting");
+    if (!ready || !seen || started) return;
+    started = true;
+    tour.start(INTRO, () => {
+      offering = true;
+      updateTip();
+    });
+  }
+  function endOffer() {
+    offering = false;
+    play.classList.remove("is-counting");
     updateTip();
   }
   // In the project page the keyboard moves to the demo only on a click: the
   // five seconds running out must not take it from the page.
-  function startTour(e) {
-    if (!counting) return;
-    dismissPlay();
-    tour.start();
+  function playRest(e) {
+    if (!offering) return;
+    endOffer();
+    tour.start(REST);
     if (!embedded || e.type === "click") focusTerm();
   }
-  function dismissPlay() {
-    counting = false;
-    play.hidden = true;
-    play.classList.remove("is-counting");
-    updateTip();
-  }
-  play.addEventListener("click", startTour);
-  $("play-fill").addEventListener("animationend", startTour);
+  play.addEventListener("click", playRest);
+  $("play-fill").addEventListener("animationend", playRest);
   new IntersectionObserver((entries) => {
     if (entries.some((e) => e.isIntersecting)) {
       seen = true;
@@ -287,9 +306,10 @@
 
   // ------------------------------------------------------------ where to type
 
-  // A tip points at the place that takes your words: the search field while
-  // it is empty, until you have typed in it, and the prompt while it waits
-  // for `meme`. It shows after a moment, so it doesn't flicker during the tour.
+  // The tip points at the place that takes your words. After the intro it
+  // carries the offer; once you have taken the keyboard it shows alone on the
+  // empty search field, until you type in it, and on the prompt while it
+  // waits for `meme`. It shows after a moment, so it doesn't flicker.
   const TIP_DELAY = 600;
   let searched = false, ranMeme = false;
   let tipKey = null, tipTimer = 0, tipFrame = 0;
@@ -305,23 +325,27 @@
   }
 
   function tipTarget() {
-    if (mode === "meme" && !searched) {
-      const at = find(SEARCH);
-      if (at) return { side: "below", x: at.x, y: at.y, text: "Type here: a scene, a mood or a name" };
+    if (tour.running || mode === "loading") return null;
+    if (mode === "meme" && offering) {
+      const at = find(SCENE) || find(SEARCH);
+      if (at) return { kind: "offer", side: "below", x: at.x, y: at.y, text: "Type here: a scene, a mood or a name" };
     }
-    if (mode === "shell" && line === "" && !tour.running && !counting && !ranMeme) {
+    if (mode === "meme" && !searched && !offering) {
+      const at = find(SEARCH);
+      if (at) return { kind: "tip", side: "below", x: at.x, y: at.y, text: "Type here: a scene, a mood or a name" };
+    }
+    if (mode === "shell" && line === "" && started && !offering && !ranMeme) {
       const b = term.buffer.active;
-      return { side: "right", x: b.cursorX, y: b.cursorY, text: "Type meme, then press enter" };
+      return { kind: "tip", side: "right", x: b.cursorX, y: b.cursorY, text: "Type meme, then press enter" };
     }
     return null;
   }
 
   // The tip lives outside the window, in page coordinates, so it can sit on
-  // the desk: left of the search field, pointing at it, when the desk has
-  // room for it; otherwise under the field. In the project page the window
-  // fills the frame, so there it is always under. key is what the tip was
-  // scheduled for: if the screen changed meanwhile, the tip stays hidden,
-  // even when the change lands in the same frame.
+  // the desk: left of the search field, pointing right at it, when the desk
+  // has room; otherwise under the field. key is what the tip was scheduled
+  // for: if the screen changed meanwhile, the tip stays hidden, even when the
+  // change lands in the same frame.
   function placeTip(t, key) {
     const screen = wrap.querySelector(".xterm-screen");
     if (!screen || key !== tipKey) return;
@@ -329,14 +353,14 @@
     const cw = r.width / term.cols;
     const ch = r.height / term.rows;
     const x0 = r.left + scrollX, y0 = r.top + scrollY;
-    tip.textContent = t.text;
+    const offer = t.kind === "offer" ? " tip-offer" : "";
+    tipText.textContent = t.text;
     let side = t.side;
-    if (side === "below" && !embedded) {
-      tip.className = "tip tip-left";
-      const room = win.getBoundingClientRect().left - 14;
-      if (room >= tip.offsetWidth + 6) side = "left";
+    if (side === "below") {
+      tip.className = `tip tip-left${offer}`;
+      if (win.getBoundingClientRect().left - 14 >= tip.offsetWidth + 6) side = "left";
     }
-    tip.className = `tip tip-${side}`;
+    tip.className = `tip tip-${side}${offer}`;
     if (side === "left") {
       tip.style.left = `${win.getBoundingClientRect().left + scrollX - 14 - tip.offsetWidth}px`;
       tip.style.top = `${y0 + (t.y + 0.5) * ch}px`;
@@ -348,13 +372,15 @@
       tip.style.top = `${y0 + (t.y + 0.5) * ch}px`;
     }
     requestAnimationFrame(() => {
-      if (key === tipKey) tip.classList.add("is-on");
+      if (key !== tipKey) return;
+      tip.classList.add("is-on");
+      if (t.kind === "offer") play.classList.add("is-counting");
     });
   }
 
   function updateTip() {
-    const t = mode === "loading" ? null : tipTarget();
-    const key = t ? `${t.side}:${t.x}:${t.y}` : null;
+    const t = tipTarget();
+    const key = t ? `${t.kind}:${t.side}:${t.x}:${t.y}` : null;
     if (key === tipKey) return;
     tipKey = key;
     clearTimeout(tipTimer);

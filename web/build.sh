@@ -30,4 +30,5 @@ GOOS=js GOARCH=wasm go build -modfile "$tmp/go.mod" -trimpath -ldflags='-s -w' -
 
 cp "$(go env GOROOT)/lib/wasm/wasm_exec.js" web/
 rm -rf web/img && cp -R immagini web/img
+sh web/stamp.sh
 ls -l web/meme.wasm
